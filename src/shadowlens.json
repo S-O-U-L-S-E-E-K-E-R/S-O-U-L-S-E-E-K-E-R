@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-28 14:19 UTC",
-  "feed_time": "2026-11-28T14:19:38.302152",
-  "total": 831,
-  "coded": 206,
+  "updated": "2026-11-28 15:20 UTC",
+  "feed_time": "2026-11-28T15:20:44.081069",
+  "total": 829,
+  "coded": 207,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 105,
-    "verbal conflict": 50,
-    "verbal cooperation": 36,
-    "material cooperation": 15
+    "material conflict": 109,
+    "verbal conflict": 52,
+    "verbal cooperation": 35,
+    "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
-    },
-    {
-      "label": "Threaten",
-      "n": 16
+      "n": 23
     },
     {
       "label": "Use conventional military force",
+      "n": 19
+    },
+    {
+      "label": "Threaten",
       "n": 16
     },
     {
@@ -67,6 +67,17 @@
       "outlets": 3
     },
     {
+      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
       "title": "Kiev\u2019s strikes on Russian medical workers trample on humanitarian law \u2014 Mir\u2026",
       "source": "TASS",
       "risk": 10,
@@ -108,17 +119,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "Gaza strike kills 2 MSF guards whom Israel claims were Hamas fighters",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
       "outlets": 1
     }
   ]
