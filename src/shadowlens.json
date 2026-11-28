@@ -1,34 +1,34 @@
 {
-  "updated": "2026-11-28 18:23 UTC",
-  "feed_time": "2026-11-28T18:23:43.625652",
-  "total": 806,
-  "coded": 203,
-  "outlets": 67,
+  "updated": "2026-11-28 19:24 UTC",
+  "feed_time": "2026-11-28T19:23:43.582218",
+  "total": 804,
+  "coded": 201,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 44,
-    "verbal cooperation": 38,
-    "material cooperation": 8
+    "material conflict": 114,
+    "verbal conflict": 43,
+    "verbal cooperation": 39,
+    "material cooperation": 5
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
+      "label": "Use conventional military force",
       "n": 22
     },
     {
-      "label": "Use conventional military force",
+      "label": "Use unconventional violence",
       "n": 21
     },
     {
-      "label": "Threaten",
+      "label": "Attack cybernetically",
       "n": 13
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Employ aerial weapons",
       "n": 12
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Demonstrate or rally",
       "n": 12
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
       "title": "Afghanistan school blast kills 7 students, injures up to 99",
@@ -53,7 +53,18 @@
       "label": "Conduct bombing",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
+      "outlets": 5
+    },
+    {
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
     },
     {
       "title": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel,\u2026",
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
-      "source": "SCMP",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 2
     }
   ]
