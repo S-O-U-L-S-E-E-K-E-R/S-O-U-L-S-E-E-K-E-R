@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-28 21:26 UTC",
-  "feed_time": "2026-11-28T21:26:40.893623",
-  "total": 811,
-  "coded": 202,
+  "updated": "2026-11-28 22:27 UTC",
+  "feed_time": "2026-11-28T22:26:40.596663",
+  "total": 813,
+  "coded": 211,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 113,
+    "material conflict": 120,
     "verbal conflict": 42,
-    "verbal cooperation": 40,
+    "verbal cooperation": 42,
     "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 24
     },
     {
       "label": "Use conventional military force",
@@ -25,11 +25,11 @@
     },
     {
       "label": "Demonstrate or rally",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Employ aerial weapons",
-      "n": 10
+      "n": 12
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
       "title": "Afghanistan school blast kills 7 students, injures up to 99",
@@ -67,17 +67,6 @@
       "outlets": 4
     },
     {
-      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
       "title": "Russian strike on Kyiv kills woman, injures several in Solomianskyi district",
       "source": "Ukrinform",
       "risk": 10,
@@ -87,6 +76,17 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
+    },
+    {
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
     },
     {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
