@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-28 20:25 UTC",
-  "feed_time": "2026-11-28T20:25:44.021772",
-  "total": 809,
-  "coded": 203,
-  "outlets": 66,
+  "updated": "2026-11-28 21:26 UTC",
+  "feed_time": "2026-11-28T21:26:40.893623",
+  "total": 811,
+  "coded": 202,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 114,
-    "verbal conflict": 43,
+    "material conflict": 113,
+    "verbal conflict": 42,
     "verbal cooperation": 40,
-    "material cooperation": 6
+    "material cooperation": 7
   },
   "top_labels": [
     {
@@ -20,16 +20,16 @@
       "n": 19
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 13
+      "label": "Attack cybernetically",
+      "n": 14
     },
     {
-      "label": "Attack cybernetically",
-      "n": 13
+      "label": "Demonstrate or rally",
+      "n": 12
     },
     {
       "label": "Employ aerial weapons",
-      "n": 11
+      "n": 10
     }
   ],
   "ticker": [
