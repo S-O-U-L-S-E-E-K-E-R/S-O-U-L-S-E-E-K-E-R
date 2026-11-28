@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-28 16:21 UTC",
-  "feed_time": "2026-11-28T16:20:44.850571",
-  "total": 826,
-  "coded": 212,
+  "updated": "2026-11-28 17:22 UTC",
+  "feed_time": "2026-11-28T17:22:43.623102",
+  "total": 823,
+  "coded": 208,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 113,
+    "material conflict": 112,
     "verbal conflict": 53,
-    "verbal cooperation": 36,
-    "material cooperation": 10
+    "verbal cooperation": 35,
+    "material cooperation": 8
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 20
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Demonstrate or rally",
-      "n": 12
+      "n": 14
     },
     {
       "label": "Attack cybernetically",
-      "n": 12
+      "n": 11
     }
   ],
   "ticker": [
@@ -100,6 +100,17 @@
       "outlets": 2
     },
     {
+      "title": "US military says cyber systems secure after reports of Air Force hack",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "United States",
+      "code": "176",
+      "label": "Attack cybernetically",
+      "quad": "material conflict",
+      "goldstein": -7.0,
+      "outlets": 2
+    },
+    {
       "title": "Iran points to Europe\u2019s war role after Italians killed in Kuwait strike",
       "source": "AlJazeera",
       "risk": 10,
@@ -108,17 +119,6 @@
       "label": "Use conventional military for\u2026",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "\u2018Trump is a nightmare\u2019: Bob Woodward on his memoir Secrets and the power of\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "010",
-      "label": "Make statement",
-      "quad": "verbal cooperation",
-      "goldstein": 0.0,
       "outlets": 1
     }
   ]
