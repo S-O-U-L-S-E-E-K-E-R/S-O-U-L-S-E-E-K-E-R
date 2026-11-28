@@ -1,23 +1,27 @@
 {
-  "updated": "2026-11-28 19:24 UTC",
-  "feed_time": "2026-11-28T19:23:43.582218",
-  "total": 804,
-  "coded": 201,
+  "updated": "2026-11-28 20:25 UTC",
+  "feed_time": "2026-11-28T20:25:44.021772",
+  "total": 809,
+  "coded": 203,
   "outlets": 66,
   "quad_hist": {
     "material conflict": 114,
     "verbal conflict": 43,
-    "verbal cooperation": 39,
-    "material cooperation": 5
+    "verbal cooperation": 40,
+    "material cooperation": 6
   },
   "top_labels": [
     {
-      "label": "Use conventional military force",
+      "label": "Use unconventional violence",
       "n": 22
     },
     {
-      "label": "Use unconventional violence",
-      "n": 21
+      "label": "Use conventional military force",
+      "n": 19
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 13
     },
     {
       "label": "Attack cybernetically",
@@ -25,11 +29,7 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 12
-    },
-    {
-      "label": "Demonstrate or rally",
-      "n": 12
+      "n": 11
     }
   ],
   "ticker": [
@@ -56,17 +56,6 @@
       "outlets": 5
     },
     {
-      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
       "title": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel,\u2026",
       "source": "Jerusalem Post",
       "risk": 10,
@@ -75,6 +64,17 @@
       "label": "Impose blockade",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 4
+    },
+    {
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 3
     },
     {
@@ -100,17 +100,6 @@
       "outlets": 2
     },
     {
-      "title": "Kiev\u2019s strikes on Russian medical workers trample on humanitarian law \u2014 Mir\u2026",
-      "source": "TASS",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
       "title": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
       "source": "SCMP",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 2
     }
   ]
