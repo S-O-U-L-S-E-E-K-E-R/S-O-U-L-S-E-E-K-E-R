@@ -1,27 +1,27 @@
 {
-  "updated": "2026-11-28 22:27 UTC",
-  "feed_time": "2026-11-28T22:26:40.596663",
-  "total": 813,
+  "updated": "2026-11-28 23:28 UTC",
+  "feed_time": "2026-11-28T23:28:43.564634",
+  "total": 812,
   "coded": 211,
-  "outlets": 67,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 120,
-    "verbal conflict": 42,
-    "verbal cooperation": 42,
-    "material cooperation": 7
+    "material conflict": 115,
+    "verbal conflict": 45,
+    "verbal cooperation": 43,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 23
     },
     {
       "label": "Use conventional military force",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Attack cybernetically",
-      "n": 14
+      "n": 15
     },
     {
       "label": "Demonstrate or rally",
@@ -67,6 +67,17 @@
       "outlets": 4
     },
     {
+      "title": "Iran used Musk\u2019s Starlink to support attacks on US forces at start of war -\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
+    {
       "title": "Russian strike on Kyiv kills woman, injures several in Solomianskyi district",
       "source": "Ukrinform",
       "risk": 10,
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
-      "source": "SCMP",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 2
     }
   ]
