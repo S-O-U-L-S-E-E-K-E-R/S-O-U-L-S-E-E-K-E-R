@@ -1,49 +1,38 @@
 {
-  "updated": "2026-11-28 15:20 UTC",
-  "feed_time": "2026-11-28T15:20:44.081069",
-  "total": 829,
-  "coded": 207,
+  "updated": "2026-11-28 16:21 UTC",
+  "feed_time": "2026-11-28T16:20:44.850571",
+  "total": 826,
+  "coded": 212,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 109,
-    "verbal conflict": 52,
-    "verbal cooperation": 35,
-    "material cooperation": 11
+    "material conflict": 113,
+    "verbal conflict": 53,
+    "verbal cooperation": 36,
+    "material cooperation": 10
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
-      "n": 23
+      "label": "Use conventional military force",
+      "n": 22
     },
     {
-      "label": "Use conventional military force",
-      "n": 19
+      "label": "Use unconventional violence",
+      "n": 21
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 15
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 12
     },
     {
       "label": "Attack cybernetically",
       "n": 12
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 10
     }
   ],
   "ticker": [
-    {
-      "title": "Afghanistan school blast kills 7 students, injures up to 99",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Afghanistan",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 9
-    },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
       "source": "BBC World",
@@ -53,7 +42,18 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 8
+      "outlets": 7
+    },
+    {
+      "title": "Afghanistan school blast kills 7 students, injures up to 99",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Afghanistan",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 7
     },
     {
       "title": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel,\u2026",
@@ -89,14 +89,25 @@
       "outlets": 2
     },
     {
+      "title": "Myanmar air strike on wedding venue kills 20, including children: witnesses",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "Myanmar",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
       "title": "Iran points to Europe\u2019s war role after Italians killed in Kuwait strike",
       "source": "AlJazeera",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Military \u2192 Iran",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     },
     {
@@ -108,17 +119,6 @@
       "label": "Make statement",
       "quad": "verbal cooperation",
       "goldstein": 0.0,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
