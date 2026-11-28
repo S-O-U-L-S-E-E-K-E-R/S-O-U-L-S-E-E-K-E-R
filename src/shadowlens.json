@@ -1,35 +1,35 @@
 {
-  "updated": "2026-11-28 13:18 UTC",
-  "feed_time": "2026-11-28T13:18:43.664895",
-  "total": 829,
-  "coded": 209,
-  "outlets": 67,
+  "updated": "2026-11-28 14:19 UTC",
+  "feed_time": "2026-11-28T14:19:38.302152",
+  "total": 831,
+  "coded": 206,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 107,
-    "verbal conflict": 48,
-    "verbal cooperation": 39,
+    "material conflict": 105,
+    "verbal conflict": 50,
+    "verbal cooperation": 36,
     "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 22
+    },
+    {
+      "label": "Threaten",
+      "n": 16
     },
     {
       "label": "Use conventional military force",
       "n": 16
     },
     {
-      "label": "Threaten",
-      "n": 14
-    },
-    {
       "label": "Attack cybernetically",
       "n": 12
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 11
+      "label": "Employ aerial weapons",
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Conduct bombing",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 10
+      "outlets": 9
     },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -78,6 +78,17 @@
       "outlets": 2
     },
     {
+      "title": "Iran points to Europe\u2019s war role after Italians killed in Kuwait strike",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
       "title": "\u2018Trump is a nightmare\u2019: Bob Woodward on his memoir Secrets and the power of\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -108,17 +119,6 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 1
-    },
-    {
-      "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends \u2018whene\u2026",
-      "source": "CNBC World",
-      "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
