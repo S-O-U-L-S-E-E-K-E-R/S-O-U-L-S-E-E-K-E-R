@@ -1,34 +1,34 @@
 {
-  "updated": "2026-11-28 12:17 UTC",
-  "feed_time": "2026-11-28T12:16:43.586489",
-  "total": 830,
-  "coded": 211,
-  "outlets": 66,
+  "updated": "2026-11-28 13:18 UTC",
+  "feed_time": "2026-11-28T13:18:43.664895",
+  "total": 829,
+  "coded": 209,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 102,
-    "verbal conflict": 53,
-    "verbal cooperation": 40,
-    "material cooperation": 16
+    "material conflict": 107,
+    "verbal conflict": 48,
+    "verbal cooperation": 39,
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 18
-    },
-    {
-      "label": "Threaten",
-      "n": 15
+      "n": 20
     },
     {
       "label": "Use conventional military force",
-      "n": 15
+      "n": 16
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 12
+      "label": "Threaten",
+      "n": 14
     },
     {
       "label": "Attack cybernetically",
+      "n": 12
+    },
+    {
+      "label": "Arrest, detain or charge",
       "n": 11
     }
   ],
@@ -53,7 +53,18 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 8
+    },
+    {
+      "title": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel,\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "United States \u2192 Iran",
+      "code": "191",
+      "label": "Impose blockade",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
     },
     {
       "title": "Kiev\u2019s strikes on Russian medical workers trample on humanitarian law \u2014 Mir\u2026",
@@ -64,17 +75,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "US military says cyber systems secure after reports of Air Force hack",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "176",
-      "label": "Attack cybernetically",
-      "quad": "material conflict",
-      "goldstein": -7.0,
       "outlets": 2
     },
     {
@@ -100,6 +100,17 @@
       "outlets": 1
     },
     {
+      "title": "Gaza strike kills 2 MSF guards whom Israel claims were Hamas fighters",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 1
+    },
+    {
       "title": "Two Italians killed in Kuwait drone attack; Trump says Iran war ends \u2018whene\u2026",
       "source": "CNBC World",
       "risk": 10,
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Zelensky walks back claim about Libya attack after rebuke from Italy",
-      "source": "RT",
-      "risk": 10,
-      "dyad": "Libya \u2192 Italy",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
