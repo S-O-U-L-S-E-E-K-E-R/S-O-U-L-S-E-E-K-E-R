@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-29 05:34 UTC",
-  "feed_time": "2026-11-29T05:34:43.598343",
-  "total": 808,
-  "coded": 206,
+  "updated": "2026-11-29 06:35 UTC",
+  "feed_time": "2026-11-29T06:35:43.608186",
+  "total": 811,
+  "coded": 208,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 103,
+    "material conflict": 107,
     "verbal conflict": 49,
     "verbal cooperation": 46,
-    "material cooperation": 8
+    "material cooperation": 6
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 16
+      "n": 17
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Threaten",
-      "n": 11
+      "n": 12
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 12
     }
   ],
   "ticker": [
@@ -67,30 +67,8 @@
       "outlets": 4
     },
     {
-      "title": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel,\u2026",
-      "source": "Jerusalem Post",
-      "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
       "source": "NYT World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Ukraine reports at least 9 killed, Russia shoots down over 1200 drones",
-      "source": "SCMP",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -119,6 +97,28 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Myanmar",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     }
   ]
