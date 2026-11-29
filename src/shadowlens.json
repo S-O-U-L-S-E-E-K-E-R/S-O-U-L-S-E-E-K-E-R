@@ -1,34 +1,34 @@
 {
-  "updated": "2026-11-29 04:33 UTC",
-  "feed_time": "2026-11-29T04:32:36.097530",
-  "total": 809,
-  "coded": 207,
-  "outlets": 66,
+  "updated": "2026-11-29 05:34 UTC",
+  "feed_time": "2026-11-29T05:34:43.598343",
+  "total": 808,
+  "coded": 206,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 109,
-    "verbal conflict": 47,
-    "verbal cooperation": 44,
-    "material cooperation": 7
+    "material conflict": 103,
+    "verbal conflict": 49,
+    "verbal cooperation": 46,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 18
     },
     {
       "label": "Use conventional military force",
-      "n": 18
+      "n": 16
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 13
     },
     {
       "label": "Attack cybernetically",
       "n": 13
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 12
-    },
-    {
-      "label": "Demonstrate or rally",
+      "label": "Threaten",
       "n": 11
     }
   ],
@@ -43,6 +43,17 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 8
+    },
+    {
+      "title": "Russian strike on Kyiv kills woman, injures several in Solomianskyi district",
+      "source": "Ukrinform",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 6
     },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -64,29 +75,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
-    },
-    {
-      "title": "Russian strike on Kyiv kills woman, injures several in Solomianskyi district",
-      "source": "Ukrinform",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 3
-    },
-    {
-      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
     },
     {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
@@ -113,6 +102,17 @@
     {
       "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
       "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "",
       "code": null,
