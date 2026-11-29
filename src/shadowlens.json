@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-29 07:36 UTC",
-  "feed_time": "2026-11-29T07:36:43.717209",
-  "total": 819,
-  "coded": 209,
+  "updated": "2026-11-29 08:37 UTC",
+  "feed_time": "2026-11-29T08:36:43.613845",
+  "total": 822,
+  "coded": 207,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 108,
-    "verbal conflict": 49,
-    "verbal cooperation": 45,
-    "material cooperation": 7
+    "material conflict": 109,
+    "verbal conflict": 47,
+    "verbal cooperation": 43,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 21
     },
     {
       "label": "Use conventional military force",
-      "n": 17
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
@@ -25,7 +25,7 @@
     },
     {
       "label": "Threaten",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Attack cybernetically",
@@ -56,17 +56,6 @@
       "outlets": 4
     },
     {
-      "title": "Russian strike on Kyiv kills woman, injures several in Solomianskyi district",
-      "source": "Ukrinform",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
       "source": "NYT World",
       "risk": 10,
@@ -89,17 +78,6 @@
       "outlets": 2
     },
     {
-      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
       "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
       "source": "Guardian World",
       "risk": 10,
@@ -119,6 +97,28 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
       "outlets": 1
     }
   ]
