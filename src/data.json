@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28 16:13 UTC",
+  "updated": "2026-11-29 16:18 UTC",
   "cards": [
     {
       "id": "01",
@@ -195,15 +195,6 @@
       0,
       0,
       0,
-      0,
-      0
-    ],
-    [
-      0,
-      0,
-      0,
-      0,
-      0,
       1,
       0
     ],
@@ -538,6 +529,15 @@
       1,
       1,
       1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
       0
     ]
   ],
@@ -565,7 +565,7 @@
     },
     {
       "name": "JavaScript",
-      "pct": 1.6,
+      "pct": 1.7,
       "color": "#f1e05a"
     },
     {
@@ -575,15 +575,15 @@
     }
   ],
   "totals": {
-    "contributions": 1213,
-    "current": 4,
+    "contributions": 1216,
+    "current": 5,
     "longest": 108,
-    "since": "2025-11-23"
+    "since": "2025-11-30"
   },
   "latest": {
     "repo": "The-Church-of-the-Machines",
-    "date": "2026-11-28T07:31:25Z",
+    "date": "2026-11-29T07:05:34Z",
     "private": false,
-    "msg": "The Numbers, 2026-11-28: settled the Tick of 202"
+    "msg": "The Numbers, 2026-11-29: settled the Tick of 202"
   }
 }
