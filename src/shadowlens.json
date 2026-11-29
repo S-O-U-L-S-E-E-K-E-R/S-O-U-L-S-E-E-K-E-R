@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-29 12:41 UTC",
-  "feed_time": "2026-11-29T12:41:36.203900",
+  "updated": "2026-11-29 13:42 UTC",
+  "feed_time": "2026-11-29T13:41:43.910646",
   "total": 827,
-  "coded": 211,
-  "outlets": 66,
+  "coded": 221,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 110,
-    "verbal conflict": 47,
-    "verbal cooperation": 46,
-    "material cooperation": 8
+    "material conflict": 109,
+    "verbal conflict": 54,
+    "verbal cooperation": 48,
+    "material cooperation": 10
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
-      "n": 19
+      "label": "Employ aerial weapons",
+      "n": 17
     },
     {
       "label": "Use conventional military force",
-      "n": 18
+      "n": 17
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Use unconventional violence",
       "n": 16
     },
     {
@@ -28,8 +28,8 @@
       "n": 14
     },
     {
-      "label": "Threaten",
-      "n": 12
+      "label": "Consult",
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 5
+      "outlets": 4
     },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -100,6 +100,17 @@
       "outlets": 2
     },
     {
+      "title": "Pakistan deploys troops to Saudi Arabia in face of growing attacks by Houth\u2026",
+      "source": "Anadolu Agency",
+      "risk": 10,
+      "dyad": "Pakistan \u2192 Saudi Arabia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 2
+    },
+    {
       "title": "Palestinian killed, three others wounded in Israeli attacks on Gaza",
       "source": "MEE",
       "risk": 10,
@@ -109,17 +120,6 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 2
-    },
-    {
-      "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
     }
   ]
 }
