@@ -1,27 +1,23 @@
 {
-  "updated": "2026-11-29 02:31 UTC",
-  "feed_time": "2026-11-29T02:31:43.604334",
-  "total": 805,
+  "updated": "2026-11-29 03:32 UTC",
+  "feed_time": "2026-11-29T03:32:36.518237",
+  "total": 806,
   "coded": 204,
-  "outlets": 65,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 112,
-    "verbal conflict": 43,
-    "verbal cooperation": 42,
+    "material conflict": 107,
+    "verbal conflict": 45,
+    "verbal cooperation": 45,
     "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 18
     },
     {
       "label": "Use conventional military force",
       "n": 18
-    },
-    {
-      "label": "Demonstrate or rally",
-      "n": 14
     },
     {
       "label": "Attack cybernetically",
@@ -29,6 +25,10 @@
     },
     {
       "label": "Employ aerial weapons",
+      "n": 12
+    },
+    {
+      "label": "Demonstrate or rally",
       "n": 12
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 7
+      "outlets": 8
     },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -53,7 +53,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 4
     },
     {
       "title": "Pompeo predicts US blockade will push Iran to escalate, reigniting Israel,\u2026",
