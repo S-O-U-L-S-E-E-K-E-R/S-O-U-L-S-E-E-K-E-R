@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-29 14:42 UTC",
-  "feed_time": "2026-11-29T14:42:43.668577",
-  "total": 826,
-  "coded": 221,
-  "outlets": 64,
+  "updated": "2026-11-29 15:43 UTC",
+  "feed_time": "2026-11-29T15:43:43.645959",
+  "total": 823,
+  "coded": 212,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 109,
-    "verbal conflict": 54,
-    "verbal cooperation": 46,
+    "material conflict": 110,
+    "verbal conflict": 51,
+    "verbal cooperation": 39,
     "material cooperation": 12
   },
   "top_labels": [
@@ -16,16 +16,16 @@
       "n": 19
     },
     {
+      "label": "Use unconventional violence",
+      "n": 18
+    },
+    {
       "label": "Use conventional military force",
       "n": 17
     },
     {
-      "label": "Use unconventional violence",
-      "n": 16
-    },
-    {
       "label": "Appeal",
-      "n": 16
+      "n": 14
     },
     {
       "label": "Attack cybernetically",
@@ -33,6 +33,17 @@
     }
   ],
   "ticker": [
+    {
+      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
+    },
     {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houth\u2026",
       "source": "NPR World",
@@ -67,30 +78,8 @@
       "outlets": 3
     },
     {
-      "title": "Russian strikes on Ukraine kill three as Moscow claims to capture village",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
       "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea p\u2026",
       "source": "France24",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Saudi Arabia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 2
-    },
-    {
-      "title": "Pakistan deploys troops to Saudi Arabia in face of growing attacks by Houth\u2026",
-      "source": "Anadolu Agency",
       "risk": 10,
       "dyad": "Pakistan \u2192 Saudi Arabia",
       "code": "154",
@@ -113,6 +102,17 @@
     {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
       "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "",
       "code": null,
