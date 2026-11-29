@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-29 00:29 UTC",
-  "feed_time": "2026-11-29T00:29:36.123648",
-  "total": 788,
-  "coded": 196,
-  "outlets": 64,
+  "updated": "2026-11-29 01:30 UTC",
+  "feed_time": "2026-11-29T01:30:43.589115",
+  "total": 806,
+  "coded": 205,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 106,
-    "verbal conflict": 40,
+    "material conflict": 111,
+    "verbal conflict": 45,
     "verbal cooperation": 42,
-    "material cooperation": 8
+    "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 22
     },
     {
       "label": "Use conventional military force",
@@ -29,10 +29,21 @@
     },
     {
       "label": "Demonstrate or rally",
-      "n": 12
+      "n": 13
     }
   ],
   "ticker": [
+    {
+      "title": "Iran used Musk\u2019s Starlink to support attacks on US forces at start of war -\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 7
+    },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
       "source": "BBC World",
@@ -53,17 +64,6 @@
       "label": "Conduct bombing",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 5
-    },
-    {
-      "title": "Iran used Musk\u2019s Starlink to support attacks on US forces at start of war -\u2026",
-      "source": "Jerusalem Post",
-      "risk": 10,
-      "dyad": "Iran \u2192 United States",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 4
     },
     {
@@ -75,7 +75,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
       "title": "Russian strike on Kyiv kills woman, injures several in Solomianskyi district",
