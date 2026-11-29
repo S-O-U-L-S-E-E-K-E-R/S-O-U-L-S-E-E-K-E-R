@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-29 18:46 UTC",
-  "feed_time": "2026-11-29T18:45:51.082405",
-  "total": 814,
-  "coded": 227,
+  "updated": "2026-11-29 19:47 UTC",
+  "feed_time": "2026-11-29T19:47:43.600938",
+  "total": 810,
+  "coded": 221,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 108,
-    "verbal conflict": 51,
-    "verbal cooperation": 57,
-    "material cooperation": 11
+    "material conflict": 104,
+    "verbal conflict": 48,
+    "verbal cooperation": 59,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 19
+      "n": 20
     },
     {
       "label": "Employ aerial weapons",
-      "n": 18
+      "n": 16
     },
     {
       "label": "Use conventional military force",
@@ -28,7 +28,7 @@
       "n": 14
     },
     {
-      "label": "Accuse",
+      "label": "Attack cybernetically",
       "n": 12
     }
   ],
@@ -56,17 +56,6 @@
       "outlets": 3
     },
     {
-      "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea p\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Saudi Arabia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 3
-    },
-    {
       "title": "Israel says it will seek first death penalty against a Palestinian since am\u2026",
       "source": "SCMP",
       "risk": 10,
@@ -86,6 +75,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pa\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Pakistan \u2192 Saudi Arabia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
       "outlets": 2
     },
     {
