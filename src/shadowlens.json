@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-29 09:38 UTC",
-  "feed_time": "2026-11-29T09:38:36.182302",
-  "total": 829,
-  "coded": 211,
-  "outlets": 66,
+  "updated": "2026-11-29 10:39 UTC",
+  "feed_time": "2026-11-29T10:38:45.493839",
+  "total": 831,
+  "coded": 216,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 112,
+    "material conflict": 114,
     "verbal conflict": 47,
-    "verbal cooperation": 44,
-    "material cooperation": 8
+    "verbal cooperation": 46,
+    "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 21
     },
     {
       "label": "Use conventional military force",
@@ -24,25 +24,25 @@
       "n": 14
     },
     {
-      "label": "Appeal",
-      "n": 11
+      "label": "Attack cybernetically",
+      "n": 12
     },
     {
-      "label": "Attack cybernetically",
-      "n": 11
+      "label": "Consult",
+      "n": 12
     }
   ],
   "ticker": [
     {
-      "title": "Iran used Musk\u2019s Starlink to support attacks on US forces at start of war -\u2026",
-      "source": "Jerusalem Post",
+      "title": "Iran used Musk's Starlink system in attacks on US forces, report says",
+      "source": "MEE",
       "risk": 10,
       "dyad": "Iran \u2192 United States",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
@@ -67,8 +67,30 @@
       "outlets": 2
     },
     {
-      "title": "Palestinian killed, 5 others wounded in Israel\u2019s ongoing ceasefire violatio\u2026",
+      "title": "Ukraine used Israeli technology for major attack on Russia amid Starlink sp\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Pakistan deploys troops to Saudi Arabia in face of growing attacks by Houth\u2026",
       "source": "Anadolu Agency",
+      "risk": 10,
+      "dyad": "Yemen \u2192 Pakistan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Palestinian killed, three others wounded in Israeli attacks on Gaza",
+      "source": "MEE",
       "risk": 10,
       "dyad": "Palestine \u2192 Israel",
       "code": "180",
@@ -97,28 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
