@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-29 22:50 UTC",
-  "feed_time": "2026-11-29T22:50:44.033374",
-  "total": 804,
-  "coded": 216,
-  "outlets": 66,
+  "updated": "2026-11-29 23:51 UTC",
+  "feed_time": "2026-11-29T23:50:42.045569",
+  "total": 800,
+  "coded": 209,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 104,
-    "verbal conflict": 47,
-    "verbal cooperation": 58,
-    "material cooperation": 7
+    "material conflict": 102,
+    "verbal conflict": 44,
+    "verbal cooperation": 57,
+    "material cooperation": 6
   },
   "top_labels": [
     {
@@ -16,19 +16,19 @@
       "n": 21
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 14
-    },
-    {
       "label": "Use conventional military force",
       "n": 14
     },
     {
-      "label": "Threaten",
-      "n": 12
+      "label": "Employ aerial weapons",
+      "n": 13
     },
     {
       "label": "Appeal",
+      "n": 12
+    },
+    {
+      "label": "Attack cybernetically",
       "n": 12
     }
   ],
