@@ -1,31 +1,31 @@
 {
-  "updated": "2026-11-29 19:47 UTC",
-  "feed_time": "2026-11-29T19:47:43.600938",
-  "total": 810,
-  "coded": 221,
+  "updated": "2026-11-29 20:48 UTC",
+  "feed_time": "2026-11-29T20:47:45.642076",
+  "total": 781,
+  "coded": 208,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 104,
-    "verbal conflict": 48,
-    "verbal cooperation": 59,
-    "material cooperation": 10
+    "material conflict": 102,
+    "verbal conflict": 42,
+    "verbal cooperation": 56,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 21
     },
     {
       "label": "Employ aerial weapons",
-      "n": 16
-    },
-    {
-      "label": "Use conventional military force",
       "n": 14
     },
     {
       "label": "Appeal",
-      "n": 14
+      "n": 13
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 12
     },
     {
       "label": "Attack cybernetically",
@@ -45,17 +45,6 @@
       "outlets": 4
     },
     {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
       "title": "Israel says it will seek first death penalty against a Palestinian since am\u2026",
       "source": "SCMP",
       "risk": 10,
@@ -65,6 +54,17 @@
       "quad": null,
       "goldstein": null,
       "outlets": 3
+    },
+    {
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
     },
     {
       "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on wit\u2026",
