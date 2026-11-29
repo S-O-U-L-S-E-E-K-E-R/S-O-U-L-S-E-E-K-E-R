@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-29 17:45 UTC",
-  "feed_time": "2026-11-29T17:44:43.366063",
-  "total": 815,
-  "coded": 229,
-  "outlets": 65,
+  "updated": "2026-11-29 18:46 UTC",
+  "feed_time": "2026-11-29T18:45:51.082405",
+  "total": 814,
+  "coded": 227,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 114,
-    "verbal conflict": 52,
-    "verbal cooperation": 52,
+    "material conflict": 108,
+    "verbal conflict": 51,
+    "verbal cooperation": 57,
     "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
@@ -21,7 +21,7 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 16
+      "n": 14
     },
     {
       "label": "Appeal",
@@ -56,6 +56,17 @@
       "outlets": 3
     },
     {
+      "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea p\u2026",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Pakistan \u2192 Saudi Arabia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 3
+    },
+    {
       "title": "Israel says it will seek first death penalty against a Palestinian since am\u2026",
       "source": "SCMP",
       "risk": 10,
@@ -67,17 +78,6 @@
       "outlets": 3
     },
     {
-      "title": "Myanmar military airstrikes on wedding and market kill at least 30",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Myanmar",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
       "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on wit\u2026",
       "source": "France24",
       "risk": 10,
@@ -86,17 +86,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea p\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Saudi Arabia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 2
     },
     {
@@ -113,6 +102,17 @@
     {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
       "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "",
       "code": null,
