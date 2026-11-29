@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-29 13:42 UTC",
-  "feed_time": "2026-11-29T13:41:43.910646",
-  "total": 827,
+  "updated": "2026-11-29 14:42 UTC",
+  "feed_time": "2026-11-29T14:42:43.668577",
+  "total": 826,
   "coded": 221,
-  "outlets": 65,
+  "outlets": 64,
   "quad_hist": {
     "material conflict": 109,
     "verbal conflict": 54,
-    "verbal cooperation": 48,
-    "material cooperation": 10
+    "verbal cooperation": 46,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Employ aerial weapons",
-      "n": 17
+      "n": 19
     },
     {
       "label": "Use conventional military force",
@@ -25,14 +25,25 @@
     },
     {
       "label": "Appeal",
-      "n": 14
+      "n": 16
     },
     {
-      "label": "Consult",
-      "n": 13
+      "label": "Attack cybernetically",
+      "n": 12
     }
   ],
   "ticker": [
+    {
+      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houth\u2026",
+      "source": "NPR World",
+      "risk": 10,
+      "dyad": "Pakistan \u2192 Saudi Arabia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 4
+    },
     {
       "title": "Iran used Musk's Starlink system in attacks on US forces, report says",
       "source": "MEE",
@@ -67,28 +78,6 @@
       "outlets": 3
     },
     {
-      "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houth\u2026",
-      "source": "NPR World",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Saudi Arabia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 3
-    },
-    {
-      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
       "title": "Pakistan sends troops to Saudi Arabia as Yemen's Houthis threaten Red Sea p\u2026",
       "source": "France24",
       "risk": 10,
@@ -120,6 +109,17 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 2
+    },
+    {
+      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
     }
   ]
 }
