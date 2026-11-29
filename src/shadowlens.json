@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-29 21:49 UTC",
-  "feed_time": "2026-11-29T21:48:45.576382",
-  "total": 803,
-  "coded": 214,
-  "outlets": 67,
+  "updated": "2026-11-29 22:50 UTC",
+  "feed_time": "2026-11-29T22:50:44.033374",
+  "total": 804,
+  "coded": 216,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 105,
-    "verbal conflict": 45,
-    "verbal cooperation": 57,
+    "material conflict": 104,
+    "verbal conflict": 47,
+    "verbal cooperation": 58,
     "material cooperation": 7
   },
   "top_labels": [
@@ -17,14 +17,14 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 16
+      "n": 14
     },
     {
       "label": "Use conventional military force",
-      "n": 13
+      "n": 14
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Threaten",
       "n": 12
     },
     {
@@ -45,6 +45,17 @@
       "outlets": 4
     },
     {
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
       "title": "Israel says it will seek first death penalty against a Palestinian since am\u2026",
       "source": "SCMP",
       "risk": 10,
@@ -54,17 +65,6 @@
       "quad": null,
       "goldstein": null,
       "outlets": 3
-    },
-    {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
     },
     {
       "title": "Russia continues to hammer Ukraine with deadly strikes, Kyiv presses on wit\u2026",
