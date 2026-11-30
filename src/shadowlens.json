@@ -1,38 +1,49 @@
 {
-  "updated": "2026-11-30 14:04 UTC",
-  "feed_time": "2026-11-30T14:03:51.079728",
-  "total": 821,
-  "coded": 217,
+  "updated": "2026-11-30 15:05 UTC",
+  "feed_time": "2026-11-30T15:04:48.091362",
+  "total": 827,
+  "coded": 223,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 103,
-    "verbal conflict": 43,
-    "verbal cooperation": 67,
-    "material cooperation": 4
+    "material conflict": 108,
+    "verbal conflict": 40,
+    "verbal cooperation": 68,
+    "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 19
+      "n": 20
     },
     {
       "label": "Use conventional military force",
       "n": 15
     },
     {
-      "label": "Threaten",
+      "label": "Appeal",
       "n": 14
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
+      "n": 14
     },
     {
-      "label": "Mobilize armed forces",
-      "n": 12
+      "label": "Arrest, detain or charge",
+      "n": 14
     }
   ],
   "ticker": [
+    {
+      "title": "French court upholds former French president Sarkozy's jail term over Libya\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "France \u2192 Libya",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
+      "outlets": 3
+    },
     {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houth\u2026",
       "source": "NPR World",
@@ -100,18 +111,7 @@
       "outlets": 1
     },
     {
-      "title": "'Dangerous game': Bilawal warns federal ministers on consequences of talkin\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 1
-    },
-    {
-      "title": "PM Shehbaz departs on 4-day official visit to Russia, scheduled to meet Put\u2026",
+      "title": "PM Shehbaz arrives in Russia on 4-day official visit, scheduled to meet Put\u2026",
       "source": "Dawn",
       "risk": 10,
       "dyad": "Russia",
