@@ -1,13 +1,13 @@
 {
-  "updated": "2026-11-30 10:00 UTC",
-  "feed_time": "2026-11-30T10:00:44.058830",
-  "total": 817,
-  "coded": 223,
-  "outlets": 68,
+  "updated": "2026-11-30 11:01 UTC",
+  "feed_time": "2026-11-30T11:00:43.624751",
+  "total": 816,
+  "coded": 224,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 108,
-    "verbal conflict": 43,
-    "verbal cooperation": 63,
+    "material conflict": 105,
+    "verbal conflict": 45,
+    "verbal cooperation": 65,
     "material cooperation": 9
   },
   "top_labels": [
@@ -17,32 +17,32 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 19
+      "n": 18
     },
     {
-      "label": "Appeal",
+      "label": "Threaten",
       "n": 13
     },
     {
       "label": "Mobilize armed forces",
-      "n": 11
+      "n": 12
     },
     {
-      "label": "Arrest, detain or charge",
+      "label": "Employ aerial weapons",
       "n": 11
     }
   ],
   "ticker": [
     {
-      "title": "Israel approves 'pilot' deployment of Gaza force part of US-backed ceasefire",
-      "source": "Dawn",
+      "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pa\u2026",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
+      "dyad": "Pakistan \u2192 Saudi Arabia",
       "code": "154",
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 4
+      "outlets": 3
     },
     {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houth\u2026",
@@ -56,26 +56,15 @@
       "outlets": 2
     },
     {
-      "title": "Pakistan sends troops to Saudi Arabia as Houthi attacks test new defence pa\u2026",
-      "source": "MEE",
+      "title": "Russia hunts for Ukraine 'mothership' that launched drones to strike naval\u2026",
+      "source": "Times of India",
       "risk": 10,
-      "dyad": "Pakistan \u2192 Saudi Arabia",
-      "code": "154",
-      "label": "Mobilize armed forces",
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
       "quad": "material conflict",
-      "goldstein": -7.2,
+      "goldstein": -10.0,
       "outlets": 2
-    },
-    {
-      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
     },
     {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -112,6 +101,17 @@
     },
     {
       "title": "Ebola death toll tops 6,000 in DR Congo\u2019s worst outbreak on record",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Live: Saudi-led coalition, Houthis trade strikes after evacuation warnings",
       "source": "France24",
       "risk": 10,
       "dyad": "",
