@@ -1,35 +1,35 @@
 {
-  "updated": "2026-11-30 08:59 UTC",
-  "feed_time": "2026-11-30T08:59:36.176981",
-  "total": 813,
-  "coded": 213,
+  "updated": "2026-11-30 10:00 UTC",
+  "feed_time": "2026-11-30T10:00:44.058830",
+  "total": 817,
+  "coded": 223,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 97,
+    "material conflict": 108,
     "verbal conflict": 43,
-    "verbal cooperation": 66,
-    "material cooperation": 7
+    "verbal cooperation": 63,
+    "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 22
     },
     {
       "label": "Use conventional military force",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Appeal",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Mobilize armed forces",
       "n": 11
     },
     {
-      "label": "Threaten",
-      "n": 10
+      "label": "Arrest, detain or charge",
+      "n": 11
     }
   ],
   "ticker": [
