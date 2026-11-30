@@ -1,35 +1,35 @@
 {
-  "updated": "2026-11-30 07:58 UTC",
-  "feed_time": "2026-11-30T07:58:43.751785",
-  "total": 816,
-  "coded": 210,
+  "updated": "2026-11-30 08:59 UTC",
+  "feed_time": "2026-11-30T08:59:36.176981",
+  "total": 813,
+  "coded": 213,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 46,
-    "verbal cooperation": 67,
+    "material conflict": 97,
+    "verbal conflict": 43,
+    "verbal cooperation": 66,
     "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 18
+      "n": 20
     },
     {
       "label": "Use conventional military force",
-      "n": 17
+      "n": 18
     },
     {
       "label": "Appeal",
       "n": 14
     },
     {
-      "label": "Threaten",
-      "n": 12
+      "label": "Mobilize armed forces",
+      "n": 11
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 11
+      "label": "Threaten",
+      "n": 10
     }
   ],
   "ticker": [
@@ -43,17 +43,6 @@
       "quad": "material conflict",
       "goldstein": -7.2,
       "outlets": 4
-    },
-    {
-      "title": "Watch: US strikes Iranian sea drone attempting to lay mines in Hormuz",
-      "source": "Times of India",
-      "risk": 10,
-      "dyad": "United States \u2192 United States",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 3
     },
     {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houth\u2026",
@@ -76,6 +65,17 @@
       "quad": "material conflict",
       "goldstein": -7.2,
       "outlets": 2
+    },
+    {
+      "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
+      "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
     },
     {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
