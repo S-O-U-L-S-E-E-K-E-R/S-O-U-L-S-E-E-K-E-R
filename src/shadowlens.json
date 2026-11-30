@@ -1,35 +1,35 @@
 {
-  "updated": "2026-11-30 11:01 UTC",
-  "feed_time": "2026-11-30T11:00:43.624751",
-  "total": 816,
-  "coded": 224,
+  "updated": "2026-11-30 12:02 UTC",
+  "feed_time": "2026-11-30T12:02:43.191614",
+  "total": 819,
+  "coded": 222,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 105,
-    "verbal conflict": 45,
-    "verbal cooperation": 65,
-    "material cooperation": 9
+    "material conflict": 104,
+    "verbal conflict": 47,
+    "verbal cooperation": 64,
+    "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 20
     },
     {
       "label": "Use conventional military force",
-      "n": 18
+      "n": 17
     },
     {
       "label": "Threaten",
       "n": 13
     },
     {
-      "label": "Mobilize armed forces",
+      "label": "Employ aerial weapons",
       "n": 12
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 11
+      "label": "Arrest, detain or charge",
+      "n": 12
     }
   ],
   "ticker": [
@@ -53,17 +53,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 2
-    },
-    {
-      "title": "Russia hunts for Ukraine 'mothership' that launched drones to strike naval\u2026",
-      "source": "Times of India",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 2
     },
     {
@@ -111,8 +100,19 @@
       "outlets": 1
     },
     {
-      "title": "Live: Saudi-led coalition, Houthis trade strikes after evacuation warnings",
-      "source": "France24",
+      "title": "Russian forces strike Ukrainian UAV assembly, launch sites over past day \u2014\u2026",
+      "source": "TASS",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Belarus takes note of EU's confrontational policy toward Russia \u2014 defense c\u2026",
+      "source": "TASS",
       "risk": 10,
       "dyad": "",
       "code": null,
