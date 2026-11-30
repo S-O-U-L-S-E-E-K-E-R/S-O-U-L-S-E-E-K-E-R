@@ -1,20 +1,16 @@
 {
-  "updated": "2026-11-30 20:10 UTC",
-  "feed_time": "2026-11-30T20:09:51.087370",
+  "updated": "2026-11-30 21:11 UTC",
+  "feed_time": "2026-11-30T21:10:46.467850",
   "total": 824,
-  "coded": 229,
+  "coded": 219,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 102,
-    "verbal conflict": 48,
-    "verbal cooperation": 71,
-    "material cooperation": 8
+    "material conflict": 97,
+    "verbal conflict": 49,
+    "verbal cooperation": 64,
+    "material cooperation": 9
   },
   "top_labels": [
-    {
-      "label": "Use unconventional violence",
-      "n": 18
-    },
     {
       "label": "Employ aerial weapons",
       "n": 16
@@ -24,15 +20,30 @@
       "n": 15
     },
     {
-      "label": "Arrest, detain or charge",
+      "label": "Use unconventional violence",
       "n": 14
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Threaten",
       "n": 13
+    },
+    {
+      "label": "Mobilize armed forces",
+      "n": 12
     }
   ],
   "ticker": [
+    {
+      "title": "France prosecutors seek 17 years in prison for Islamic State propagandist",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 3
+    },
     {
       "title": "French court upholds former French president Sarkozy's jail term over Libya\u2026",
       "source": "Dawn",
@@ -42,7 +53,18 @@
       "label": "Appeal",
       "quad": "verbal cooperation",
       "goldstein": 3.0,
-      "outlets": 4
+      "outlets": 3
+    },
+    {
+      "title": "Three Palestinians killed in Israeli attacks on Gaza, including a mother an\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Palestine \u2192 Israel",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
     },
     {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houth\u2026",
@@ -67,25 +89,14 @@
       "outlets": 2
     },
     {
-      "title": "Three Palestinians killed in Israeli attacks on Gaza, including a mother an\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Palestine \u2192 Israel",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Are Yemen\u2019s warring parties any closer to peace as they trade attacks?",
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
       "source": "AlJazeera",
       "risk": 10,
-      "dyad": "Yemen",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     },
     {
@@ -108,17 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make c\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "191",
-      "label": "Impose blockade",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
