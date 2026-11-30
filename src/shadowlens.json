@@ -1,31 +1,31 @@
 {
-  "updated": "2026-11-30 21:11 UTC",
-  "feed_time": "2026-11-30T21:10:46.467850",
+  "updated": "2026-11-30 22:12 UTC",
+  "feed_time": "2026-11-30T22:12:43.763262",
   "total": 824,
-  "coded": 219,
+  "coded": 225,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 49,
-    "verbal cooperation": 64,
-    "material cooperation": 9
+    "material conflict": 98,
+    "verbal conflict": 53,
+    "verbal cooperation": 63,
+    "material cooperation": 11
   },
   "top_labels": [
     {
-      "label": "Employ aerial weapons",
-      "n": 16
+      "label": "Threaten",
+      "n": 17
     },
     {
-      "label": "Appeal",
-      "n": 15
+      "label": "Employ aerial weapons",
+      "n": 17
     },
     {
       "label": "Use unconventional violence",
-      "n": 14
+      "n": 15
     },
     {
-      "label": "Threaten",
-      "n": 13
+      "label": "Appeal",
+      "n": 14
     },
     {
       "label": "Mobilize armed forces",
@@ -92,11 +92,11 @@
       "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
       "source": "AlJazeera",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Germany \u2192 Ukraine",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     },
     {
