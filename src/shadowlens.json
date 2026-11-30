@@ -1,35 +1,35 @@
 {
-  "updated": "2026-11-30 19:09 UTC",
-  "feed_time": "2026-11-30T19:08:45.845438",
-  "total": 818,
-  "coded": 217,
-  "outlets": 67,
+  "updated": "2026-11-30 20:10 UTC",
+  "feed_time": "2026-11-30T20:09:51.087370",
+  "total": 824,
+  "coded": 229,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 103,
+    "material conflict": 102,
     "verbal conflict": 48,
-    "verbal cooperation": 60,
-    "material cooperation": 6
+    "verbal cooperation": 71,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Employ aerial weapons",
+      "n": 16
+    },
+    {
+      "label": "Appeal",
       "n": 15
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
-    },
-    {
-      "label": "Attack cybernetically",
       "n": 14
     },
     {
-      "label": "Mobilize armed forces",
-      "n": 12
+      "label": "Attack cybernetically",
+      "n": 13
     }
   ],
   "ticker": [
@@ -56,14 +56,14 @@
       "outlets": 2
     },
     {
-      "title": "Israel approves 'pilot' deployment of Gaza force part of US-backed ceasefire",
-      "source": "Dawn",
+      "title": "Israel says it will seek death penalty against Palestinian for first time",
+      "source": "France24",
       "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 2
     },
     {
