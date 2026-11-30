@@ -1,14 +1,14 @@
 {
-  "updated": "2026-11-30 05:56 UTC",
-  "feed_time": "2026-11-30T05:56:36.054585",
-  "total": 796,
-  "coded": 217,
+  "updated": "2026-11-30 06:57 UTC",
+  "feed_time": "2026-11-30T06:56:36.019720",
+  "total": 800,
+  "coded": 212,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 96,
-    "verbal conflict": 43,
-    "verbal cooperation": 74,
-    "material cooperation": 4
+    "material conflict": 90,
+    "verbal conflict": 45,
+    "verbal cooperation": 71,
+    "material cooperation": 6
   },
   "top_labels": [
     {
@@ -21,14 +21,14 @@
     },
     {
       "label": "Appeal",
-      "n": 14
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Threaten",
+      "n": 11
+    },
+    {
+      "label": "Attack cybernetically",
       "n": 11
     }
   ],
@@ -56,17 +56,6 @@
       "outlets": 4
     },
     {
-      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
       "title": "Watch: US strikes Iranian sea drone attempting to lay mines in Hormuz",
       "source": "Times of India",
       "risk": 10,
@@ -92,11 +81,11 @@
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
       "source": "Guardian World",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Islamic \u2192 Somalia",
+      "code": "051",
+      "label": "Praise or endorse",
+      "quad": "verbal cooperation",
+      "goldstein": 3.4,
       "outlets": 1
     },
     {
@@ -111,14 +100,25 @@
       "outlets": 1
     },
     {
-      "title": "Ukraine war briefing: Russian attacks kill five as teenager pulled alive fr\u2026",
-      "source": "Guardian Top",
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
       "quad": "material conflict",
-      "goldstein": -9.0,
+      "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Ebola death toll tops 6,000 in DR Congo\u2019s worst outbreak on record",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
