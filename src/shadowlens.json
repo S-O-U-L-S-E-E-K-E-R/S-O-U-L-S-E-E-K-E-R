@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-30 03:55 UTC",
-  "feed_time": "2026-11-30T03:54:43.764243",
-  "total": 795,
-  "coded": 211,
+  "updated": "2026-11-30 04:55 UTC",
+  "feed_time": "2026-11-30T04:55:43.605721",
+  "total": 798,
+  "coded": 218,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 106,
-    "verbal conflict": 40,
-    "verbal cooperation": 60,
-    "material cooperation": 5
+    "material conflict": 98,
+    "verbal conflict": 43,
+    "verbal cooperation": 71,
+    "material cooperation": 6
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 19
     },
     {
       "label": "Use conventional military force",
-      "n": 17
+      "n": 15
     },
     {
       "label": "Appeal",
@@ -25,11 +25,11 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Threaten",
-      "n": 12
+      "n": 11
     }
   ],
   "ticker": [
@@ -56,8 +56,8 @@
       "outlets": 3
     },
     {
-      "title": "Israeli military says it will seek first death penalty against Palestinian",
-      "source": "Dawn",
+      "title": "Watch: US strikes Iranian sea drone attempting to lay mines in Hormuz",
+      "source": "Times of India",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -76,6 +76,17 @@
       "quad": "material conflict",
       "goldstein": -7.2,
       "outlets": 2
+    },
+    {
+      "title": "Iran war live: US claims to destroy Iranian mine-laying drone in Hormuz",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
     },
     {
       "title": "Israeli Strike Kills 2 Workers at Gaza Clinic, Doctors Without Borders Says",
@@ -108,17 +119,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "\u2018You\u2019re constantly on alert\u2019: keeping Ukraine\u2019s trains running under threat\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
