@@ -1,35 +1,35 @@
 {
-  "updated": "2026-11-30 16:06 UTC",
-  "feed_time": "2026-11-30T16:05:45.751316",
-  "total": 835,
-  "coded": 220,
+  "updated": "2026-11-30 17:07 UTC",
+  "feed_time": "2026-11-30T17:06:45.469299",
+  "total": 827,
+  "coded": 209,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 103,
-    "verbal conflict": 43,
-    "verbal cooperation": 65,
+    "material conflict": 102,
+    "verbal conflict": 45,
+    "verbal cooperation": 53,
     "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 19
-    },
-    {
-      "label": "Appeal",
-      "n": 16
+      "n": 20
     },
     {
       "label": "Employ aerial weapons",
-      "n": 15
-    },
-    {
-      "label": "Use conventional military force",
-      "n": 14
+      "n": 16
     },
     {
       "label": "Arrest, detain or charge",
+      "n": 14
+    },
+    {
+      "label": "Appeal",
       "n": 13
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 12
     }
   ],
   "ticker": [
@@ -64,6 +64,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 2
+    },
+    {
+      "title": "Trump: Israel shouldn't attack Iran before new government is formed",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Iran",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "Impose blockade",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
