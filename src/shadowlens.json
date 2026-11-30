@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-30 17:07 UTC",
-  "feed_time": "2026-11-30T17:06:45.469299",
-  "total": 827,
-  "coded": 209,
+  "updated": "2026-11-30 18:08 UTC",
+  "feed_time": "2026-11-30T18:08:36.339328",
+  "total": 825,
+  "coded": 210,
   "outlets": 69,
   "quad_hist": {
     "material conflict": 102,
-    "verbal conflict": 45,
-    "verbal cooperation": 53,
-    "material cooperation": 9
+    "verbal conflict": 46,
+    "verbal cooperation": 57,
+    "material cooperation": 5
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
@@ -29,7 +29,7 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 12
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Appeal",
       "quad": "verbal cooperation",
       "goldstein": 3.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
       "title": "Pakistan to send troops to Saudi Arabia to bolster defenses following Houth\u2026",
@@ -67,10 +67,10 @@
       "outlets": 2
     },
     {
-      "title": "Trump: Israel shouldn't attack Iran before new government is formed",
+      "title": "Three Palestinians killed in Israeli attacks on Gaza, including a mother an\u2026",
       "source": "MEE",
       "risk": 10,
-      "dyad": "Israel \u2192 Iran",
+      "dyad": "Palestine \u2192 Israel",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
