@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-01 18:28 UTC",
-  "feed_time": "2026-12-01T18:27:51.219200",
-  "total": 808,
-  "coded": 216,
+  "updated": "2026-12-01 19:29 UTC",
+  "feed_time": "2026-12-01T19:28:50.063535",
+  "total": 810,
+  "coded": 219,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 88,
-    "verbal conflict": 49,
-    "verbal cooperation": 66,
-    "material cooperation": 13
+    "material conflict": 89,
+    "verbal conflict": 46,
+    "verbal cooperation": 72,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Appeal",
-      "n": 14
+      "n": 17
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Threaten",
@@ -29,7 +29,7 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 12
+      "n": 11
     }
   ],
   "ticker": [
@@ -64,18 +64,7 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Delivery of Patriot missiles to Ukraine \u2018depends solely\u2019 on Hegseth, Zelens\u2026",
-      "source": "DefenseNews",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Newspaper",
-      "code": "013",
-      "label": "Make optimistic comment",
-      "quad": "verbal cooperation",
-      "goldstein": 0.4,
-      "outlets": 2
+      "outlets": 3
     },
     {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -119,6 +108,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Israeli militants burn nativity scene in \u2018acts of terrorism\u2019 at West Bank c\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
