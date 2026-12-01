@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-01 20:30 UTC",
-  "feed_time": "2026-12-01T20:29:47.855312",
-  "total": 799,
-  "coded": 204,
-  "outlets": 68,
+  "updated": "2026-12-01 21:30 UTC",
+  "feed_time": "2026-12-01T21:29:45.575473",
+  "total": 824,
+  "coded": 209,
+  "outlets": 69,
   "quad_hist": {
     "material conflict": 92,
-    "verbal conflict": 42,
-    "verbal cooperation": 61,
-    "material cooperation": 9
+    "verbal conflict": 48,
+    "verbal cooperation": 59,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
-    },
-    {
-      "label": "Appeal",
-      "n": 14
+      "n": 23
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
+      "n": 12
+    },
+    {
+      "label": "Appeal",
+      "n": 12
     },
     {
       "label": "Threaten",
       "n": 11
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Criticize or denounce",
       "n": 10
     }
   ],
@@ -89,7 +89,7 @@
       "outlets": 1
     },
     {
-      "title": "\u2018This civilisation is going to collapse\u2019: the philosopher rethinking the fi\u2026",
+      "title": "Fascism won\u2019t be defeated by economic centrism \u2013 look at the far right\u2019s vi\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
@@ -100,18 +100,18 @@
       "outlets": 1
     },
     {
-      "title": "Did teargas attacks by French riot police cause multiple miscarriages? Unti\u2026",
+      "title": "Israeli militants burn nativity scene in \u2018acts of terrorism\u2019 at West Bank c\u2026",
       "source": "Guardian Top",
       "risk": 10,
-      "dyad": "France",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     },
     {
-      "title": "Israeli militants burn nativity scene in \u2018acts of terrorism\u2019 at West Bank c\u2026",
+      "title": "\u2018This civilisation is going to collapse\u2019: the philosopher rethinking the fi\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
