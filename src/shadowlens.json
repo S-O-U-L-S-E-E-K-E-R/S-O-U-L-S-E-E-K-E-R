@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-01 17:27 UTC",
-  "feed_time": "2026-12-01T17:26:45.745413",
-  "total": 816,
-  "coded": 212,
+  "updated": "2026-12-01 18:28 UTC",
+  "feed_time": "2026-12-01T18:27:51.219200",
+  "total": 808,
+  "coded": 216,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 87,
-    "verbal conflict": 48,
+    "material conflict": 88,
+    "verbal conflict": 49,
     "verbal cooperation": 66,
-    "material cooperation": 11
+    "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 17
+      "n": 18
     },
     {
       "label": "Appeal",
-      "n": 15
-    },
-    {
-      "label": "Threaten",
       "n": 14
     },
     {
       "label": "Employ aerial weapons",
+      "n": 13
+    },
+    {
+      "label": "Threaten",
       "n": 12
     },
     {
@@ -33,17 +33,6 @@
     }
   ],
   "ticker": [
-    {
-      "title": "Israeli settlers torch churches and target Christian communities in West Ba\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 7
-    },
     {
       "title": "Russia strikes key Ukrainian bridge in major daytime attack",
       "source": "BBC World",
@@ -65,6 +54,17 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
+    },
+    {
+      "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
+      "source": "DefenseNews",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
     },
     {
       "title": "Delivery of Patriot missiles to Ukraine \u2018depends solely\u2019 on Hegseth, Zelens\u2026",
@@ -100,17 +100,6 @@
       "outlets": 1
     },
     {
-      "title": "Did teargas attacks by French riot police cause multiple miscarriages? Unti\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "France",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
       "title": "\u2018This civilisation is going to collapse\u2019: the philosopher rethinking the fi\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Did teargas attacks by French riot police cause multiple miscarriages? Unti\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "France",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
