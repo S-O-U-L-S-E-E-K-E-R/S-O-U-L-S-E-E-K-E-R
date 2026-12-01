@@ -1,49 +1,38 @@
 {
-  "updated": "2026-12-01 12:24 UTC",
-  "feed_time": "2026-12-01T12:23:44.193687",
-  "total": 822,
-  "coded": 208,
+  "updated": "2026-12-01 13:25 UTC",
+  "feed_time": "2026-12-01T13:24:45.705407",
+  "total": 816,
+  "coded": 212,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 53,
-    "verbal cooperation": 57,
-    "material cooperation": 8
+    "material conflict": 94,
+    "verbal conflict": 55,
+    "verbal cooperation": 53,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Threaten",
-      "n": 18
-    },
-    {
-      "label": "Accuse",
-      "n": 14
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
+      "n": 19
     },
     {
       "label": "Appeal",
+      "n": 13
+    },
+    {
+      "label": "Employ aerial weapons",
       "n": 12
+    },
+    {
+      "label": "Accuse",
+      "n": 11
     }
   ],
   "ticker": [
-    {
-      "title": "UN finds evidence of Israeli war crimes in Lebanon carried out since March",
-      "source": "TASS",
-      "risk": 10,
-      "dyad": "UN \u2192 Israel",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 9
-    },
     {
       "title": "Israeli settlers torch churches and target Christian communities in West Ba\u2026",
       "source": "MEE",
@@ -53,18 +42,18 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 7
+      "outlets": 9
     },
     {
-      "title": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia close\u2026",
-      "source": "Guardian World",
+      "title": "UN finds evidence of Israeli war crimes in Lebanon carried out since March",
+      "source": "TASS",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 4
+      "dyad": "UN \u2192 Israel",
+      "code": "090",
+      "label": "Investigate",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 7
     },
     {
       "title": "UN report accuses Israel of war crimes in Lebanon, Israel dismisses finding\u2026",
@@ -75,18 +64,29 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 3
+      "outlets": 5
     },
     {
-      "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
-      "source": "AlJazeera",
+      "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, U\u2026",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "United States",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "dyad": "United Kingdom \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
+      "goldstein": -9.0,
+      "outlets": 4
+    },
+    {
+      "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
+      "source": "RT",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 4
     },
     {
       "title": "The best history and politics books of 2026",
@@ -100,10 +100,10 @@
       "outlets": 2
     },
     {
-      "title": "Russia launches drones at Ukraine as Zelensky warns of ballistic missile th\u2026",
-      "source": "SCMP",
+      "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
+      "dyad": "Yemen \u2192 Saudi Arabia",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
@@ -111,14 +111,14 @@
       "outlets": 2
     },
     {
-      "title": "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand",
-      "source": "Dawn",
+      "title": "Nvidia\u2019s Jensen Huang to appear on Capitol Hill as hearings begin \u2013 US poli\u2026",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Israel",
-      "code": "042",
-      "label": "Make a visit",
-      "quad": "verbal cooperation",
-      "goldstein": 1.9,
+      "dyad": "Company \u2192 United States",
+      "code": "0831",
+      "label": "Accede to political reform",
+      "quad": "material cooperation",
+      "goldstein": 5.0,
       "outlets": 2
     }
   ]
