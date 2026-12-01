@@ -1,26 +1,26 @@
 {
-  "updated": "2026-11-30 23:13 UTC",
-  "feed_time": "2026-11-30T23:13:43.659799",
-  "total": 835,
-  "coded": 234,
+  "updated": "2026-12-01 00:14 UTC",
+  "feed_time": "2026-12-01T00:13:43.624739",
+  "total": 830,
+  "coded": 231,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 99,
-    "verbal conflict": 53,
+    "material conflict": 100,
+    "verbal conflict": 50,
     "verbal cooperation": 71,
-    "material cooperation": 11
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Threaten",
-      "n": 17
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 17
+      "n": 16
     },
     {
       "label": "Appeal",
+      "n": 16
+    },
+    {
+      "label": "Employ aerial weapons",
       "n": 16
     },
     {
@@ -28,7 +28,7 @@
       "n": 15
     },
     {
-      "label": "Consult",
+      "label": "Accuse",
       "n": 12
     }
   ],
