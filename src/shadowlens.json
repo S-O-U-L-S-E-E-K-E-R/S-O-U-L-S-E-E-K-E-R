@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-01 05:19 UTC",
-  "feed_time": "2026-12-01T05:18:43.822692",
-  "total": 835,
-  "coded": 221,
-  "outlets": 69,
+  "updated": "2026-12-01 06:20 UTC",
+  "feed_time": "2026-12-01T06:20:36.136205",
+  "total": 840,
+  "coded": 227,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 100,
-    "verbal conflict": 50,
-    "verbal cooperation": 63,
-    "material cooperation": 8
+    "material conflict": 103,
+    "verbal conflict": 53,
+    "verbal cooperation": 62,
+    "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Threaten",
-      "n": 17
-    },
-    {
-      "label": "Use unconventional violence",
-      "n": 15
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
-      "n": 12
+      "n": 14
     },
     {
       "label": "Appeal",
+      "n": 13
+    },
+    {
+      "label": "Use unconventional violence",
       "n": 12
     },
     {
-      "label": "Arrest, detain or charge",
+      "label": "Attack cybernetically",
       "n": 12
     }
   ],
@@ -48,11 +48,11 @@
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
       "source": "Guardian World",
       "risk": 10,
-      "dyad": "Islamic \u2192 Somalia",
-      "code": "051",
-      "label": "Praise or endorse",
-      "quad": "verbal cooperation",
-      "goldstein": 3.4,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     },
     {
