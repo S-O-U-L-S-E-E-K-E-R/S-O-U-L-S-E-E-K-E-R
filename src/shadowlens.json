@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01 21:30 UTC",
-  "feed_time": "2026-12-01T21:29:45.575473",
-  "total": 824,
-  "coded": 209,
+  "updated": "2026-12-01 22:31 UTC",
+  "feed_time": "2026-12-01T22:30:44.853296",
+  "total": 825,
+  "coded": 213,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 92,
-    "verbal conflict": 48,
-    "verbal cooperation": 59,
+    "material conflict": 91,
+    "verbal conflict": 50,
+    "verbal cooperation": 62,
     "material cooperation": 10
   },
   "top_labels": [
@@ -28,8 +28,8 @@
       "n": 11
     },
     {
-      "label": "Criticize or denounce",
-      "n": 10
+      "label": "Demonstrate or rally",
+      "n": 11
     }
   ],
   "ticker": [
@@ -100,7 +100,7 @@
       "outlets": 1
     },
     {
-      "title": "Israeli militants burn nativity scene in \u2018acts of terrorism\u2019 at West Bank c\u2026",
+      "title": "\u2018This civilisation is going to collapse\u2019: the philosopher rethinking the fi\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "\u2018This civilisation is going to collapse\u2019: the philosopher rethinking the fi\u2026",
-      "source": "Guardian Top",
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
       "outlets": 1
     }
   ]
