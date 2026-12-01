@@ -1,52 +1,63 @@
 {
-  "updated": "2026-12-01 11:23 UTC",
-  "feed_time": "2026-12-01T11:22:47.623515",
-  "total": 831,
-  "coded": 213,
+  "updated": "2026-12-01 12:24 UTC",
+  "feed_time": "2026-12-01T12:23:44.193687",
+  "total": 822,
+  "coded": 208,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 49,
-    "verbal cooperation": 61,
-    "material cooperation": 6
+    "material conflict": 90,
+    "verbal conflict": 53,
+    "verbal cooperation": 57,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 18
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 18
+    },
+    {
+      "label": "Accuse",
+      "n": 14
     },
     {
       "label": "Employ aerial weapons",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Appeal",
       "n": 12
-    },
-    {
-      "label": "Make a visit",
-      "n": 11
     }
   ],
   "ticker": [
     {
-      "title": "Israel committed war crimes in Lebanon, UN investigation finds",
-      "source": "Times of India",
+      "title": "UN finds evidence of Israeli war crimes in Lebanon carried out since March",
+      "source": "TASS",
       "risk": 10,
-      "dyad": "Israel \u2192 Lebanon",
-      "code": "090",
-      "label": "Investigate",
+      "dyad": "UN \u2192 Israel",
+      "code": "112",
+      "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 9
     },
     {
-      "title": "Live: At least four killed in Kyiv by Russian daytime strikes",
-      "source": "France24",
+      "title": "Israeli settlers torch churches and target Christian communities in West Ba\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 7
+    },
+    {
+      "title": "Russia launches wave of deadly attacks on Ukrainian cities as Estonia close\u2026",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
       "code": "180",
@@ -56,14 +67,14 @@
       "outlets": 4
     },
     {
-      "title": "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand",
-      "source": "Dawn",
+      "title": "UN report accuses Israel of war crimes in Lebanon, Israel dismisses finding\u2026",
+      "source": "Jerusalem Post",
       "risk": 10,
-      "dyad": "Israel",
-      "code": "042",
-      "label": "Make a visit",
-      "quad": "verbal cooperation",
-      "goldstein": 1.9,
+      "dyad": "UN \u2192 Israel",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 3
     },
     {
@@ -89,17 +100,6 @@
       "outlets": 2
     },
     {
-      "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships abroad",
-      "source": "RT",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
       "title": "Russia launches drones at Ukraine as Zelensky warns of ballistic missile th\u2026",
       "source": "SCMP",
       "risk": 10,
@@ -111,14 +111,14 @@
       "outlets": 2
     },
     {
-      "title": "UN alarmed as Myanmar military violence continues despite ICJ genocide ruli\u2026",
-      "source": "Anadolu Agency",
+      "title": "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "UN \u2192 Myanmar",
-      "code": "202",
-      "label": "Engage in mass killings",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "Israel",
+      "code": "042",
+      "label": "Make a visit",
+      "quad": "verbal cooperation",
+      "goldstein": 1.9,
       "outlets": 2
     }
   ]
