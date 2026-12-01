@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-01 07:20 UTC",
-  "feed_time": "2026-12-01T07:20:38.134151",
-  "total": 831,
-  "coded": 216,
-  "outlets": 69,
+  "updated": "2026-12-01 08:21 UTC",
+  "feed_time": "2026-12-01T08:20:45.158127",
+  "total": 823,
+  "coded": 207,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 53,
-    "verbal cooperation": 56,
+    "material conflict": 95,
+    "verbal conflict": 52,
+    "verbal cooperation": 50,
     "material cooperation": 10
   },
   "top_labels": [
@@ -17,22 +17,33 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 14
+      "n": 13
     },
     {
-      "label": "Appeal",
-      "n": 12
+      "label": "Arrest, detain or charge",
+      "n": 11
     },
     {
       "label": "Use unconventional violence",
       "n": 11
     },
     {
-      "label": "Arrest, detain or charge",
+      "label": "Attack cybernetically",
       "n": 11
     }
   ],
   "ticker": [
+    {
+      "title": "IRGC Navy says two tankers hit naval mines off the coast of Oman's Musandam",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Iran",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
     {
       "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
       "source": "AlJazeera",
@@ -64,17 +75,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Odesa\u2019s residents bear brunt of Black Sea blockade as Putin seeks to make c\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "191",
-      "label": "Impose blockade",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     },
     {
