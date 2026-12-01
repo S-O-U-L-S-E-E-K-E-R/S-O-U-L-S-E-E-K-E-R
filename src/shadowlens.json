@@ -1,58 +1,47 @@
 {
-  "updated": "2026-12-01 13:25 UTC",
-  "feed_time": "2026-12-01T13:24:45.705407",
-  "total": 816,
-  "coded": 212,
-  "outlets": 68,
+  "updated": "2026-12-01 14:25 UTC",
+  "feed_time": "2026-12-01T14:24:48.777862",
+  "total": 802,
+  "coded": 215,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 55,
-    "verbal cooperation": 53,
-    "material cooperation": 10
+    "material conflict": 90,
+    "verbal conflict": 59,
+    "verbal cooperation": 58,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 19
+      "n": 22
     },
     {
       "label": "Threaten",
-      "n": 19
+      "n": 20
     },
     {
       "label": "Appeal",
+      "n": 14
+    },
+    {
+      "label": "Criticize or denounce",
       "n": 13
     },
     {
       "label": "Employ aerial weapons",
       "n": 12
-    },
-    {
-      "label": "Accuse",
-      "n": 11
     }
   ],
   "ticker": [
     {
-      "title": "Israeli settlers torch churches and target Christian communities in West Ba\u2026",
-      "source": "MEE",
+      "title": "Israeli militants set fire to churches in West Bank \u2018acts of terrorism\u2019",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "Israel \u2192 Palestine",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 9
-    },
-    {
-      "title": "UN finds evidence of Israeli war crimes in Lebanon carried out since March",
-      "source": "TASS",
-      "risk": 10,
-      "dyad": "UN \u2192 Israel",
-      "code": "090",
-      "label": "Investigate",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
       "outlets": 7
     },
     {
@@ -64,18 +53,7 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 5
-    },
-    {
-      "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, U\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 4
+      "outlets": 7
     },
     {
       "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
@@ -87,6 +65,17 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 4
+    },
+    {
+      "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, U\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
     },
     {
       "title": "The best history and politics books of 2026",
@@ -111,14 +100,25 @@
       "outlets": 2
     },
     {
-      "title": "Nvidia\u2019s Jensen Huang to appear on Capitol Hill as hearings begin \u2013 US poli\u2026",
-      "source": "Guardian Top",
+      "title": "Russia launches massive missile attack on Ukraine, killing five and hitting\u2026",
+      "source": "DW",
       "risk": 10,
-      "dyad": "Company \u2192 United States",
-      "code": "0831",
-      "label": "Accede to political reform",
-      "quad": "material cooperation",
-      "goldstein": 5.0,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Delivery of Patriot missiles to Ukraine \u2018depends solely\u2019 on Hegseth, Zelens\u2026",
+      "source": "DefenseNews",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Newspaper",
+      "code": "013",
+      "label": "Make optimistic comment",
+      "quad": "verbal cooperation",
+      "goldstein": 0.4,
       "outlets": 2
     }
   ]
