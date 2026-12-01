@@ -1,48 +1,92 @@
 {
-  "updated": "2026-12-01 10:22 UTC",
-  "feed_time": "2026-12-01T10:22:43.957031",
+  "updated": "2026-12-01 11:23 UTC",
+  "feed_time": "2026-12-01T11:22:47.623515",
   "total": 831,
-  "coded": 210,
-  "outlets": 69,
+  "coded": 213,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 101,
-    "verbal conflict": 43,
-    "verbal cooperation": 59,
-    "material cooperation": 7
+    "material conflict": 97,
+    "verbal conflict": 49,
+    "verbal cooperation": 61,
+    "material cooperation": 6
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 20
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Appeal",
-      "n": 11
+      "n": 12
     },
     {
-      "label": "Consult",
-      "n": 10
+      "label": "Make a visit",
+      "n": 11
     }
   ],
   "ticker": [
     {
-      "title": "UN investigation says Israel likely committed war crimes in Lebanon",
-      "source": "AlJazeera",
+      "title": "Israel committed war crimes in Lebanon, UN investigation finds",
+      "source": "Times of India",
       "risk": 10,
-      "dyad": "UN \u2192 Israel",
+      "dyad": "Israel \u2192 Lebanon",
       "code": "090",
       "label": "Investigate",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 6
+      "outlets": 9
+    },
+    {
+      "title": "Live: At least four killed in Kyiv by Russian daytime strikes",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 4
+    },
+    {
+      "title": "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Israel",
+      "code": "042",
+      "label": "Make a visit",
+      "quad": "verbal cooperation",
+      "goldstein": 1.9,
+      "outlets": 3
+    },
+    {
+      "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "United States",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "The best history and politics books of 2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
     },
     {
       "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships abroad",
@@ -53,17 +97,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
-      "title": "Estonia closes land border with Russia; explosions reported in Kyiv \u2013 Europ\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Estonia \u2192 Russia",
-      "code": "172",
-      "label": "Impose administrative sanctio\u2026",
-      "quad": "material conflict",
-      "goldstein": -5.0,
       "outlets": 2
     },
     {
@@ -87,39 +120,6 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 2
-    },
-    {
-      "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Rivers overflow in Peru and Ecuador as powerful El Ni\u00f1o drenches region",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
     }
   ]
 }
