@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-01 14:25 UTC",
-  "feed_time": "2026-12-01T14:24:48.777862",
-  "total": 802,
-  "coded": 215,
-  "outlets": 49,
+  "updated": "2026-12-01 15:26 UTC",
+  "feed_time": "2026-12-01T15:25:45.585722",
+  "total": 815,
+  "coded": 211,
+  "outlets": 68,
   "quad_hist": {
     "material conflict": 90,
-    "verbal conflict": 59,
-    "verbal cooperation": 58,
-    "material cooperation": 8
+    "verbal conflict": 50,
+    "verbal cooperation": 61,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 19
     },
     {
       "label": "Threaten",
-      "n": 20
+      "n": 19
     },
     {
       "label": "Appeal",
       "n": 14
     },
     {
-      "label": "Criticize or denounce",
+      "label": "Employ aerial weapons",
       "n": 13
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Attack cybernetically",
       "n": 12
     }
   ],
   "ticker": [
     {
-      "title": "Israeli militants set fire to churches in West Bank \u2018acts of terrorism\u2019",
-      "source": "Guardian Top",
+      "title": "Israeli settlers torch churches and target Christian communities in West Ba\u2026",
+      "source": "MEE",
       "risk": 10,
       "dyad": "Israel \u2192 Palestine",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 7
+      "outlets": 8
     },
     {
       "title": "UN report accuses Israel of war crimes in Lebanon, Israel dismisses finding\u2026",
       "source": "Jerusalem Post",
       "risk": 10,
-      "dyad": "UN \u2192 Israel",
-      "code": "112",
-      "label": "Accuse",
+      "dyad": "Israel \u2192 Lebanon",
+      "code": "090",
+      "label": "Investigate",
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 7
@@ -67,6 +67,17 @@
       "outlets": 4
     },
     {
+      "title": "Russia launches massive missile attack on Ukraine, killing five and hitting\u2026",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
       "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, U\u2026",
       "source": "Guardian World",
       "risk": 10,
@@ -75,7 +86,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 3
+      "outlets": 2
     },
     {
       "title": "The best history and politics books of 2026",
@@ -93,17 +104,6 @@
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "Yemen \u2192 Saudi Arabia",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Russia launches massive missile attack on Ukraine, killing five and hitting\u2026",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
