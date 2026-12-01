@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-01 08:21 UTC",
-  "feed_time": "2026-12-01T08:20:45.158127",
-  "total": 823,
-  "coded": 207,
-  "outlets": 68,
+  "updated": "2026-12-01 09:21 UTC",
+  "feed_time": "2026-12-01T09:20:45.147096",
+  "total": 810,
+  "coded": 216,
+  "outlets": 50,
   "quad_hist": {
-    "material conflict": 95,
-    "verbal conflict": 52,
-    "verbal cooperation": 50,
-    "material cooperation": 10
+    "material conflict": 100,
+    "verbal conflict": 48,
+    "verbal cooperation": 59,
+    "material cooperation": 9
   },
   "top_labels": [
     {
+      "label": "Use unconventional violence",
+      "n": 16
+    },
+    {
       "label": "Threaten",
-      "n": 19
+      "n": 15
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
+      "n": 12
+    },
+    {
+      "label": "Appeal",
+      "n": 11
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 11
-    },
-    {
-      "label": "Use unconventional violence",
-      "n": 11
-    },
-    {
-      "label": "Attack cybernetically",
       "n": 11
     }
   ],
@@ -43,6 +43,17 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
+    },
+    {
+      "title": "UN alarmed as Myanmar military violence continues despite ICJ genocide ruli\u2026",
+      "source": "Anadolu Agency",
+      "risk": 10,
+      "dyad": "UN \u2192 Myanmar",
+      "code": "202",
+      "label": "Engage in mass killings",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
     },
     {
       "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
@@ -78,7 +89,18 @@
       "outlets": 1
     },
     {
-      "title": "The best history and politics books of 2026",
+      "title": "Estonia closes land border with Russia; Zelenskyy says Kyiv and other Ukrai\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Estonia \u2192 Russia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Israel has destroyed or damaged 98% of schools in Gaza, says Israeli rights\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
@@ -89,30 +111,8 @@
       "outlets": 1
     },
     {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "German Chancellor Merz warns Ukraine against expanding the war with Russia",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Germany \u2192 Ukraine",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 1
-    },
-    {
-      "title": "Ebola deaths in DR Congo top 6,000",
-      "source": "France24",
+      "title": "The best history and politics books of 2026",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
       "code": null,
