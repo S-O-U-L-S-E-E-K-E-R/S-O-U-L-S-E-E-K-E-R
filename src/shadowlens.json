@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-02 07:34 UTC",
-  "feed_time": "2026-12-02T07:33:51.121797",
-  "total": 825,
-  "coded": 225,
+  "updated": "2026-12-02 08:34 UTC",
+  "feed_time": "2026-12-02T08:34:44.149743",
+  "total": 823,
+  "coded": 226,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 54,
-    "verbal cooperation": 64,
-    "material cooperation": 13
+    "material conflict": 98,
+    "verbal conflict": 55,
+    "verbal cooperation": 62,
+    "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 24
+    },
+    {
+      "label": "Threaten",
+      "n": 13
     },
     {
       "label": "Arrest, detain or charge",
       "n": 12
-    },
-    {
-      "label": "Threaten",
-      "n": 11
     },
     {
       "label": "Investigate",
@@ -45,6 +45,17 @@
       "outlets": 6
     },
     {
+      "title": "Massive Ukraine drone attack kills at least three people in Russia, authori\u2026",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
+    },
+    {
       "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
       "source": "RT",
       "risk": 10,
@@ -56,14 +67,14 @@
       "outlets": 3
     },
     {
-      "title": "US air defenses failed to detect Iranian drone that killed six troops in at\u2026",
-      "source": "TASS",
+      "title": "US defenses failed to detect deadly Iranian drone in Kuwait that killed six\u2026",
+      "source": "Jerusalem Post",
       "risk": 10,
       "dyad": "United States \u2192 Iran",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "code": "090",
+      "label": "Investigate",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 3
     },
     {
@@ -78,6 +89,28 @@
       "outlets": 3
     },
     {
+      "title": "China, North Korea agree to tighten ties on 'historic' Kim visit: Xi",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "China \u2192 North Korea",
+      "code": "057",
+      "label": "Sign formal agreement",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
+      "outlets": 2
+    },
+    {
+      "title": "IRGC Navy says two oil tankers ablaze after hitting naval mines in Hormuz S\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
       "title": "Trump greenlights F-35 jets to Turkey after it agrees to give up S-400",
       "source": "MEE",
       "risk": 10,
@@ -87,39 +120,6 @@
       "quad": "verbal cooperation",
       "goldstein": 3.5,
       "outlets": 2
-    },
-    {
-      "title": "Two explosions rock Mexico\u2019s Zacatecas state amid cartel turf war",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "British ambassador\u2019s Kyiv residence damaged by \u2018reckless Russian attack\u2019, U\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
     }
   ]
 }
