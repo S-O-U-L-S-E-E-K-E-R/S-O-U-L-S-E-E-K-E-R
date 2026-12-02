@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-02 15:39 UTC",
-  "feed_time": "2026-12-02T15:38:50.000700",
-  "total": 877,
-  "coded": 225,
-  "outlets": 71,
+  "updated": "2026-12-02 16:39 UTC",
+  "feed_time": "2026-12-02T16:38:45.704231",
+  "total": 858,
+  "coded": 221,
+  "outlets": 70,
   "quad_hist": {
-    "material conflict": 92,
-    "verbal conflict": 65,
-    "verbal cooperation": 56,
-    "material cooperation": 12
+    "material conflict": 90,
+    "verbal conflict": 64,
+    "verbal cooperation": 53,
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 22
     },
     {
       "label": "Threaten",
@@ -21,39 +21,28 @@
     },
     {
       "label": "Investigate",
-      "n": 17
+      "n": 15
     },
     {
       "label": "Employ aerial weapons",
       "n": 14
     },
     {
-      "label": "Use conventional military force",
+      "label": "Attack cybernetically",
       "n": 12
     }
   ],
   "ticker": [
     {
-      "title": "UN investigation finds Israel committed war crimes in Lebanon",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "UN \u2192 Israel",
-      "code": "090",
-      "label": "Investigate",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 5
-    },
-    {
-      "title": "At least six killed in Russian strike on Ukraine\u2019s Kharkiv",
-      "source": "AlJazeera",
+      "title": "Russian drone strikes near Kyiv\u2019s German embassy as eight killed in attacks\u2026",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 7
     },
     {
       "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
@@ -64,39 +53,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
-      "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
-      "source": "DefenseNews",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 3
-    },
-    {
-      "title": "Russian drone strikes near entrance to German embassy in Kyiv, Ukraine says\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Russia \u2192 Germany",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Rubio warns of growing risk of Ukraine war spilling over into Nato soil",
-      "source": "SCMP",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
       "outlets": 2
     },
     {
@@ -111,15 +67,59 @@
       "outlets": 2
     },
     {
-      "title": "UAE withdraws from 'Quad group' to end Sudan war as Nusseibeh UN bid hits c\u2026",
-      "source": "MEE",
+      "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
+      "source": "DefenseNews",
       "risk": 10,
-      "dyad": "United States \u2192 Sudan",
-      "code": "020",
-      "label": "Appeal",
-      "quad": "verbal cooperation",
-      "goldstein": 3.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 2
+    },
+    {
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Russia would gain foothold in Estonia in military attack, war simulation fi\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Russia \u2192 Estonia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Russia\u2019s war against Ukraine could spread across the globe, US warns",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 1
+    },
+    {
+      "title": "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europ\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
     }
   ]
 }
