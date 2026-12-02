@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-02 16:39 UTC",
-  "feed_time": "2026-12-02T16:38:45.704231",
-  "total": 858,
-  "coded": 221,
-  "outlets": 70,
+  "updated": "2026-12-02 17:39 UTC",
+  "feed_time": "2026-12-02T17:38:40.802989",
+  "total": 847,
+  "coded": 225,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 64,
-    "verbal cooperation": 53,
-    "material cooperation": 14
+    "material conflict": 98,
+    "verbal conflict": 61,
+    "verbal cooperation": 50,
+    "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 23
     },
     {
       "label": "Threaten",
       "n": 19
     },
     {
-      "label": "Investigate",
+      "label": "Employ aerial weapons",
       "n": 15
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 14
+      "label": "Attack cybernetically",
+      "n": 13
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Investigate",
       "n": 12
     }
   ],
   "ticker": [
     {
-      "title": "Russian drone strikes near Kyiv\u2019s German embassy as eight killed in attacks\u2026",
-      "source": "Guardian World",
+      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Uk\u2026",
+      "source": "BBC World",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
+      "dyad": "Germany \u2192 Ukraine",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
       "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
@@ -100,18 +100,18 @@
       "outlets": 1
     },
     {
-      "title": "Russia\u2019s war against Ukraine could spread across the globe, US warns",
-      "source": "Guardian World",
+      "title": "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europ\u2026",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     },
     {
-      "title": "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europ\u2026",
+      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
