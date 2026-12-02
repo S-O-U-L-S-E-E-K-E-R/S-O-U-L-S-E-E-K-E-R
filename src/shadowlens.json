@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02 21:41 UTC",
-  "feed_time": "2026-12-02T21:40:57.601119",
-  "total": 812,
-  "coded": 227,
+  "updated": "2026-12-02 22:42 UTC",
+  "feed_time": "2026-12-02T22:41:45.642934",
+  "total": 840,
+  "coded": 238,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 66,
-    "verbal cooperation": 47,
-    "material cooperation": 20
+    "material conflict": 95,
+    "verbal conflict": 73,
+    "verbal cooperation": 49,
+    "material cooperation": 21
   },
   "top_labels": [
     {
@@ -21,20 +21,20 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Accuse",
-      "n": 11
+      "n": 13
     },
     {
       "label": "Consult",
-      "n": 11
+      "n": 13
     }
   ],
   "ticker": [
     {
-      "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukrai\u2026",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukrai\u2026",
       "source": "BBC World",
       "risk": 10,
       "dyad": "Germany \u2192 Ukraine",
@@ -78,17 +78,6 @@
       "outlets": 2
     },
     {
-      "title": "Why does the US give aid to Israel? How it started and how it works",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "United States \u2192 Israel",
-      "code": "070",
-      "label": "Provide aid",
-      "quad": "material cooperation",
-      "goldstein": 7.0,
-      "outlets": 2
-    },
-    {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
       "source": "Guardian World",
       "risk": 10,
@@ -108,6 +97,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Pentagon report defends handling of strike that killed 6 soldiers",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     },
     {
