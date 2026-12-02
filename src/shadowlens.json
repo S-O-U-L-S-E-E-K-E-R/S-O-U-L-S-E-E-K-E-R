@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-02 04:33 UTC",
-  "feed_time": "2026-12-02T04:32:36.404385",
-  "total": 819,
-  "coded": 242,
-  "outlets": 67,
+  "updated": "2026-12-02 05:33 UTC",
+  "feed_time": "2026-12-02T05:32:46.342821",
+  "total": 806,
+  "coded": 233,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 57,
-    "verbal cooperation": 73,
+    "material conflict": 91,
+    "verbal conflict": 52,
+    "verbal cooperation": 72,
     "material cooperation": 18
   },
   "top_labels": [
@@ -17,22 +17,33 @@
     },
     {
       "label": "Threaten",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Appeal",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Engage in negotiation",
       "n": 11
     },
     {
-      "label": "Reject",
-      "n": 11
+      "label": "Employ aerial weapons",
+      "n": 10
     }
   ],
   "ticker": [
+    {
+      "title": "UN investigation finds Israel committed war crimes in Lebanon",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "UN \u2192 Israel",
+      "code": "090",
+      "label": "Investigate",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 6
+    },
     {
       "title": "Russia strikes key Ukrainian bridge in major daytime attack",
       "source": "BBC World",
@@ -108,17 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
