@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-02 18:40 UTC",
-  "feed_time": "2026-12-02T18:39:51.222019",
-  "total": 840,
-  "coded": 233,
-  "outlets": 69,
+  "updated": "2026-12-02 19:40 UTC",
+  "feed_time": "2026-12-02T19:40:43.678639",
+  "total": 824,
+  "coded": 221,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 92,
-    "verbal conflict": 67,
-    "verbal cooperation": 54,
-    "material cooperation": 20
+    "material conflict": 90,
+    "verbal conflict": 60,
+    "verbal cooperation": 48,
+    "material cooperation": 23
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 24
     },
     {
       "label": "Threaten",
-      "n": 20
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
-      "n": 14
+      "n": 13
     },
     {
-      "label": "Investigate",
-      "n": 12
+      "label": "Consult",
+      "n": 11
     },
     {
       "label": "Attack cybernetically",
-      "n": 12
+      "n": 11
     }
   ],
   "ticker": [
@@ -78,6 +78,17 @@
       "outlets": 2
     },
     {
+      "title": "Why does the US give aid to Israel? How it started and how it works",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "United States \u2192 Israel",
+      "code": "070",
+      "label": "Provide aid",
+      "quad": "material cooperation",
+      "goldstein": 7.0,
+      "outlets": 2
+    },
+    {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
       "source": "Guardian World",
       "risk": 10,
@@ -100,25 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "From fridges to cyber-attacks, Russia is escalating its hybrid war on Europ\u2026",
-      "source": "Guardian Top",
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Gaza documentary NAZA to stream on the Guardian for free on 7 December",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
       "outlets": 1
     }
   ]
