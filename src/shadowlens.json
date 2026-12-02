@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-02 05:33 UTC",
-  "feed_time": "2026-12-02T05:32:46.342821",
-  "total": 806,
-  "coded": 233,
-  "outlets": 49,
+  "updated": "2026-12-02 06:33 UTC",
+  "feed_time": "2026-12-02T06:32:37.491079",
+  "total": 829,
+  "coded": 232,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 91,
-    "verbal conflict": 52,
-    "verbal cooperation": 72,
-    "material cooperation": 18
+    "material conflict": 94,
+    "verbal conflict": 53,
+    "verbal cooperation": 71,
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 24
     },
     {
       "label": "Threaten",
-      "n": 13
-    },
-    {
-      "label": "Appeal",
-      "n": 11
+      "n": 12
     },
     {
       "label": "Engage in negotiation",
       "n": 11
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Appeal",
+      "n": 10
+    },
+    {
+      "label": "Criticize or denounce",
       "n": 10
     }
   ],
@@ -42,18 +42,18 @@
       "label": "Investigate",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 6
+      "outlets": 7
     },
     {
-      "title": "Russia strikes key Ukrainian bridge in major daytime attack",
-      "source": "BBC World",
+      "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
+      "source": "RT",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
+      "dyad": "Ukraine \u2192 Russia",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
       "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
@@ -67,15 +67,37 @@
       "outlets": 3
     },
     {
-      "title": "Two explosions rock Mexico\u2019s Zacatecas state amid cartel turf war",
-      "source": "AlJazeera",
+      "title": "US air defenses failed to detect Iranian drone that killed six troops in at\u2026",
+      "source": "TASS",
       "risk": 10,
-      "dyad": "Mexico",
-      "code": "183",
-      "label": "Conduct bombing",
+      "dyad": "United States \u2192 Iran",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 2
+    },
+    {
+      "title": "Trump greenlights F-35 jets to Turkey after it agrees to give up S-400",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "United States \u2192 Turkey",
+      "code": "057",
+      "label": "Sign formal agreement",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
+      "outlets": 2
+    },
+    {
+      "title": "Two explosions rock Mexico\u2019s Zacatecas state amid cartel turf war",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
     },
     {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
@@ -97,28 +119,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Fascism won\u2019t be defeated by economic centrism \u2013 look at the far right\u2019s vi\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "\u2018This civilisation is going to collapse\u2019: the philosopher rethinking the fi\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
