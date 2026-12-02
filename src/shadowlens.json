@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-01 23:31 UTC",
-  "feed_time": "2026-12-01T23:30:45.057858",
-  "total": 819,
-  "coded": 222,
-  "outlets": 69,
+  "updated": "2026-12-02 00:32 UTC",
+  "feed_time": "2026-12-02T00:31:45.141541",
+  "total": 816,
+  "coded": 221,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 95,
-    "verbal conflict": 51,
-    "verbal cooperation": 65,
-    "material cooperation": 11
+    "material conflict": 88,
+    "verbal conflict": 54,
+    "verbal cooperation": 67,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
-    },
-    {
-      "label": "Appeal",
-      "n": 12
+      "n": 22
     },
     {
       "label": "Demonstrate or rally",
       "n": 12
     },
     {
+      "label": "Employ aerial weapons",
+      "n": 11
+    },
+    {
       "label": "Threaten",
+      "n": 11
+    },
+    {
+      "label": "Criticize or denounce",
       "n": 10
     }
   ],
@@ -100,7 +100,7 @@
       "outlets": 1
     },
     {
-      "title": "\u2018This civilisation is going to collapse\u2019: the philosopher rethinking the fi\u2026",
+      "title": "Israeli militants burn nativity scene in \u2018acts of terrorism\u2019 at West Bank c\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
+      "title": "\u2018This civilisation is going to collapse\u2019: the philosopher rethinking the fi\u2026",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
