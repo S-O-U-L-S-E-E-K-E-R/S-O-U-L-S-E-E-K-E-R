@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-02 22:42 UTC",
-  "feed_time": "2026-12-02T22:41:45.642934",
-  "total": 840,
-  "coded": 238,
-  "outlets": 69,
+  "updated": "2026-12-02 23:42 UTC",
+  "feed_time": "2026-12-02T23:41:45.868885",
+  "total": 819,
+  "coded": 235,
+  "outlets": 68,
   "quad_hist": {
     "material conflict": 95,
     "verbal conflict": 73,
-    "verbal cooperation": 49,
-    "material cooperation": 21
+    "verbal cooperation": 48,
+    "material cooperation": 19
   },
   "top_labels": [
     {
@@ -20,11 +20,11 @@
       "n": 18
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 14
+      "label": "Accuse",
+      "n": 13
     },
     {
-      "label": "Accuse",
+      "label": "Employ aerial weapons",
       "n": 13
     },
     {
@@ -43,6 +43,17 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 5
+    },
+    {
+      "title": "Syrian ex-general accused over chemical weapons use held in France",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Syria \u2192 France",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 3
     },
     {
       "title": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
@@ -78,6 +89,17 @@
       "outlets": 2
     },
     {
+      "title": "The Aftermath of a Strike in Central Kyiv",
+      "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
       "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
       "source": "Guardian World",
       "risk": 10,
@@ -97,28 +119,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "Pentagon report defends handling of strike that killed 6 soldiers",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "NATO \u2192 Russia",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
