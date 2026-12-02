@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-02 06:33 UTC",
-  "feed_time": "2026-12-02T06:32:37.491079",
-  "total": 829,
-  "coded": 232,
+  "updated": "2026-12-02 07:34 UTC",
+  "feed_time": "2026-12-02T07:33:51.121797",
+  "total": 825,
+  "coded": 225,
   "outlets": 67,
   "quad_hist": {
     "material conflict": 94,
-    "verbal conflict": 53,
-    "verbal cooperation": 71,
-    "material cooperation": 14
+    "verbal conflict": 54,
+    "verbal cooperation": 64,
+    "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 23
     },
     {
-      "label": "Threaten",
+      "label": "Arrest, detain or charge",
       "n": 12
     },
     {
-      "label": "Engage in negotiation",
+      "label": "Threaten",
       "n": 11
     },
     {
-      "label": "Appeal",
-      "n": 10
+      "label": "Investigate",
+      "n": 11
     },
     {
-      "label": "Criticize or denounce",
+      "label": "Employ aerial weapons",
       "n": 10
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Investigate",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
       "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
@@ -53,17 +53,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 4
-    },
-    {
-      "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
-      "source": "DefenseNews",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 3
     },
     {
@@ -75,7 +64,18 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 2
+      "outlets": 3
+    },
+    {
+      "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
+      "source": "DefenseNews",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 3
     },
     {
       "title": "Trump greenlights F-35 jets to Turkey after it agrees to give up S-400",
