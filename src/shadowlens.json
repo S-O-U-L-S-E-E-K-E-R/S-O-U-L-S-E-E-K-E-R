@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-02 14:39 UTC",
-  "feed_time": "2026-12-02T14:38:45.660018",
-  "total": 833,
-  "coded": 221,
-  "outlets": 49,
+  "updated": "2026-12-02 15:39 UTC",
+  "feed_time": "2026-12-02T15:38:50.000700",
+  "total": 877,
+  "coded": 225,
+  "outlets": 71,
   "quad_hist": {
-    "material conflict": 87,
-    "verbal conflict": 60,
-    "verbal cooperation": 63,
-    "material cooperation": 11
+    "material conflict": 92,
+    "verbal conflict": 65,
+    "verbal cooperation": 56,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 23
     },
     {
       "label": "Threaten",
@@ -21,29 +21,18 @@
     },
     {
       "label": "Investigate",
-      "n": 13
+      "n": 17
     },
     {
       "label": "Employ aerial weapons",
-      "n": 12
+      "n": 14
     },
     {
-      "label": "Appeal",
+      "label": "Use conventional military force",
       "n": 12
     }
   ],
   "ticker": [
-    {
-      "title": "At least six killed in Russian strike on Ukraine\u2019s Kharkiv",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 6
-    },
     {
       "title": "UN investigation finds Israel committed war crimes in Lebanon",
       "source": "MEE",
@@ -53,7 +42,29 @@
       "label": "Investigate",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 6
+      "outlets": 5
+    },
+    {
+      "title": "At least six killed in Russian strike on Ukraine\u2019s Kharkiv",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
+    },
+    {
+      "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
+      "source": "RT",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
     },
     {
       "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
@@ -67,14 +78,14 @@
       "outlets": 3
     },
     {
-      "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
-      "source": "RT",
+      "title": "Russian drone strikes near entrance to German embassy in Kyiv, Ukraine says\u2026",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "Russia \u2192 Germany",
+      "code": "195",
+      "label": "Employ aerial weapons",
       "quad": "material conflict",
-      "goldstein": -9.0,
+      "goldstein": -10.0,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "Appeal",
       "quad": "verbal cooperation",
       "goldstein": 3.0,
-      "outlets": 2
-    },
-    {
-      "title": "20,000 tents sheltering displaced Palestinians flooded in heavy rains acros\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Palestine \u2192 News Agency",
-      "code": "1712",
-      "label": "Seize or damage property",
-      "quad": "material conflict",
-      "goldstein": -9.2,
       "outlets": 2
     }
   ]
