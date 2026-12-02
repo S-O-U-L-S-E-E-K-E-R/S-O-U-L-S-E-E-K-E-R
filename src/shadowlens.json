@@ -1,51 +1,51 @@
 {
-  "updated": "2026-12-02 20:41 UTC",
-  "feed_time": "2026-12-02T20:40:48.035993",
-  "total": 831,
-  "coded": 232,
-  "outlets": 70,
+  "updated": "2026-12-02 21:41 UTC",
+  "feed_time": "2026-12-02T21:40:57.601119",
+  "total": 812,
+  "coded": 227,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 92,
-    "verbal conflict": 67,
-    "verbal cooperation": 51,
-    "material cooperation": 22
+    "material conflict": 94,
+    "verbal conflict": 66,
+    "verbal cooperation": 47,
+    "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 25
     },
     {
       "label": "Threaten",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Employ aerial weapons",
-      "n": 14
-    },
-    {
-      "label": "Accuse",
       "n": 13
     },
     {
-      "label": "Attack cybernetically",
-      "n": 12
+      "label": "Accuse",
+      "n": 11
+    },
+    {
+      "label": "Consult",
+      "n": 11
     }
   ],
   "ticker": [
     {
-      "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Uk\u2026",
+      "title": "German embassy in Kyiv damaged as 24 killed in Russian attacks across Ukrai\u2026",
       "source": "BBC World",
       "risk": 10,
       "dyad": "Germany \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -10.0,
+      "goldstein": -9.0,
       "outlets": 5
     },
     {
-      "title": "Russia unleashes deadly drone attack on central Kyiv, damaging German embas\u2026",
+      "title": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
       "source": "France24",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
@@ -53,17 +53,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
-      "title": "Merz, Meloni rebuke Zelensky over attacks on Russian ships",
-      "source": "RT",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 3
     },
     {
@@ -119,6 +108,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "NATO: 'No consensus' on shooting down Russian missiles over Ukraine",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "NATO \u2192 Russia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
