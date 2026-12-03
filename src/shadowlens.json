@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-02 23:42 UTC",
-  "feed_time": "2026-12-02T23:41:45.868885",
-  "total": 819,
-  "coded": 235,
-  "outlets": 68,
+  "updated": "2026-12-03 00:42 UTC",
+  "feed_time": "2026-12-03T00:41:46.313560",
+  "total": 830,
+  "coded": 236,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 95,
-    "verbal conflict": 73,
+    "material conflict": 93,
+    "verbal conflict": 75,
     "verbal cooperation": 48,
-    "material cooperation": 19
+    "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 24
     },
     {
       "label": "Threaten",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Accuse",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Employ aerial weapons",
@@ -29,7 +29,7 @@
     },
     {
       "label": "Consult",
-      "n": 13
+      "n": 12
     }
   ],
   "ticker": [
@@ -43,6 +43,17 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 5
+    },
+    {
+      "title": "US appeals court allows execution of former army major to proceed",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "United States",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
+      "outlets": 4
     },
     {
       "title": "Syrian ex-general accused over chemical weapons use held in France",
@@ -64,7 +75,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 2
     },
     {
       "title": "China, North Korea agree to tighten ties on 'historic' Kim visit: Xi",
@@ -108,17 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
