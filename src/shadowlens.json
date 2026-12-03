@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-03 07:48 UTC",
-  "feed_time": "2026-12-03T07:48:44.002560",
-  "total": 847,
-  "coded": 222,
+  "updated": "2026-12-03 08:49 UTC",
+  "feed_time": "2026-12-03T08:48:43.797875",
+  "total": 849,
+  "coded": 224,
   "outlets": 69,
   "quad_hist": {
     "material conflict": 88,
     "verbal conflict": 70,
     "verbal cooperation": 54,
-    "material cooperation": 10
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 19
-    },
-    {
-      "label": "Threaten",
-      "n": 15
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Investigate",
       "n": 14
     },
     {
-      "label": "Reject",
+      "label": "Threaten",
+      "n": 14
+    },
+    {
+      "label": "Employ aerial weapons",
       "n": 13
+    },
+    {
+      "label": "Demand",
+      "n": 11
     }
   ],
   "ticker": [
@@ -43,17 +43,6 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 5
-    },
-    {
-      "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits offic\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Saudi Arabia \u2192 Yemen",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
     },
     {
       "title": "Ukraine launches hundreds of drones at Russia as Moscow hits Black Sea ships",
@@ -89,30 +78,41 @@
       "outlets": 2
     },
     {
-      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 1
-    },
-    {
-      "title": "Iran war live: Strikes hit near Sanaa airport; 4 injured in Riyadh attack",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Iran \u2192 Yemen",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
       "title": "The Aftermath of a Strike in Central Kyiv",
       "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "At least 17 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Indonesia",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "material conflict",
+      "goldstein": -6.5,
+      "outlets": 1
+    },
+    {
+      "title": "Germany summons Russian ambassador over after damage to embassy in Kyiv \u2013 E\u2026",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "",
       "code": null,
