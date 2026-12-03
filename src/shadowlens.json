@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03 20:58 UTC",
-  "feed_time": "2026-12-03T20:57:51.212310",
-  "total": 873,
-  "coded": 211,
-  "outlets": 68,
+  "updated": "2026-12-03 21:59 UTC",
+  "feed_time": "2026-12-03T21:58:47.202206",
+  "total": 879,
+  "coded": 213,
+  "outlets": 67,
   "quad_hist": {
     "material conflict": 83,
-    "verbal conflict": 67,
-    "verbal cooperation": 52,
-    "material cooperation": 9
+    "verbal conflict": 65,
+    "verbal cooperation": 57,
+    "material cooperation": 8
   },
   "top_labels": [
     {
@@ -20,16 +20,16 @@
       "n": 18
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Investigate",
       "n": 12
     },
     {
-      "label": "Investigate",
+      "label": "Attack cybernetically",
       "n": 11
     },
     {
       "label": "Express intent to cooperate",
-      "n": 10
+      "n": 9
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
       "title": "US plans to send 500 international troops to Gaza \u2013 with no winter relief f\u2026",
