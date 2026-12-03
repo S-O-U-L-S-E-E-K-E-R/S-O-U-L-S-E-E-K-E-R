@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-03 18:56 UTC",
-  "feed_time": "2026-12-03T18:55:45.905490",
-  "total": 867,
-  "coded": 199,
-  "outlets": 65,
+  "updated": "2026-12-03 19:57 UTC",
+  "feed_time": "2026-12-03T19:56:45.796186",
+  "total": 861,
+  "coded": 207,
+  "outlets": 64,
   "quad_hist": {
-    "material conflict": 79,
-    "verbal conflict": 66,
-    "verbal cooperation": 45,
+    "material conflict": 85,
+    "verbal conflict": 65,
+    "verbal cooperation": 48,
     "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 25
     },
     {
       "label": "Threaten",
       "n": 18
     },
     {
-      "label": "Investigate",
-      "n": 12
+      "label": "Attack cybernetically",
+      "n": 13
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Investigate",
       "n": 12
     },
     {
@@ -67,17 +67,6 @@
       "outlets": 3
     },
     {
-      "title": "Houthis claim strikes on Riyadh airport, military sites in Saudi Arabia",
-      "source": "TASS",
-      "risk": 10,
-      "dyad": "Saudi Arabia \u2192 Yemen",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
       "title": "Senior Israeli rabbi calls Jewish settler attacks on Palestinian churches a\u2026",
       "source": "MEE",
       "risk": 10,
@@ -87,6 +76,17 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 2
+    },
+    {
+      "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim\u2026",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Saudi Arabia \u2192 Syria",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
     },
     {
       "title": "The Aftermath of a Strike in Central Kyiv",
