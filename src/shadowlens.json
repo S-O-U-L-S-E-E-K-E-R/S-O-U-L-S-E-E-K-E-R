@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-03 09:49 UTC",
-  "feed_time": "2026-12-03T09:48:44.382966",
-  "total": 855,
-  "coded": 226,
+  "updated": "2026-12-03 10:49 UTC",
+  "feed_time": "2026-12-03T10:49:43.908956",
+  "total": 851,
+  "coded": 221,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 70,
-    "verbal cooperation": 50,
-    "material cooperation": 12
+    "material conflict": 85,
+    "verbal conflict": 69,
+    "verbal cooperation": 53,
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
+      "n": 17
+    },
+    {
+      "label": "Threaten",
       "n": 16
     },
     {
       "label": "Investigate",
-      "n": 15
-    },
-    {
-      "label": "Threaten",
-      "n": 13
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Employ aerial weapons",
       "n": 12
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,17 +42,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 2
+      "outlets": 5
     },
     {
-      "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
-      "source": "DefenseNews",
+      "title": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+      "source": "DW",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Ukraine \u2192 Germany",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 2
     },
     {
@@ -100,17 +100,6 @@
       "outlets": 1
     },
     {
-      "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits offic\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Yemen \u2192 Saudi Arabia",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
       "source": "CNN Top",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Germany news: Merkel issues warning about likely AfD state premier",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
