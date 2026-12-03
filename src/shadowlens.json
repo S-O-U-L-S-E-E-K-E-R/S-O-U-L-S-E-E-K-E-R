@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-03 16:54 UTC",
-  "feed_time": "2026-12-03T16:53:45.267481",
-  "total": 842,
-  "coded": 196,
+  "updated": "2026-12-03 17:55 UTC",
+  "feed_time": "2026-12-03T17:54:49.461188",
+  "total": 858,
+  "coded": 205,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 75,
-    "verbal conflict": 63,
-    "verbal cooperation": 50,
-    "material cooperation": 8
+    "material conflict": 82,
+    "verbal conflict": 67,
+    "verbal cooperation": 46,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 23
     },
     {
       "label": "Threaten",
       "n": 18
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 11
-    },
-    {
-      "label": "Demand",
-      "n": 9
+      "label": "Attack cybernetically",
+      "n": 13
     },
     {
       "label": "Investigate",
-      "n": 9
+      "n": 11
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
       "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
@@ -54,6 +54,28 @@
       "quad": "material conflict",
       "goldstein": -7.2,
       "outlets": 3
+    },
+    {
+      "title": "Houthis claim strikes on Riyadh airport, military sites in Saudi Arabia",
+      "source": "TASS",
+      "risk": 10,
+      "dyad": "Saudi Arabia \u2192 Yemen",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Russian strikes on Kyiv region kill one, injure ten, including children",
+      "source": "Ukrinform",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
     },
     {
       "title": "Senior Israeli rabbi calls Jewish settler attacks on Palestinian churches a\u2026",
@@ -89,7 +111,7 @@
       "outlets": 1
     },
     {
-      "title": "Extreme weather this summer cost EU \u20ac112bn, double last year\u2019s damages, stu\u2026",
+      "title": "Extreme weather this summer cost EU \u20ac112bn, double last year\u2019s total, exper\u2026",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "",
@@ -97,28 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
-      "source": "NPR World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
