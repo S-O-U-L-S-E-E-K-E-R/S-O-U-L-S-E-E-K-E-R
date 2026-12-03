@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-03 17:55 UTC",
-  "feed_time": "2026-12-03T17:54:49.461188",
-  "total": 858,
-  "coded": 205,
-  "outlets": 67,
+  "updated": "2026-12-03 18:56 UTC",
+  "feed_time": "2026-12-03T18:55:45.905490",
+  "total": 867,
+  "coded": 199,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 82,
-    "verbal conflict": 67,
-    "verbal cooperation": 46,
-    "material cooperation": 10
+    "material conflict": 79,
+    "verbal conflict": 66,
+    "verbal cooperation": 45,
+    "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 24
     },
     {
       "label": "Threaten",
       "n": 18
     },
     {
-      "label": "Attack cybernetically",
-      "n": 13
-    },
-    {
       "label": "Investigate",
-      "n": 11
+      "n": 12
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 10
+      "label": "Attack cybernetically",
+      "n": 12
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 9
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 5
+      "outlets": 6
     },
     {
       "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
@@ -56,21 +56,21 @@
       "outlets": 3
     },
     {
+      "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical a\u2026",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "France \u2192 Syria",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
+    {
       "title": "Houthis claim strikes on Riyadh airport, military sites in Saudi Arabia",
       "source": "TASS",
       "risk": 10,
       "dyad": "Saudi Arabia \u2192 Yemen",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Russian strikes on Kyiv region kill one, injure ten, including children",
-      "source": "Ukrinform",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
