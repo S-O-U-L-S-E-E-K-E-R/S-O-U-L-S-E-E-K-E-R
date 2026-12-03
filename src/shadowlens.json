@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-03 04:46 UTC",
-  "feed_time": "2026-12-03T04:45:51.114659",
-  "total": 845,
-  "coded": 234,
-  "outlets": 69,
+  "updated": "2026-12-03 05:46 UTC",
+  "feed_time": "2026-12-03T05:46:43.731029",
+  "total": 838,
+  "coded": 230,
+  "outlets": 68,
   "quad_hist": {
     "material conflict": 94,
-    "verbal conflict": 70,
-    "verbal cooperation": 59,
-    "material cooperation": 11
+    "verbal conflict": 68,
+    "verbal cooperation": 56,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 19
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Employ aerial weapons",
       "n": 14
     },
     {
-      "label": "Reject",
-      "n": 13
+      "label": "Accuse",
+      "n": 12
     },
     {
-      "label": "Accuse",
+      "label": "Consult",
       "n": 11
     }
   ],
@@ -45,17 +45,6 @@
       "outlets": 5
     },
     {
-      "title": "Syrian ex-general accused over chemical weapons use held in France",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Syria \u2192 France",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 3
-    },
-    {
       "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits offic\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -64,7 +53,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 5
     },
     {
       "title": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
@@ -80,17 +69,6 @@
     {
       "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
       "source": "DefenseNews",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Coalition says debris from Houthi missile falls on Riyadh office tower",
-      "source": "MEE",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -119,6 +97,28 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "At least 17 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Indonesia",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "material conflict",
+      "goldstein": -6.5,
       "outlets": 1
     }
   ]
