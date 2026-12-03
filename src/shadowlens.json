@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-03 10:49 UTC",
-  "feed_time": "2026-12-03T10:49:43.908956",
-  "total": 851,
-  "coded": 221,
+  "updated": "2026-12-03 11:50 UTC",
+  "feed_time": "2026-12-03T11:50:37.783592",
+  "total": 856,
+  "coded": 218,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 85,
-    "verbal conflict": 69,
-    "verbal cooperation": 53,
-    "material cooperation": 14
+    "material conflict": 81,
+    "verbal conflict": 70,
+    "verbal cooperation": 55,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 17
+      "n": 19
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 15
     },
     {
       "label": "Investigate",
-      "n": 14
+      "n": 15
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Reject",
       "n": 12
     },
     {
-      "label": "Arrest, detain or charge",
+      "label": "Employ aerial weapons",
       "n": 10
     }
   ],
@@ -42,17 +42,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 5
+      "outlets": 4
     },
     {
-      "title": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
-      "source": "DW",
+      "title": "Syrian ex-general accused over chemical weapons use held in France",
+      "source": "France24",
       "risk": 10,
-      "dyad": "Ukraine \u2192 Germany",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "Syria \u2192 France",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 2
     },
     {
@@ -100,6 +100,17 @@
       "outlets": 1
     },
     {
+      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "source": "NPR World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
       "source": "CNN Top",
       "risk": 10,
@@ -108,17 +119,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "Germany news: Merkel issues warning about likely AfD state premier",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
