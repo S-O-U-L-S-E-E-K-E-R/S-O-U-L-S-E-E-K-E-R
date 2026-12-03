@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-03 02:44 UTC",
-  "feed_time": "2026-12-03T02:44:37.245856",
-  "total": 830,
-  "coded": 238,
+  "updated": "2026-12-03 03:45 UTC",
+  "feed_time": "2026-12-03T03:44:36.490024",
+  "total": 843,
+  "coded": 229,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 75,
-    "verbal cooperation": 56,
+    "material conflict": 90,
+    "verbal conflict": 69,
+    "verbal cooperation": 57,
     "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 21
     },
     {
       "label": "Threaten",
-      "n": 18
-    },
-    {
-      "label": "Accuse",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
+      "n": 14
+    },
+    {
+      "label": "Reject",
+      "n": 14
     },
     {
       "label": "Consult",
-      "n": 12
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
       "title": "US appeals court allows execution of former army major to proceed",
@@ -53,7 +53,7 @@
       "label": "Appeal",
       "quad": "verbal cooperation",
       "goldstein": 3.0,
-      "outlets": 6
+      "outlets": 4
     },
     {
       "title": "Syrian ex-general accused over chemical weapons use held in France",
@@ -76,17 +76,6 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
-    },
-    {
-      "title": "China, North Korea agree to tighten ties on 'historic' Kim visit: Xi",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "China \u2192 North Korea",
-      "code": "057",
-      "label": "Sign formal agreement",
-      "quad": "verbal cooperation",
-      "goldstein": 3.5,
-      "outlets": 2
     },
     {
       "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
@@ -119,6 +108,17 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
+      "outlets": 1
+    },
+    {
+      "title": "The Aftermath of a Strike in Central Kyiv",
+      "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
