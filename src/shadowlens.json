@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-03 15:53 UTC",
-  "feed_time": "2026-12-03T15:52:57.513430",
-  "total": 857,
-  "coded": 215,
-  "outlets": 68,
+  "updated": "2026-12-03 16:54 UTC",
+  "feed_time": "2026-12-03T16:53:45.267481",
+  "total": 842,
+  "coded": 196,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 79,
-    "verbal conflict": 71,
-    "verbal cooperation": 55,
-    "material cooperation": 10
+    "material conflict": 75,
+    "verbal conflict": 63,
+    "verbal cooperation": 50,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
-    },
-    {
-      "label": "Threaten",
       "n": 20
     },
     {
-      "label": "Investigate",
+      "label": "Threaten",
+      "n": 18
+    },
+    {
+      "label": "Arrest, detain or charge",
       "n": 11
     },
     {
-      "label": "Accuse",
-      "n": 10
+      "label": "Demand",
+      "n": 9
     },
     {
-      "label": "Attack cybernetically",
-      "n": 10
+      "label": "Investigate",
+      "n": 9
     }
   ],
   "ticker": [
@@ -45,37 +45,15 @@
       "outlets": 6
     },
     {
-      "title": "Syrian ex-general accused over chemical weapons use held in France",
-      "source": "France24",
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "source": "NYT World",
       "risk": 10,
-      "dyad": "Syria \u2192 France",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
-    },
-    {
-      "title": "Pistorius addresses Putin in Russian after attack near German Embassy in Ky\u2026",
-      "source": "Ukrinform",
-      "risk": 10,
-      "dyad": "Russia \u2192 Germany",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "Syria \u2192 Saudi Arabia",
+      "code": "150",
+      "label": "Exhibit military posture",
       "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Gadi Eisenkot may ask Israeli president for more time to form new government",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Government \u2192 Israel",
-      "code": "050",
-      "label": "Engage in diplomatic cooperat\u2026",
-      "quad": "verbal cooperation",
-      "goldstein": 3.5,
-      "outlets": 2
+      "goldstein": -7.2,
+      "outlets": 3
     },
     {
       "title": "Senior Israeli rabbi calls Jewish settler attacks on Palestinian churches a\u2026",
@@ -100,7 +78,18 @@
       "outlets": 1
     },
     {
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+      "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Indonesia",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "material conflict",
+      "goldstein": -6.5,
+      "outlets": 1
+    },
+    {
+      "title": "Extreme weather this summer cost EU \u20ac112bn, double last year\u2019s damages, stu\u2026",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "",
@@ -111,14 +100,25 @@
       "outlets": 1
     },
     {
-      "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
-      "source": "Guardian World",
+      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "source": "NPR World",
       "risk": 10,
-      "dyad": "Indonesia",
-      "code": "141",
-      "label": "Demonstrate or rally",
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
       "quad": "material conflict",
-      "goldstein": -6.5,
+      "goldstein": -7.2,
       "outlets": 1
     }
   ]
