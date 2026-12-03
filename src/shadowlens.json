@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-03 03:45 UTC",
-  "feed_time": "2026-12-03T03:44:36.490024",
-  "total": 843,
-  "coded": 229,
+  "updated": "2026-12-03 04:46 UTC",
+  "feed_time": "2026-12-03T04:45:51.114659",
+  "total": 845,
+  "coded": 234,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 69,
-    "verbal cooperation": 57,
-    "material cooperation": 13
+    "material conflict": 94,
+    "verbal conflict": 70,
+    "verbal cooperation": 59,
+    "material cooperation": 11
   },
   "top_labels": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "label": "Threaten",
-      "n": 14
+      "n": 15
     },
     {
       "label": "Employ aerial weapons",
@@ -25,11 +25,11 @@
     },
     {
       "label": "Reject",
-      "n": 14
+      "n": 13
     },
     {
-      "label": "Consult",
-      "n": 13
+      "label": "Accuse",
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,18 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
-    },
-    {
-      "title": "US appeals court allows execution of former army major to proceed",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "020",
-      "label": "Appeal",
-      "quad": "verbal cooperation",
-      "goldstein": 3.0,
-      "outlets": 4
+      "outlets": 5
     },
     {
       "title": "Syrian ex-general accused over chemical weapons use held in France",
@@ -67,8 +56,8 @@
       "outlets": 3
     },
     {
-      "title": "Riyadh office tower damaged, 4 injured in latest Houthi missile attack",
-      "source": "SCMP",
+      "title": "Four injured by shrapnel in Riyadh as intercepted Houthi missile hits offic\u2026",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "Saudi Arabia \u2192 Yemen",
       "code": "195",
@@ -76,6 +65,17 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
+    },
+    {
+      "title": "'People are extremely scared': Deadly Russian drone attack hits central Kyiv",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
     },
     {
       "title": "Boeing\u2019s MQ-28 Ghost Bat drops its first bomb in strike test",
