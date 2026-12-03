@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-03 13:51 UTC",
-  "feed_time": "2026-12-03T13:50:45.577672",
-  "total": 864,
-  "coded": 217,
+  "updated": "2026-12-03 14:52 UTC",
+  "feed_time": "2026-12-03T14:52:39.124687",
+  "total": 867,
+  "coded": 211,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 79,
-    "verbal conflict": 68,
-    "verbal cooperation": 57,
-    "material cooperation": 13
+    "material conflict": 76,
+    "verbal conflict": 66,
+    "verbal cooperation": 58,
+    "material cooperation": 11
   },
   "top_labels": [
+    {
+      "label": "Use unconventional violence",
+      "n": 21
+    },
     {
       "label": "Threaten",
       "n": 20
     },
     {
-      "label": "Use unconventional violence",
-      "n": 18
+      "label": "Investigate",
+      "n": 10
     },
     {
       "label": "Reject",
-      "n": 12
+      "n": 10
     },
     {
-      "label": "Investigate",
-      "n": 11
-    },
-    {
-      "label": "Employ aerial weapons",
+      "label": "Accuse",
       "n": 9
     }
   ],
@@ -56,6 +56,17 @@
       "outlets": 2
     },
     {
+      "title": "Gadi Eisenkot may ask Israeli president for more time to form new government",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Government \u2192 Israel",
+      "code": "050",
+      "label": "Engage in diplomatic cooperat\u2026",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
+      "outlets": 2
+    },
+    {
       "title": "Senior Israeli rabbi calls Jewish settler attacks on Palestinian churches a\u2026",
       "source": "MEE",
       "risk": 10,
@@ -64,17 +75,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "BBC announces independent 'thematic review' of its Palestine and Israel cov\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 2
     },
     {
@@ -100,7 +100,7 @@
       "outlets": 1
     },
     {
-      "title": "At least 17 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
+      "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "Indonesia",
