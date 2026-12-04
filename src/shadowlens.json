@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-04 04:05 UTC",
-  "feed_time": "2026-12-04T04:05:43.657197",
-  "total": 875,
-  "coded": 212,
+  "updated": "2026-12-04 05:06 UTC",
+  "feed_time": "2026-12-04T05:06:43.705427",
+  "total": 873,
+  "coded": 211,
   "outlets": 68,
   "quad_hist": {
     "material conflict": 85,
-    "verbal conflict": 60,
-    "verbal cooperation": 54,
-    "material cooperation": 13
+    "verbal conflict": 56,
+    "verbal cooperation": 55,
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 20
     },
     {
       "label": "Threaten",
