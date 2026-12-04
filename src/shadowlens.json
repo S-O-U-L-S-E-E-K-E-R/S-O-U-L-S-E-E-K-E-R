@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-04 17:18 UTC",
-  "feed_time": "2026-12-04T17:18:43.878601",
-  "total": 884,
-  "coded": 233,
+  "updated": "2026-12-04 18:19 UTC",
+  "feed_time": "2026-12-04T18:19:43.679834",
+  "total": 875,
+  "coded": 240,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 93,
-    "verbal conflict": 64,
-    "verbal cooperation": 61,
+    "material conflict": 99,
+    "verbal conflict": 69,
+    "verbal cooperation": 57,
     "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 24
     },
     {
       "label": "Threaten",
-      "n": 17
-    },
-    {
-      "label": "Appeal",
-      "n": 14
-    },
-    {
-      "label": "Consult",
-      "n": 13
+      "n": 16
     },
     {
       "label": "Accuse",
-      "n": 12
+      "n": 15
+    },
+    {
+      "label": "Consult",
+      "n": 14
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 11
     }
   ],
   "ticker": [
@@ -100,8 +100,8 @@
       "outlets": 1
     },
     {
-      "title": "The Aftermath of a Strike in Central Kyiv",
-      "source": "NYT World",
+      "title": "Our future is in the hands of maniacal tech bros with God delusions. There\u2026",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -111,7 +111,7 @@
       "outlets": 1
     },
     {
-      "title": "Our future is in the hands of maniacal tech bros with God delusions. There\u2026",
+      "title": "The climate crisis is devastating lives across the world. Help us make a di\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
