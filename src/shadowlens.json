@@ -1,48 +1,59 @@
 {
-  "updated": "2026-12-04 15:16 UTC",
-  "feed_time": "2026-12-04T15:15:51.249487",
-  "total": 878,
-  "coded": 224,
+  "updated": "2026-12-04 16:17 UTC",
+  "feed_time": "2026-12-04T16:17:43.728969",
+  "total": 872,
+  "coded": 216,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 103,
-    "verbal conflict": 52,
+    "material conflict": 102,
+    "verbal conflict": 48,
     "verbal cooperation": 55,
-    "material cooperation": 14
+    "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 25
     },
     {
       "label": "Threaten",
       "n": 14
     },
     {
-      "label": "Appeal",
+      "label": "Employ aerial weapons",
       "n": 12
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 11
+      "label": "Arrest, detain or charge",
+      "n": 12
     },
     {
       "label": "Consult",
-      "n": 11
+      "n": 12
     }
   ],
   "ticker": [
     {
-      "title": "500 foreign troops in Gaza within 60 days: ISF chief",
-      "source": "Dawn",
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "source": "BBC World",
       "risk": 10,
-      "dyad": "United States \u2192 Palestine",
-      "code": "154",
-      "label": "Mobilize armed forces",
+      "dyad": "Russia \u2192 Russia",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
+      "outlets": 6
+    },
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Ky\u2026",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 3
+      "goldstein": -9.0,
+      "outlets": 2
     },
     {
       "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
@@ -67,21 +78,21 @@
       "outlets": 2
     },
     {
+      "title": "UN \u2018appalled\u2019 by unabated Myanmar violence after genocide ruling",
+      "source": "Myanmar Now",
+      "risk": 10,
+      "dyad": "UN \u2192 Myanmar",
+      "code": "202",
+      "label": "Engage in mass killings",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim\u2026",
       "source": "BBC World",
       "risk": 10,
       "dyad": "Saudi Arabia \u2192 Syria",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Ky\u2026",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
@@ -108,17 +119,6 @@
       "label": "Demonstrate or rally",
       "quad": "material conflict",
       "goldstein": -6.5,
-      "outlets": 1
-    },
-    {
-      "title": "The climate crisis is devastating lives across the world. Help us make a di\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
