@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-04 13:14 UTC",
-  "feed_time": "2026-12-04T13:14:36.403872",
-  "total": 866,
-  "coded": 209,
+  "updated": "2026-12-04 14:15 UTC",
+  "feed_time": "2026-12-04T14:14:37.030546",
+  "total": 876,
+  "coded": 213,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 104,
-    "verbal conflict": 45,
-    "verbal cooperation": 43,
-    "material cooperation": 17
+    "material conflict": 102,
+    "verbal conflict": 48,
+    "verbal cooperation": 49,
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 27
+    },
+    {
+      "label": "Threaten",
+      "n": 15
     },
     {
       "label": "Arrest, detain or charge",
       "n": 13
     },
     {
-      "label": "Threaten",
-      "n": 12
-    },
-    {
       "label": "Employ aerial weapons",
-      "n": 11
+      "n": 10
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Appeal",
       "n": 10
     }
   ],
@@ -45,28 +45,6 @@
       "outlets": 4
     },
     {
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Ky\u2026",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
-      "title": "Zelensky confirms strikes on military factories in Russia",
-      "source": "Ukrinform",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
       "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
       "source": "NYT World",
       "risk": 10,
@@ -78,10 +56,32 @@
       "outlets": 2
     },
     {
+      "title": "Zelensky confirms strikes on military factories in Russia",
+      "source": "Ukrinform",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim\u2026",
       "source": "BBC World",
       "risk": 10,
       "dyad": "Saudi Arabia \u2192 Syria",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Ky\u2026",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
