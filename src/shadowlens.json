@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-04 05:06 UTC",
-  "feed_time": "2026-12-04T05:06:43.705427",
-  "total": 873,
-  "coded": 211,
+  "updated": "2026-12-04 06:07 UTC",
+  "feed_time": "2026-12-04T06:07:43.816777",
+  "total": 874,
+  "coded": 208,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 85,
-    "verbal conflict": 56,
-    "verbal cooperation": 55,
+    "material conflict": 86,
+    "verbal conflict": 54,
+    "verbal cooperation": 53,
     "material cooperation": 15
   },
   "top_labels": [
@@ -17,7 +17,7 @@
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 15
     },
     {
       "label": "Attack cybernetically",
@@ -28,8 +28,8 @@
       "n": 9
     },
     {
-      "label": "Investigate",
-      "n": 9
+      "label": "Accuse",
+      "n": 8
     }
   ],
   "ticker": [
@@ -54,17 +54,6 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 4
-    },
-    {
-      "title": "US plans to send 500 international troops to Gaza \u2013 with no winter relief f\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "United States \u2192 Palestine",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 3
     },
     {
       "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical a\u2026",
@@ -113,6 +102,17 @@
     {
       "title": "The Aftermath of a Strike in Central Kyiv",
       "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "In Kyiv\u2019s Cultural Heart, Shattered Windows and Broken Lives",
+      "source": "NYT Top",
       "risk": 10,
       "dyad": "",
       "code": null,
