@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-04 06:07 UTC",
-  "feed_time": "2026-12-04T06:07:43.816777",
-  "total": 874,
-  "coded": 208,
+  "updated": "2026-12-04 07:08 UTC",
+  "feed_time": "2026-12-04T07:07:43.915572",
+  "total": 880,
+  "coded": 215,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 86,
-    "verbal conflict": 54,
-    "verbal cooperation": 53,
-    "material cooperation": 15
+    "material conflict": 99,
+    "verbal conflict": 51,
+    "verbal cooperation": 49,
+    "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 24
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 13
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 11
     },
     {
       "label": "Attack cybernetically",
       "n": 11
     },
     {
-      "label": "Use conventional military force",
+      "label": "Arrest, detain or charge",
       "n": 9
-    },
-    {
-      "label": "Accuse",
-      "n": 8
     }
   ],
   "ticker": [
@@ -42,17 +42,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 4
-    },
-    {
-      "title": "4 killed as Kyiv mall takes direct Russian hit in third straight day of str\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 4
     },
     {
@@ -119,6 +108,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Indonesia",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "material conflict",
+      "goldstein": -6.5,
       "outlets": 1
     }
   ]
