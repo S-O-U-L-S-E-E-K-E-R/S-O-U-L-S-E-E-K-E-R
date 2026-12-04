@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-04 00:01 UTC",
-  "feed_time": "2026-12-04T00:01:43.797271",
-  "total": 878,
-  "coded": 211,
-  "outlets": 66,
+  "updated": "2026-12-04 01:02 UTC",
+  "feed_time": "2026-12-04T01:02:36.435565",
+  "total": 871,
+  "coded": 217,
+  "outlets": 67,
   "quad_hist": {
     "material conflict": 81,
-    "verbal conflict": 63,
-    "verbal cooperation": 59,
-    "material cooperation": 8
+    "verbal conflict": 66,
+    "verbal cooperation": 60,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 22
     },
     {
       "label": "Threaten",
@@ -28,8 +28,8 @@
       "n": 11
     },
     {
-      "label": "Investigate",
-      "n": 10
+      "label": "Arrest, detain or charge",
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 5
+      "outlets": 4
     },
     {
       "title": "US plans to send 500 international troops to Gaza \u2013 with no winter relief f\u2026",
@@ -78,6 +78,17 @@
       "outlets": 2
     },
     {
+      "title": "Russia not serious about peace negotiations with Ukraine, Rubio tells NATO\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "046",
+      "label": "Engage in negotiation",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
+      "outlets": 2
+    },
+    {
       "title": "Pistorius addresses Putin in Russian after attack near German Embassy in Ky\u2026",
       "source": "Ukrinform",
       "risk": 10,
@@ -89,6 +100,17 @@
       "outlets": 2
     },
     {
+      "title": "Russian strikes on Kyiv region kill one, injure ten, including children",
+      "source": "Ukrinform",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim\u2026",
       "source": "BBC World",
       "risk": 10,
@@ -97,28 +119,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "UN chief condemns drone strike on humanitarian site in Sudan",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "UN \u2192 Sudan",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 1
-    },
-    {
-      "title": "The Aftermath of a Strike in Central Kyiv",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
