@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-04 16:17 UTC",
-  "feed_time": "2026-12-04T16:17:43.728969",
-  "total": 872,
-  "coded": 216,
-  "outlets": 68,
+  "updated": "2026-12-04 17:18 UTC",
+  "feed_time": "2026-12-04T17:18:43.878601",
+  "total": 884,
+  "coded": 233,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 102,
-    "verbal conflict": 48,
-    "verbal cooperation": 55,
-    "material cooperation": 11
+    "material conflict": 93,
+    "verbal conflict": 64,
+    "verbal cooperation": 61,
+    "material cooperation": 15
   },
   "top_labels": [
     {
@@ -17,18 +17,18 @@
     },
     {
       "label": "Threaten",
+      "n": 17
+    },
+    {
+      "label": "Appeal",
       "n": 14
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 12
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 12
-    },
-    {
       "label": "Consult",
+      "n": 13
+    },
+    {
+      "label": "Accuse",
       "n": 12
     }
   ],
@@ -37,12 +37,12 @@
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "source": "BBC World",
       "risk": 10,
-      "dyad": "Russia \u2192 Russia",
-      "code": "020",
-      "label": "Appeal",
-      "quad": "verbal cooperation",
-      "goldstein": 3.0,
-      "outlets": 6
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 4
     },
     {
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Ky\u2026",
@@ -67,23 +67,23 @@
       "outlets": 2
     },
     {
+      "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Indonesia",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "material conflict",
+      "goldstein": -6.5,
+      "outlets": 2
+    },
+    {
       "title": "Zelensky confirms strikes on military factories in Russia",
       "source": "Ukrinform",
       "risk": 10,
       "dyad": "Ukraine \u2192 Russia",
       "code": "195",
       "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "UN \u2018appalled\u2019 by unabated Myanmar violence after genocide ruling",
-      "source": "Myanmar Now",
-      "risk": 10,
-      "dyad": "UN \u2192 Myanmar",
-      "code": "202",
-      "label": "Engage in mass killings",
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 2
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
-      "source": "Guardian World",
+      "title": "Our future is in the hands of maniacal tech bros with God delusions. There\u2026",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Indonesia",
-      "code": "141",
-      "label": "Demonstrate or rally",
-      "quad": "material conflict",
-      "goldstein": -6.5,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
