@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-04 22:23 UTC",
-  "feed_time": "2026-12-04T22:23:36.461230",
-  "total": 868,
-  "coded": 220,
+  "updated": "2026-12-04 23:24 UTC",
+  "feed_time": "2026-12-04T23:24:43.637157",
+  "total": 867,
+  "coded": 224,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 87,
+    "material conflict": 88,
     "verbal conflict": 62,
-    "verbal cooperation": 58,
+    "verbal cooperation": 61,
     "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 20
     },
     {
       "label": "Threaten",
@@ -21,15 +21,15 @@
     },
     {
       "label": "Consult",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Reject",
       "n": 12
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 10
+      "label": "Arrest, detain or charge",
+      "n": 11
     }
   ],
   "ticker": [
