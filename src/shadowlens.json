@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-04 08:09 UTC",
-  "feed_time": "2026-12-04T08:08:36.371392",
-  "total": 876,
-  "coded": 211,
+  "updated": "2026-12-04 09:10 UTC",
+  "feed_time": "2026-12-04T09:10:43.686582",
+  "total": 875,
+  "coded": 215,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 100,
-    "verbal conflict": 52,
+    "material conflict": 101,
+    "verbal conflict": 53,
     "verbal cooperation": 44,
-    "material cooperation": 15
+    "material cooperation": 17
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 25
     },
     {
       "label": "Threaten",
-      "n": 13
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 12
+      "n": 15
     },
     {
       "label": "Arrest, detain or charge",
+      "n": 14
+    },
+    {
+      "label": "Attack cybernetically",
       "n": 11
     },
     {
-      "label": "Use conventional military force",
-      "n": 9
+      "label": "Investigate",
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
       "title": "France holds former Assad adviser for war crimes over 2013 Syria chemical a\u2026",
@@ -56,17 +56,6 @@
       "outlets": 3
     },
     {
-      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "Saudi Arabia \u2192 Syria",
-      "code": "018",
-      "label": "Make empathetic comment",
-      "quad": "verbal cooperation",
-      "goldstein": 3.4,
-      "outlets": 2
-    },
-    {
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim\u2026",
       "source": "BBC World",
       "risk": 10,
@@ -78,14 +67,14 @@
       "outlets": 1
     },
     {
-      "title": "UN chief condemns drone strike on humanitarian site in Sudan",
-      "source": "AlJazeera",
+      "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
+      "source": "NYT World",
       "risk": 10,
-      "dyad": "UN \u2192 Sudan",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     },
     {
@@ -119,6 +108,17 @@
       "label": "Protest violently or riot",
       "quad": "material conflict",
       "goldstein": -6.5,
+      "outlets": 1
+    },
+    {
+      "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
+      "source": "NPR World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
