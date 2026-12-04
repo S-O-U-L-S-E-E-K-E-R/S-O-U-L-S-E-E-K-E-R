@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-04 20:21 UTC",
-  "feed_time": "2026-12-04T20:20:37.461624",
-  "total": 864,
-  "coded": 227,
-  "outlets": 69,
+  "updated": "2026-12-04 21:22 UTC",
+  "feed_time": "2026-12-04T21:22:43.789458",
+  "total": 884,
+  "coded": 237,
+  "outlets": 70,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 65,
-    "verbal cooperation": 55,
-    "material cooperation": 17
+    "material conflict": 93,
+    "verbal conflict": 70,
+    "verbal cooperation": 59,
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 22
     },
     {
       "label": "Threaten",
       "n": 16
     },
     {
-      "label": "Accuse",
-      "n": 13
-    },
-    {
       "label": "Consult",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Reject",
-      "n": 11
+      "n": 13
+    },
+    {
+      "label": "Accuse",
+      "n": 12
     }
   ],
   "ticker": [
@@ -53,7 +53,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 2
+      "outlets": 3
     },
     {
       "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
@@ -67,14 +67,14 @@
       "outlets": 2
     },
     {
-      "title": "Zelensky confirms strikes on military factories in Russia",
-      "source": "Ukrinform",
+      "title": "US hits second Iranian sea drone this week attempting to mine Hormuz",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 2
     },
     {
