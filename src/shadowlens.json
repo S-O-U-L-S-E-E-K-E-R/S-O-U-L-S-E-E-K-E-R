@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-04 14:15 UTC",
-  "feed_time": "2026-12-04T14:14:37.030546",
-  "total": 876,
-  "coded": 213,
-  "outlets": 69,
+  "updated": "2026-12-04 15:16 UTC",
+  "feed_time": "2026-12-04T15:15:51.249487",
+  "total": 878,
+  "coded": 224,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 102,
-    "verbal conflict": 48,
-    "verbal cooperation": 49,
+    "material conflict": 103,
+    "verbal conflict": 52,
+    "verbal cooperation": 55,
     "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 31
     },
     {
       "label": "Threaten",
-      "n": 15
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 13
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 10
+      "n": 14
     },
     {
       "label": "Appeal",
-      "n": 10
+      "n": 12
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 11
+    },
+    {
+      "label": "Consult",
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 4
+      "outlets": 3
     },
     {
       "title": "Syrian Military Officers Killed in Incident in Saudi Arabia",
@@ -100,19 +100,19 @@
       "outlets": 1
     },
     {
-      "title": "Riots linked to Papua independence movement kill at least 62 in Indonesia",
+      "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "Indonesia",
-      "code": "145",
-      "label": "Protest violently or riot",
+      "code": "141",
+      "label": "Demonstrate or rally",
       "quad": "material conflict",
       "goldstein": -6.5,
       "outlets": 1
     },
     {
-      "title": "Senators subpoena Nvidia's board. And, the Gulf war could expand after rece\u2026",
-      "source": "NPR World",
+      "title": "The climate crisis is devastating lives across the world. Help us make a di\u2026",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
       "code": null,
