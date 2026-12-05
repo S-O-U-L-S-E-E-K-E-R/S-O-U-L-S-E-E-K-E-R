@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05 19:43 UTC",
-  "feed_time": "2026-12-05T19:43:43.761911",
-  "total": 849,
-  "coded": 215,
-  "outlets": 66,
+  "updated": "2026-12-05 20:44 UTC",
+  "feed_time": "2026-12-05T20:44:39.183615",
+  "total": 848,
+  "coded": 218,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 102,
-    "verbal conflict": 53,
-    "verbal cooperation": 50,
+    "material conflict": 104,
+    "verbal conflict": 55,
+    "verbal cooperation": 49,
     "material cooperation": 10
   },
   "top_labels": [
@@ -17,10 +17,10 @@
     },
     {
       "label": "Threaten",
-      "n": 11
+      "n": 10
     },
     {
-      "label": "Appeal",
+      "label": "Reject",
       "n": 10
     },
     {
@@ -28,21 +28,21 @@
       "n": 10
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Appeal",
       "n": 9
     }
   ],
   "ticker": [
     {
-      "title": "US Army firing squad executes Nidal Hasan, 17 years after Fort Hood massacre",
-      "source": "France24",
+      "title": "US executes Fort Hood shooter by military firing squad",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "United States",
-      "code": "202",
-      "label": "Engage in mass killings",
+      "dyad": "United States \u2192 United States",
+      "code": "186",
+      "label": "Assassinate",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 13
     },
     {
       "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp att\u2026",
@@ -78,17 +78,6 @@
       "outlets": 3
     },
     {
-      "title": "Top US court declines to halt firing squad execution of military base shoot\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "120",
-      "label": "Reject",
-      "quad": "verbal conflict",
-      "goldstein": -4.0,
-      "outlets": 3
-    },
-    {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
       "source": "CNBC World",
       "risk": 10,
@@ -97,6 +86,17 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
+      "outlets": 2
+    },
+    {
+      "title": "Top US court declines to halt firing squad execution of military base shoot\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "United States",
+      "code": "120",
+      "label": "Reject",
+      "quad": "verbal conflict",
+      "goldstein": -4.0,
       "outlets": 2
     },
     {
