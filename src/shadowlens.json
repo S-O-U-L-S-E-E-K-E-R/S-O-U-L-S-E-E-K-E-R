@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-05 10:34 UTC",
-  "feed_time": "2026-12-05T10:34:43.674919",
-  "total": 847,
-  "coded": 233,
-  "outlets": 69,
+  "updated": "2026-12-05 11:35 UTC",
+  "feed_time": "2026-12-05T11:35:43.748779",
+  "total": 843,
+  "coded": 228,
+  "outlets": 70,
   "quad_hist": {
-    "material conflict": 112,
-    "verbal conflict": 51,
-    "verbal cooperation": 61,
-    "material cooperation": 9
+    "material conflict": 114,
+    "verbal conflict": 47,
+    "verbal cooperation": 59,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 27
     },
     {
       "label": "Abduct, hijack or take hostage",
       "n": 16
     },
     {
+      "label": "Use conventional military force",
+      "n": 13
+    },
+    {
       "label": "Consult",
       "n": 12
     },
     {
-      "label": "Threaten",
-      "n": 12
-    },
-    {
-      "label": "Use conventional military force",
+      "label": "Make statement",
       "n": 11
     }
   ],
@@ -45,26 +45,37 @@
       "outlets": 8
     },
     {
-      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "title": "At least four people killed in Russian attack on Ukraine",
       "source": "AlJazeera",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
+      "goldstein": -9.0,
+      "outlets": 3
     },
     {
-      "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
-      "source": "Guardian World",
+      "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
+      "source": "France24",
       "risk": 10,
       "dyad": "Indonesia",
-      "code": "141",
-      "label": "Demonstrate or rally",
+      "code": "145",
+      "label": "Protest violently or riot",
       "quad": "material conflict",
       "goldstein": -6.5,
       "outlets": 3
+    },
+    {
+      "title": "US to execute Fort Hood shooter by military firing squad",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Retired \u2192 United States",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
     },
     {
       "title": "Top US court declines to halt firing squad execution of military base shoot\u2026",
@@ -75,7 +86,7 @@
       "label": "Reject",
       "quad": "verbal conflict",
       "goldstein": -4.0,
-      "outlets": 3
+      "outlets": 2
     },
     {
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
@@ -102,17 +113,6 @@
     {
       "title": "\u2018A flood without rain?\u2019: A Nepal survivor on the \u2019tsunami\u2019 that swept her h\u2026",
       "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand a\u2026",
-      "source": "NPR World",
       "risk": 10,
       "dyad": "",
       "code": null,
