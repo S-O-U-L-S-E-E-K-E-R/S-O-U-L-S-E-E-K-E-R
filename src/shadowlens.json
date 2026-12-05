@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-05 21:45 UTC",
-  "feed_time": "2026-12-05T21:44:36.369776",
-  "total": 848,
-  "coded": 214,
-  "outlets": 67,
+  "updated": "2026-12-05 22:46 UTC",
+  "feed_time": "2026-12-05T22:46:43.660485",
+  "total": 846,
+  "coded": 217,
+  "outlets": 70,
   "quad_hist": {
-    "material conflict": 103,
-    "verbal conflict": 53,
-    "verbal cooperation": 49,
-    "material cooperation": 9
+    "material conflict": 106,
+    "verbal conflict": 55,
+    "verbal cooperation": 46,
+    "material cooperation": 10
   },
   "top_labels": [
     {
@@ -16,19 +16,19 @@
       "n": 28
     },
     {
+      "label": "Demonstrate or rally",
+      "n": 11
+    },
+    {
+      "label": "Investigate",
+      "n": 11
+    },
+    {
       "label": "Threaten",
       "n": 10
     },
     {
-      "label": "Investigate",
-      "n": 10
-    },
-    {
-      "label": "Consult",
-      "n": 9
-    },
-    {
-      "label": "Reject",
+      "label": "Employ aerial weapons",
       "n": 9
     }
   ],
@@ -53,7 +53,7 @@
       "label": "Abduct, hijack or take hostage",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 4
+      "outlets": 5
     },
     {
       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US mi\u2026",
@@ -89,17 +89,6 @@
       "outlets": 2
     },
     {
-      "title": "Top US court declines to halt firing squad execution of military base shoot\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "120",
-      "label": "Reject",
-      "quad": "verbal conflict",
-      "goldstein": -4.0,
-      "outlets": 2
-    },
-    {
       "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
       "source": "BBC Top",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
+      "outlets": 1
+    },
+    {
+      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand a\u2026",
+      "source": "NPR World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
