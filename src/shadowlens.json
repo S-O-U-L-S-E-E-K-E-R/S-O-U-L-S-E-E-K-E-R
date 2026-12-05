@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-05 05:30 UTC",
-  "feed_time": "2026-12-05T05:30:43.839997",
-  "total": 852,
-  "coded": 232,
-  "outlets": 68,
+  "updated": "2026-12-05 06:31 UTC",
+  "feed_time": "2026-12-05T06:31:43.787190",
+  "total": 847,
+  "coded": 227,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 57,
-    "verbal cooperation": 68,
-    "material cooperation": 10
+    "material conflict": 98,
+    "verbal conflict": 55,
+    "verbal cooperation": 63,
+    "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
-    },
-    {
-      "label": "Consult",
-      "n": 16
+      "n": 24
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 14
+    },
+    {
+      "label": "Consult",
+      "n": 13
     },
     {
       "label": "Attack cybernetically",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Abduct, hijack or take hostage",
-      "n": 10
+      "n": 11
     }
   ],
   "ticker": [
+    {
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
     {
       "title": "At least 38 killed in Indonesia\u2019s Papua amid violence linked to independenc\u2026",
       "source": "Guardian World",
@@ -57,6 +68,17 @@
     },
     {
       "title": "Our future is in the hands of maniacal tech bros with God delusions. There\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "The climate crisis is devastating lives across the world. Help us make a di\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
@@ -97,28 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Estonia's border closure with Russia leaves families divided as others dig\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Shooting down Russian drones and missiles: Poland threatens intervention in\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Russia \u2192 Poland",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
