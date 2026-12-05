@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-05 15:39 UTC",
-  "feed_time": "2026-12-05T15:38:36.088924",
-  "total": 848,
-  "coded": 239,
+  "updated": "2026-12-05 16:40 UTC",
+  "feed_time": "2026-12-05T16:40:43.586143",
+  "total": 856,
+  "coded": 237,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 121,
-    "verbal conflict": 51,
-    "verbal cooperation": 59,
-    "material cooperation": 8
+    "material conflict": 115,
+    "verbal conflict": 52,
+    "verbal cooperation": 60,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 25
     },
     {
       "label": "Abduct, hijack or take hostage",
       "n": 13
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 13
+      "label": "Appeal",
+      "n": 12
     },
     {
       "label": "Make statement",
@@ -42,7 +42,7 @@
       "label": "Consult",
       "quad": "verbal cooperation",
       "goldstein": 1.0,
-      "outlets": 5
+      "outlets": 4
     },
     {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
@@ -67,15 +67,15 @@
       "outlets": 3
     },
     {
-      "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
-      "source": "France24",
+      "title": "US to execute Fort Hood shooter by military firing squad",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Indonesia",
-      "code": "145",
-      "label": "Protest violently or riot",
+      "dyad": "Military Base \u2192 United States",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
       "quad": "material conflict",
-      "goldstein": -6.5,
-      "outlets": 3
+      "goldstein": -10.0,
+      "outlets": 2
     },
     {
       "title": "Top US court declines to halt firing squad execution of military base shoot\u2026",
