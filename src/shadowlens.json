@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-04 23:24 UTC",
-  "feed_time": "2026-12-04T23:24:43.637157",
-  "total": 867,
-  "coded": 224,
+  "updated": "2026-12-05 00:25 UTC",
+  "feed_time": "2026-12-05T00:25:36.185168",
+  "total": 863,
+  "coded": 219,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 88,
-    "verbal conflict": 62,
+    "material conflict": 84,
+    "verbal conflict": 60,
     "verbal cooperation": 61,
-    "material cooperation": 13
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 18
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 17
     },
     {
       "label": "Consult",
-      "n": 13
+      "n": 14
     },
     {
-      "label": "Reject",
-      "n": 12
-    },
-    {
-      "label": "Arrest, detain or charge",
+      "label": "Attack cybernetically",
       "n": 11
+    },
+    {
+      "label": "Appeal",
+      "n": 10
     }
   ],
   "ticker": [
