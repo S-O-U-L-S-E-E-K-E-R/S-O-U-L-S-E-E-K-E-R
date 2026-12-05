@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-05 03:28 UTC",
-  "feed_time": "2026-12-05T03:28:44.118616",
-  "total": 832,
-  "coded": 222,
-  "outlets": 65,
+  "updated": "2026-12-05 04:29 UTC",
+  "feed_time": "2026-12-05T04:29:43.657358",
+  "total": 860,
+  "coded": 228,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 56,
-    "verbal cooperation": 64,
+    "material conflict": 91,
+    "verbal conflict": 60,
+    "verbal cooperation": 65,
     "material cooperation": 12
   },
   "top_labels": [
@@ -16,19 +16,19 @@
       "n": 21
     },
     {
-      "label": "Consult",
-      "n": 16
-    },
-    {
       "label": "Threaten",
       "n": 15
     },
     {
-      "label": "Make statement",
-      "n": 11
+      "label": "Consult",
+      "n": 15
     },
     {
       "label": "Attack cybernetically",
+      "n": 13
+    },
+    {
+      "label": "Make statement",
       "n": 11
     }
   ],
