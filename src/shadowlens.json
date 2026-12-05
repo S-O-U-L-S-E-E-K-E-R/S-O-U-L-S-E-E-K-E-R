@@ -1,26 +1,22 @@
 {
-  "updated": "2026-12-05 20:44 UTC",
-  "feed_time": "2026-12-05T20:44:39.183615",
+  "updated": "2026-12-05 21:45 UTC",
+  "feed_time": "2026-12-05T21:44:36.369776",
   "total": 848,
-  "coded": 218,
+  "coded": 214,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 104,
-    "verbal conflict": 55,
+    "material conflict": 103,
+    "verbal conflict": 53,
     "verbal cooperation": 49,
-    "material cooperation": 10
+    "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 29
+      "n": 28
     },
     {
       "label": "Threaten",
-      "n": 10
-    },
-    {
-      "label": "Reject",
       "n": 10
     },
     {
@@ -28,7 +24,11 @@
       "n": 10
     },
     {
-      "label": "Appeal",
+      "label": "Consult",
+      "n": 9
+    },
+    {
+      "label": "Reject",
       "n": 9
     }
   ],
@@ -38,11 +38,11 @@
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "United States \u2192 United States",
-      "code": "186",
-      "label": "Assassinate",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 13
+      "code": "1124",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 12
     },
     {
       "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp att\u2026",
