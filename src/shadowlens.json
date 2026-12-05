@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-05 12:36 UTC",
-  "feed_time": "2026-12-05T12:36:43.608328",
-  "total": 847,
+  "updated": "2026-12-05 13:37 UTC",
+  "feed_time": "2026-12-05T13:37:43.692410",
+  "total": 849,
   "coded": 227,
-  "outlets": 70,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 49,
+    "material conflict": 113,
+    "verbal conflict": 50,
     "verbal cooperation": 56,
-    "material cooperation": 7
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 28
     },
     {
       "label": "Abduct, hijack or take hostage",
-      "n": 17
-    },
-    {
-      "label": "Use conventional military force",
-      "n": 12
+      "n": 15
     },
     {
       "label": "Threaten",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Make statement",
       "n": 11
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 9
     }
   ],
   "ticker": [
@@ -45,15 +45,15 @@
       "outlets": 6
     },
     {
-      "title": "At least four people killed in Russian missile attacks on Ukraine",
-      "source": "AlJazeera",
+      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+      "source": "DW",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 5
+      "goldstein": -9.0,
+      "outlets": 3
     },
     {
       "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
@@ -100,25 +100,25 @@
       "outlets": 1
     },
     {
-      "title": "\u2018Enough with the siege\u2019: Gaza\u2019s residents battle floodwaters and disease",
-      "source": "AlJazeera",
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "source": "BBC Top",
       "risk": 10,
-      "dyad": "Palestine",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "Russia",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 1
     },
     {
-      "title": "\u2018A flood without rain?\u2019: A Nepal survivor on the \u2019tsunami\u2019 that swept her h\u2026",
-      "source": "Guardian Top",
+      "title": "Yemen\u2019s Houthis attack Saudi Arabia\u2019s Red Sea port as coalition bombs Sanaa",
+      "source": "AlJazeera",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Yemen \u2192 Saudi Arabia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
