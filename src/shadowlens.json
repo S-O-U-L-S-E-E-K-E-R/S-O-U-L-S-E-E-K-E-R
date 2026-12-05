@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-05 22:46 UTC",
-  "feed_time": "2026-12-05T22:46:43.660485",
-  "total": 846,
-  "coded": 217,
+  "updated": "2026-12-05 23:47 UTC",
+  "feed_time": "2026-12-05T23:47:43.656240",
+  "total": 843,
+  "coded": 222,
   "outlets": 70,
   "quad_hist": {
-    "material conflict": 106,
-    "verbal conflict": 55,
-    "verbal cooperation": 46,
-    "material cooperation": 10
+    "material conflict": 107,
+    "verbal conflict": 56,
+    "verbal cooperation": 48,
+    "material cooperation": 11
   },
   "top_labels": [
     {
@@ -16,7 +16,7 @@
       "n": 28
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Threaten",
       "n": 11
     },
     {
@@ -24,7 +24,7 @@
       "n": 11
     },
     {
-      "label": "Threaten",
+      "label": "Demonstrate or rally",
       "n": 10
     },
     {
@@ -45,17 +45,6 @@
       "outlets": 12
     },
     {
-      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp att\u2026",
-      "source": "SCMP",
-      "risk": 10,
-      "dyad": "Pakistan",
-      "code": "181",
-      "label": "Abduct, hijack or take hostage",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 5
-    },
-    {
       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US mi\u2026",
       "source": "Dawn",
       "risk": 10,
@@ -73,6 +62,17 @@
       "dyad": "Russia \u2192 Ukraine",
       "code": "180",
       "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
+    {
+      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp att\u2026",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "Pakistan",
+      "code": "181",
+      "label": "Abduct, hijack or take hostage",
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 3
