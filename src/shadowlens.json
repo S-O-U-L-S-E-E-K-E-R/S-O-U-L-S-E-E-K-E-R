@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-05 13:37 UTC",
-  "feed_time": "2026-12-05T13:37:43.692410",
+  "updated": "2026-12-05 14:38 UTC",
+  "feed_time": "2026-12-05T14:38:36.203561",
   "total": 849,
-  "coded": 227,
-  "outlets": 69,
+  "coded": 232,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 50,
+    "material conflict": 117,
+    "verbal conflict": 51,
     "verbal cooperation": 56,
     "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 28
+      "n": 26
     },
     {
       "label": "Abduct, hijack or take hostage",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Threaten",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Make statement",
@@ -29,7 +29,7 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 9
+      "n": 10
     }
   ],
   "ticker": [
