@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-05 17:41 UTC",
-  "feed_time": "2026-12-05T17:40:43.622903",
-  "total": 858,
-  "coded": 231,
+  "updated": "2026-12-05 18:42 UTC",
+  "feed_time": "2026-12-05T18:42:43.660188",
+  "total": 853,
+  "coded": 225,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 107,
+    "material conflict": 104,
     "verbal conflict": 56,
-    "verbal cooperation": 59,
-    "material cooperation": 9
+    "verbal cooperation": 54,
+    "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 28
     },
     {
       "label": "Threaten",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Appeal",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Investigate",
       "n": 11
     },
     {
-      "label": "Abduct, hijack or take hostage",
-      "n": 10
+      "label": "Accuse",
+      "n": 9
     }
   ],
   "ticker": [
+    {
+      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp att\u2026",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "Pakistan",
+      "code": "181",
+      "label": "Abduct, hijack or take hostage",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 4
+    },
     {
       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US mi\u2026",
       "source": "Dawn",
@@ -42,6 +53,17 @@
       "label": "Consult",
       "quad": "verbal cooperation",
       "goldstein": 1.0,
+      "outlets": 4
+    },
+    {
+      "title": "5 killed in attack on mining project in SW Pakistan; 2 dozen still hostage",
+      "source": "Anadolu Agency",
+      "risk": 10,
+      "dyad": "Pakistan",
+      "code": "181",
+      "label": "Abduct, hijack or take hostage",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 4
     },
     {
@@ -89,17 +111,6 @@
       "outlets": 2
     },
     {
-      "title": "5 killed in attack on mining project in SW Pakistan; 2 dozen still hostage",
-      "source": "Anadolu Agency",
-      "risk": 10,
-      "dyad": "Pakistan",
-      "code": "181",
-      "label": "Abduct, hijack or take hostage",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
       "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
       "source": "BBC Top",
       "risk": 10,
@@ -108,17 +119,6 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 1
-    },
-    {
-      "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
       "outlets": 1
     }
   ]
