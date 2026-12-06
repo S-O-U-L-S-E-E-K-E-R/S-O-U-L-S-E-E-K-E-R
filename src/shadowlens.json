@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-06 18:05 UTC",
-  "feed_time": "2026-12-06T18:05:43.568284",
-  "total": 853,
-  "coded": 223,
-  "outlets": 69,
+  "updated": "2026-12-06 19:06 UTC",
+  "feed_time": "2026-12-06T19:06:43.992640",
+  "total": 829,
+  "coded": 218,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 106,
-    "verbal conflict": 54,
-    "verbal cooperation": 50,
+    "material conflict": 102,
+    "verbal conflict": 49,
+    "verbal cooperation": 54,
     "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 35
-    },
-    {
-      "label": "Threaten",
-      "n": 14
+      "n": 34
     },
     {
       "label": "Consult",
-      "n": 12
+      "n": 13
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Threaten",
       "n": 11
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Demonstrate or rally",
+      "n": 10
+    },
+    {
+      "label": "Appeal",
       "n": 10
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 12
+      "outlets": 11
     },
     {
       "title": "Riyadh\u2019s Faisaliah tower struck by drone, report says",
@@ -89,17 +89,6 @@
       "outlets": 2
     },
     {
-      "title": "WHO warns violence in DRC making it \u2018nearly impossible\u2019 to contain Ebola",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "DR Congo",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 1
-    },
-    {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
       "source": "CNN Top",
       "risk": 10,
@@ -117,6 +106,17 @@
       "dyad": "Pakistan",
       "code": "183",
       "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Scores killed in north-central Nigeria during spate of violent attacks",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Nigeria",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 1
