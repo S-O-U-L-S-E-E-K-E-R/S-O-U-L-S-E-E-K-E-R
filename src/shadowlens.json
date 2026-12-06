@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-06 06:54 UTC",
-  "feed_time": "2026-12-06T06:54:43.702324",
+  "updated": "2026-12-06 07:55 UTC",
+  "feed_time": "2026-12-06T07:55:43.618378",
   "total": 869,
-  "coded": 229,
-  "outlets": 66,
+  "coded": 220,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 116,
-    "verbal conflict": 50,
-    "verbal cooperation": 55,
-    "material cooperation": 8
+    "material conflict": 115,
+    "verbal conflict": 47,
+    "verbal cooperation": 49,
+    "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 36
+      "n": 33
     },
     {
-      "label": "Threaten",
-      "n": 11
+      "label": "Demonstrate or rally",
+      "n": 12
     },
     {
       "label": "Investigate",
       "n": 11
     },
     {
-      "label": "Appeal",
+      "label": "Threaten",
       "n": 10
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Appeal",
       "n": 10
     }
   ],
   "ticker": [
+    {
+      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Palestine \u2192 Israel",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 8
+    },
     {
       "title": "US executes Fort Hood shooter by military firing squad",
       "source": "Guardian Top",
@@ -43,17 +54,6 @@
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 7
-    },
-    {
-      "title": "Israeli army strikes Hamas military chief Nafez Sabih in Gaza \u2014 Netanyahu\u2019s\u2026",
-      "source": "TASS",
-      "risk": 10,
-      "dyad": "Palestine \u2192 Israel",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 5
     },
     {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
@@ -78,17 +78,6 @@
       "outlets": 2
     },
     {
-      "title": "India deploys snipers, drones, goats in 'man-eater' tiger search",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "India",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 2
-    },
-    {
       "title": "US Defense Budget 'Vital' for Ukraine, Pentagon Chief Says",
       "source": "Sputnik",
       "risk": 10,
@@ -100,17 +89,6 @@
       "outlets": 2
     },
     {
-      "title": "4 killed in Israeli airstrike on residential building in Gaza",
-      "source": "Anadolu Agency",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
       "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive\u2026",
       "source": "Guardian World",
       "risk": 10,
@@ -119,6 +97,28 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
+      "outlets": 1
+    },
+    {
+      "title": "\u2018No one feels safe\u2019: doctors at one of Gaza\u2019s last hospitals speak out afte\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Palestine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "UK prosecution of ousted Myanmar ambassador \u2018undermines\u2019 ICJ genocide ruling",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Myanmar",
+      "code": "202",
+      "label": "Engage in mass killings",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     }
   ]
