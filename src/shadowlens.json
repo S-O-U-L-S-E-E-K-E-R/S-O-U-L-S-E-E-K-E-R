@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-06 02:50 UTC",
-  "feed_time": "2026-12-06T02:50:36.205481",
-  "total": 862,
-  "coded": 218,
+  "updated": "2026-12-06 03:51 UTC",
+  "feed_time": "2026-12-06T03:50:36.565492",
+  "total": 853,
+  "coded": 223,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 114,
-    "verbal conflict": 54,
-    "verbal cooperation": 41,
-    "material cooperation": 9
+    "material conflict": 118,
+    "verbal conflict": 55,
+    "verbal cooperation": 42,
+    "material cooperation": 8
   },
   "top_labels": [
     {
@@ -17,11 +17,11 @@
     },
     {
       "label": "Threaten",
-      "n": 12
+      "n": 14
     },
     {
       "label": "Demonstrate or rally",
-      "n": 12
+      "n": 14
     },
     {
       "label": "Investigate",
@@ -56,17 +56,6 @@
       "outlets": 4
     },
     {
-      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
       "source": "CNBC World",
       "risk": 10,
@@ -75,6 +64,28 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
+      "outlets": 2
+    },
+    {
+      "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "India deploys snipers, drones, goats in 'man-eater' tiger search",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "India",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
-      "outlets": 1
-    },
-    {
-      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand a\u2026",
-      "source": "NPR World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
