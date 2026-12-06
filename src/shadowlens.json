@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-06 09:57 UTC",
-  "feed_time": "2026-12-06T09:56:37.583930",
-  "total": 871,
-  "coded": 222,
-  "outlets": 68,
+  "updated": "2026-12-06 10:58 UTC",
+  "feed_time": "2026-12-06T10:58:43.597374",
+  "total": 864,
+  "coded": 220,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 49,
-    "verbal cooperation": 50,
-    "material cooperation": 10
+    "material conflict": 115,
+    "verbal conflict": 47,
+    "verbal cooperation": 46,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
-    },
-    {
-      "label": "Threaten",
-      "n": 11
+      "n": 35
     },
     {
       "label": "Demonstrate or rally",
-      "n": 11
-    },
-    {
-      "label": "Investigate",
-      "n": 11
+      "n": 12
     },
     {
       "label": "Use conventional military force",
+      "n": 11
+    },
+    {
+      "label": "Threaten",
+      "n": 10
+    },
+    {
+      "label": "Appeal",
       "n": 10
     }
   ],
@@ -53,7 +53,7 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
