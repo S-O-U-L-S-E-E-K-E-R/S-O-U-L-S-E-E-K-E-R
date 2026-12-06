@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-06 04:52 UTC",
-  "feed_time": "2026-12-06T04:52:43.622901",
-  "total": 864,
-  "coded": 226,
+  "updated": "2026-12-06 05:53 UTC",
+  "feed_time": "2026-12-06T05:53:43.607786",
+  "total": 869,
+  "coded": 233,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 118,
-    "verbal conflict": 55,
-    "verbal cooperation": 46,
-    "material cooperation": 7
+    "material conflict": 117,
+    "verbal conflict": 54,
+    "verbal cooperation": 54,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 35
-    },
-    {
-      "label": "Demonstrate or rally",
-      "n": 14
+      "n": 36
     },
     {
       "label": "Threaten",
       "n": 13
     },
     {
+      "label": "Demonstrate or rally",
+      "n": 12
+    },
+    {
       "label": "Investigate",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Employ aerial weapons",
@@ -42,7 +42,7 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 10
+      "outlets": 9
     },
     {
       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US mi\u2026",
@@ -53,17 +53,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 3
-    },
-    {
-      "title": "US defense chief presses Congress for massive $1.5 trillion defense budget\u2026",
-      "source": "Jerusalem Post",
-      "risk": 10,
-      "dyad": "United States \u2192 Ukraine",
-      "code": "072",
-      "label": "Provide military aid",
-      "quad": "material cooperation",
-      "goldstein": 7.0,
       "outlets": 3
     },
     {
@@ -100,15 +89,15 @@
       "outlets": 2
     },
     {
-      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "source": "BBC Top",
+      "title": "US Defense Budget 'Vital' for Ukraine, Pentagon Chief Says",
+      "source": "Sputnik",
       "risk": 10,
-      "dyad": "Russia",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 1
+      "dyad": "United States \u2192 Ukraine",
+      "code": "072",
+      "label": "Provide military aid",
+      "quad": "material cooperation",
+      "goldstein": 7.0,
+      "outlets": 2
     },
     {
       "title": "Albanese condemns terrorist attack after Australian hostage killed by milit\u2026",
@@ -119,6 +108,17 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
+      "outlets": 1
+    },
+    {
+      "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 1
     }
   ]
