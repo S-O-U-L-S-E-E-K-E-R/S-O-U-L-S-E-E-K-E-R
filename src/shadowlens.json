@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-06 22:09 UTC",
-  "feed_time": "2026-12-06T22:08:45.563098",
-  "total": 844,
-  "coded": 229,
-  "outlets": 68,
+  "updated": "2026-12-06 23:10 UTC",
+  "feed_time": "2026-12-06T23:10:43.580469",
+  "total": 832,
+  "coded": 228,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 98,
-    "verbal conflict": 55,
+    "material conflict": 94,
+    "verbal conflict": 58,
     "verbal cooperation": 62,
     "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
+      "n": 29
     },
     {
       "label": "Consult",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Reject",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Threaten",
-      "n": 11
+      "n": 12
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 11
+      "label": "Appeal",
+      "n": 12
     }
   ],
   "ticker": [
+    {
+      "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Israel",
+      "code": "030",
+      "label": "Express intent to cooperate",
+      "quad": "verbal cooperation",
+      "goldstein": 4.0,
+      "outlets": 9
+    },
     {
       "title": "Israel kills Hamas military chief Nafiz Sobaih in Gaza strike, third comman\u2026",
       "source": "Hindustan Times",
@@ -43,17 +54,6 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 9
-    },
-    {
-      "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
-      "outlets": 8
     },
     {
       "title": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
@@ -67,17 +67,6 @@
       "outlets": 4
     },
     {
-      "title": "Riyadh\u2019s Faisaliah tower struck by drone, report says",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Saudi Arabia \u2192 Yemen",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
       "source": "CNBC World",
       "risk": 10,
@@ -89,14 +78,25 @@
       "outlets": 2
     },
     {
+      "title": "Car bomb used in militant attack on Pakistani mine, officials say",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Pakistan",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
       "title": "F-16 jet went down after 'incorrect targeting' by friendly aircraft, US mil\u2026",
       "source": "MEE",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "United States \u2192 United States",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -4.4,
       "outlets": 2
     },
     {
@@ -111,15 +111,15 @@
       "outlets": 2
     },
     {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
+      "title": "Riyadh\u2019s Faisaliah tower struck by drone, report says",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
+      "dyad": "Saudi Arabia",
+      "code": "195",
+      "label": "Employ aerial weapons",
       "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
+      "goldstein": -10.0,
+      "outlets": 2
     }
   ]
 }
