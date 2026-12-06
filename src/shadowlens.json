@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-06 07:55 UTC",
-  "feed_time": "2026-12-06T07:55:43.618378",
-  "total": 869,
-  "coded": 220,
-  "outlets": 67,
+  "updated": "2026-12-06 08:56 UTC",
+  "feed_time": "2026-12-06T08:56:36.238061",
+  "total": 874,
+  "coded": 219,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 115,
+    "material conflict": 112,
     "verbal conflict": 47,
-    "verbal cooperation": 49,
+    "verbal cooperation": 51,
     "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
+      "n": 35
     },
     {
       "label": "Demonstrate or rally",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Investigate",
       "n": 11
     },
     {
-      "label": "Threaten",
+      "label": "Use conventional military force",
       "n": 10
     },
     {
@@ -34,14 +34,14 @@
   ],
   "ticker": [
     {
-      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
-      "source": "BBC World",
+      "title": "Israeli army strikes Hamas military chief Nafez Sabih in Gaza \u2014 Netanyahu\u2019s\u2026",
+      "source": "TASS",
       "risk": 10,
       "dyad": "Palestine \u2192 Israel",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -10.0,
+      "goldstein": -9.0,
       "outlets": 8
     },
     {
@@ -53,7 +53,7 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
@@ -78,26 +78,15 @@
       "outlets": 2
     },
     {
-      "title": "US Defense Budget 'Vital' for Ukraine, Pentagon Chief Says",
-      "source": "Sputnik",
+      "title": "4 killed in Israeli airstrike on residential building in Gaza",
+      "source": "Anadolu Agency",
       "risk": 10,
-      "dyad": "United States \u2192 Ukraine",
-      "code": "072",
-      "label": "Provide military aid",
-      "quad": "material cooperation",
-      "goldstein": 7.0,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 2
-    },
-    {
-      "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 1
     },
     {
       "title": "\u2018No one feels safe\u2019: doctors at one of Gaza\u2019s last hospitals speak out afte\u2026",
@@ -119,6 +108,17 @@
       "label": "Engage in mass killings",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand a\u2026",
+      "source": "NPR World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
