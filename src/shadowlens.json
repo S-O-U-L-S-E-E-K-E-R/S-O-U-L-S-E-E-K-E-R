@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-06 05:53 UTC",
-  "feed_time": "2026-12-06T05:53:43.607786",
+  "updated": "2026-12-06 06:54 UTC",
+  "feed_time": "2026-12-06T06:54:43.702324",
   "total": 869,
-  "coded": 233,
-  "outlets": 69,
+  "coded": 229,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 117,
-    "verbal conflict": 54,
-    "verbal cooperation": 54,
+    "material conflict": 116,
+    "verbal conflict": 50,
+    "verbal cooperation": 55,
     "material cooperation": 8
   },
   "top_labels": [
@@ -17,19 +17,19 @@
     },
     {
       "label": "Threaten",
-      "n": 13
-    },
-    {
-      "label": "Demonstrate or rally",
-      "n": 12
+      "n": 11
     },
     {
       "label": "Investigate",
-      "n": 12
+      "n": 11
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 11
+      "label": "Appeal",
+      "n": 10
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,18 +42,18 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 9
+      "outlets": 7
     },
     {
-      "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US mi\u2026",
-      "source": "Dawn",
+      "title": "Israeli army strikes Hamas military chief Nafez Sabih in Gaza \u2014 Netanyahu\u2019s\u2026",
+      "source": "TASS",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 3
+      "dyad": "Palestine \u2192 Israel",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 5
     },
     {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
@@ -100,15 +100,15 @@
       "outlets": 2
     },
     {
-      "title": "Albanese condemns terrorist attack after Australian hostage killed by milit\u2026",
-      "source": "Guardian World",
+      "title": "4 killed in Israeli airstrike on residential building in Gaza",
+      "source": "Anadolu Agency",
       "risk": 10,
-      "dyad": "Australia",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 1
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
     },
     {
       "title": "MI6 chief warns of \u2018catastrophic risks\u2019 of AI and Russian use of cognitive\u2026",
