@@ -1,19 +1,23 @@
 {
-  "updated": "2026-12-06 08:56 UTC",
-  "feed_time": "2026-12-06T08:56:36.238061",
-  "total": 874,
-  "coded": 219,
+  "updated": "2026-12-06 09:57 UTC",
+  "feed_time": "2026-12-06T09:56:37.583930",
+  "total": 871,
+  "coded": 222,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 112,
-    "verbal conflict": 47,
-    "verbal cooperation": 51,
-    "material cooperation": 9
+    "material conflict": 113,
+    "verbal conflict": 49,
+    "verbal cooperation": 50,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 35
+      "n": 33
+    },
+    {
+      "label": "Threaten",
+      "n": 11
     },
     {
       "label": "Demonstrate or rally",
@@ -25,10 +29,6 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 10
-    },
-    {
-      "label": "Appeal",
       "n": 10
     }
   ],
@@ -81,7 +81,7 @@
       "title": "4 killed in Israeli airstrike on residential building in Gaza",
       "source": "Anadolu Agency",
       "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
+      "dyad": "Palestine \u2192 Israel",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
