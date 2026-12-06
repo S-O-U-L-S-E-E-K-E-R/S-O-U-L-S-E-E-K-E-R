@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-06 20:07 UTC",
-  "feed_time": "2026-12-06T20:06:43.625423",
-  "total": 847,
-  "coded": 217,
-  "outlets": 69,
+  "updated": "2026-12-06 21:08 UTC",
+  "feed_time": "2026-12-06T21:08:37.213274",
+  "total": 845,
+  "coded": 231,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 99,
-    "verbal conflict": 52,
-    "verbal cooperation": 52,
+    "material conflict": 103,
+    "verbal conflict": 56,
+    "verbal cooperation": 58,
     "material cooperation": 14
   },
   "top_labels": [
@@ -16,20 +16,20 @@
       "n": 33
     },
     {
+      "label": "Investigate",
+      "n": 13
+    },
+    {
       "label": "Consult",
       "n": 12
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Threaten",
       "n": 11
     },
     {
-      "label": "Threaten",
-      "n": 10
-    },
-    {
-      "label": "Investigate",
-      "n": 10
+      "label": "Demonstrate or rally",
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,7 +42,18 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 10
+      "outlets": 9
+    },
+    {
+      "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Israel",
+      "code": "030",
+      "label": "Express intent to cooperate",
+      "quad": "verbal cooperation",
+      "goldstein": 4.0,
+      "outlets": 8
     },
     {
       "title": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
@@ -89,6 +100,17 @@
       "outlets": 2
     },
     {
+      "title": "Israeli opposition leader Eisenkot announces new government",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 President",
+      "code": "010",
+      "label": "Make statement",
+      "quad": "verbal cooperation",
+      "goldstein": 0.0,
+      "outlets": 2
+    },
+    {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
       "source": "CNN Top",
       "risk": 10,
@@ -97,28 +119,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "Huge car bomb exploded near Pakistani copper mine, officials say",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Pakistan",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Scores killed in north-central Nigeria during spate of violent attacks",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Nigeria",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
