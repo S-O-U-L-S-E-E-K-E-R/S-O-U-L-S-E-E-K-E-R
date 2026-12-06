@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-06 00:48 UTC",
-  "feed_time": "2026-12-06T00:48:43.690268",
-  "total": 850,
-  "coded": 214,
-  "outlets": 70,
+  "updated": "2026-12-06 01:49 UTC",
+  "feed_time": "2026-12-06T01:49:36.474335",
+  "total": 852,
+  "coded": 210,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 107,
-    "verbal conflict": 57,
-    "verbal cooperation": 40,
+    "material conflict": 106,
+    "verbal conflict": 55,
+    "verbal cooperation": 39,
     "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 28
+      "n": 30
     },
     {
       "label": "Threaten",
+      "n": 13
+    },
+    {
+      "label": "Investigate",
       "n": 12
     },
     {
       "label": "Demonstrate or rally",
-      "n": 12
-    },
-    {
-      "label": "Investigate",
       "n": 11
     },
     {
-      "label": "Accuse",
-      "n": 8
+      "label": "Employ aerial weapons",
+      "n": 9
     }
   ],
   "ticker": [
@@ -48,11 +48,11 @@
       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US mi\u2026",
       "source": "Dawn",
       "risk": 10,
-      "dyad": "United States \u2192 United States",
-      "code": "040",
-      "label": "Consult",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 4
     },
     {
