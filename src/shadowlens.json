@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-06 17:04 UTC",
-  "feed_time": "2026-12-06T17:03:51.196468",
-  "total": 865,
-  "coded": 216,
+  "updated": "2026-12-06 18:05 UTC",
+  "feed_time": "2026-12-06T18:05:43.568284",
+  "total": 853,
+  "coded": 223,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 104,
-    "verbal conflict": 51,
-    "verbal cooperation": 48,
+    "material conflict": 106,
+    "verbal conflict": 54,
+    "verbal cooperation": 50,
     "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 34
+      "n": 35
     },
     {
       "label": "Threaten",
-      "n": 12
-    },
-    {
-      "label": "Reject",
-      "n": 11
-    },
-    {
-      "label": "Demonstrate or rally",
-      "n": 10
+      "n": 14
     },
     {
       "label": "Consult",
+      "n": 12
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 11
+    },
+    {
+      "label": "Employ aerial weapons",
       "n": 10
     }
   ],
@@ -42,18 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 10
-    },
-    {
-      "title": "7 killed in Israeli airstrike on residential building in Gaza",
-      "source": "Anadolu Agency",
-      "risk": 10,
-      "dyad": "Palestine \u2192 Israel",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 12
     },
     {
       "title": "Riyadh\u2019s Faisaliah tower struck by drone, report says",
@@ -64,7 +53,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
       "title": "Australia remembers Bondi shooting victims, almost one year on",
@@ -89,6 +78,17 @@
       "outlets": 2
     },
     {
+      "title": "7 killed in Israeli airstrike on residential building in Gaza",
+      "source": "Anadolu Agency",
+      "risk": 10,
+      "dyad": "Palestine \u2192 Israel",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
       "title": "WHO warns violence in DRC making it \u2018nearly impossible\u2019 to contain Ebola",
       "source": "AlJazeera",
       "risk": 10,
@@ -100,17 +100,6 @@
       "outlets": 1
     },
     {
-      "title": "Senators call for subpoenas of Nvidia's board. And, Gulf war could expand a\u2026",
-      "source": "NPR World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
       "source": "CNN Top",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Huge car bomb exploded near Pakistani copper mine, officials say",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Pakistan",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
