@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-05 23:47 UTC",
-  "feed_time": "2026-12-05T23:47:43.656240",
-  "total": 843,
-  "coded": 222,
+  "updated": "2026-12-06 00:48 UTC",
+  "feed_time": "2026-12-06T00:48:43.690268",
+  "total": 850,
+  "coded": 214,
   "outlets": 70,
   "quad_hist": {
     "material conflict": 107,
-    "verbal conflict": 56,
-    "verbal cooperation": 48,
-    "material cooperation": 11
+    "verbal conflict": 57,
+    "verbal cooperation": 40,
+    "material cooperation": 10
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Threaten",
-      "n": 11
+      "n": 12
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 12
     },
     {
       "label": "Investigate",
       "n": 11
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 10
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 9
+      "label": "Accuse",
+      "n": 8
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 12
+      "outlets": 11
     },
     {
       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US mi\u2026",
