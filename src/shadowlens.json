@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-06 10:58 UTC",
-  "feed_time": "2026-12-06T10:58:43.597374",
+  "updated": "2026-12-06 11:59 UTC",
+  "feed_time": "2026-12-06T11:59:43.579128",
   "total": 864,
-  "coded": 220,
+  "coded": 219,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 47,
-    "verbal cooperation": 46,
-    "material cooperation": 12
+    "material conflict": 112,
+    "verbal conflict": 48,
+    "verbal cooperation": 50,
+    "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 35
+      "n": 34
     },
     {
       "label": "Demonstrate or rally",
       "n": 12
     },
     {
-      "label": "Use conventional military force",
+      "label": "Appeal",
       "n": 11
     },
     {
@@ -28,7 +28,7 @@
       "n": 10
     },
     {
-      "label": "Appeal",
+      "label": "Use conventional military force",
       "n": 10
     }
   ],
@@ -78,7 +78,7 @@
       "outlets": 2
     },
     {
-      "title": "4 killed in Israeli airstrike on residential building in Gaza",
+      "title": "7 killed in Israeli airstrike on residential building in Gaza",
       "source": "Anadolu Agency",
       "risk": 10,
       "dyad": "Palestine \u2192 Israel",
