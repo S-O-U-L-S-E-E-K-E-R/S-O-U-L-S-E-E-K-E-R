@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-06 01:49 UTC",
-  "feed_time": "2026-12-06T01:49:36.474335",
-  "total": 852,
-  "coded": 210,
+  "updated": "2026-12-06 02:50 UTC",
+  "feed_time": "2026-12-06T02:50:36.205481",
+  "total": 862,
+  "coded": 218,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 106,
-    "verbal conflict": 55,
-    "verbal cooperation": 39,
-    "material cooperation": 10
+    "material conflict": 114,
+    "verbal conflict": 54,
+    "verbal cooperation": 41,
+    "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
+      "n": 35
     },
     {
       "label": "Threaten",
-      "n": 13
+      "n": 12
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 12
     },
     {
       "label": "Investigate",
       "n": 12
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 11
-    },
-    {
       "label": "Employ aerial weapons",
-      "n": 9
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 11
+      "outlets": 10
     },
     {
       "title": "Pilot in 'good condition' after F-16 goes down near Strait of Hormuz, US mi\u2026",
@@ -67,17 +67,6 @@
       "outlets": 3
     },
     {
-      "title": "Pakistan says all terrorists killed after 8 hostages die in mining camp att\u2026",
-      "source": "SCMP",
-      "risk": 10,
-      "dyad": "Pakistan",
-      "code": "181",
-      "label": "Abduct, hijack or take hostage",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
       "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
       "source": "CNBC World",
       "risk": 10,
@@ -95,6 +84,17 @@
       "dyad": "Russia",
       "code": "112",
       "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 1
+    },
+    {
+      "title": "Albanese condemns terrorist attack after Australian hostage killed by milit\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Australia",
+      "code": "111",
+      "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 1
