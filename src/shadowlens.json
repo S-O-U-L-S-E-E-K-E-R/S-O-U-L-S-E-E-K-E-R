@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-06 11:59 UTC",
-  "feed_time": "2026-12-06T11:59:43.579128",
-  "total": 864,
-  "coded": 219,
+  "updated": "2026-12-06 13:00 UTC",
+  "feed_time": "2026-12-06T13:00:43.595909",
+  "total": 865,
+  "coded": 223,
   "outlets": 69,
   "quad_hist": {
     "material conflict": 112,
-    "verbal conflict": 48,
-    "verbal cooperation": 50,
+    "verbal conflict": 47,
+    "verbal cooperation": 55,
     "material cooperation": 9
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 34
+      "n": 36
     },
     {
       "label": "Demonstrate or rally",
-      "n": 12
+      "n": 11
     },
     {
-      "label": "Appeal",
+      "label": "Consult",
       "n": 11
     },
     {
@@ -28,7 +28,7 @@
       "n": 10
     },
     {
-      "label": "Use conventional military force",
+      "label": "Appeal",
       "n": 10
     }
   ],
@@ -53,18 +53,7 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 5
-    },
-    {
-      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
-      "source": "CNBC World",
-      "risk": 10,
-      "dyad": "United Kingdom",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 2
+      "outlets": 4
     },
     {
       "title": "Ukraine: Recent attacks by Russia could amount to war crimes, EU says",
@@ -75,7 +64,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 2
+      "outlets": 3
     },
     {
       "title": "7 killed in Israeli airstrike on residential building in Gaza",
@@ -86,6 +75,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
+      "source": "CNBC World",
+      "risk": 10,
+      "dyad": "United Kingdom",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 2
     },
     {
