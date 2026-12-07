@@ -1,49 +1,38 @@
 {
-  "updated": "2026-12-07 19:30 UTC",
-  "feed_time": "2026-12-07T19:30:43.743158",
-  "total": 845,
-  "coded": 228,
-  "outlets": 68,
+  "updated": "2026-12-07 20:31 UTC",
+  "feed_time": "2026-12-07T20:31:43.752333",
+  "total": 843,
+  "coded": 220,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 55,
-    "verbal cooperation": 60,
-    "material cooperation": 19
+    "material conflict": 90,
+    "verbal conflict": 57,
+    "verbal cooperation": 57,
+    "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 23
     },
     {
       "label": "Threaten",
       "n": 15
     },
     {
-      "label": "Consult",
-      "n": 14
-    },
-    {
-      "label": "Arrest, detain or charge",
+      "label": "Investigate",
       "n": 13
     },
     {
-      "label": "Investigate",
-      "n": 10
+      "label": "Consult",
+      "n": 12
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 11
     }
   ],
   "ticker": [
-    {
-      "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
-      "outlets": 6
-    },
     {
       "title": "IDF kills Hamas military chief in Gaza strike despite \u2018ceasefire\u2019",
       "source": "RT",
@@ -111,14 +100,25 @@
       "outlets": 1
     },
     {
-      "title": "Too hurt to hunt, too weak to eat: Sariska tiger cub dies after territorial\u2026",
-      "source": "Times of India",
+      "title": "Naqvi reiterates India's 'clear' involvement in Reko Diq attack, says world\u2026",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "India \u2192 Pakistan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Govt says Reko Diq attack planned in Afghanistan as Senate adopts resolutio\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Afghanistan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
