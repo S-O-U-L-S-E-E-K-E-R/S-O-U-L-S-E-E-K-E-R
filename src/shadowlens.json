@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-07 18:29 UTC",
-  "feed_time": "2026-12-07T18:29:43.622828",
-  "total": 850,
-  "coded": 224,
-  "outlets": 67,
+  "updated": "2026-12-07 19:30 UTC",
+  "feed_time": "2026-12-07T19:30:43.743158",
+  "total": 845,
+  "coded": 228,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 90,
+    "material conflict": 94,
     "verbal conflict": 55,
-    "verbal cooperation": 61,
-    "material cooperation": 18
+    "verbal cooperation": 60,
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 27
+    },
+    {
+      "label": "Threaten",
+      "n": 15
     },
     {
       "label": "Consult",
       "n": 14
-    },
-    {
-      "label": "Threaten",
-      "n": 13
     },
     {
       "label": "Arrest, detain or charge",
@@ -29,7 +29,7 @@
     },
     {
       "label": "Investigate",
-      "n": 11
+      "n": 10
     }
   ],
   "ticker": [
@@ -53,17 +53,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "7 killed in Israeli airstrike on residential building in Gaza",
-      "source": "Anadolu Agency",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 2
     },
     {
@@ -113,6 +102,17 @@
     {
       "title": "RT gets exclusive look at Libya\u2019s naval defenses following Ukrainian strike\u2026",
       "source": "RT",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Too hurt to hunt, too weak to eat: Sariska tiger cub dies after territorial\u2026",
+      "source": "Times of India",
       "risk": 10,
       "dyad": "",
       "code": null,
