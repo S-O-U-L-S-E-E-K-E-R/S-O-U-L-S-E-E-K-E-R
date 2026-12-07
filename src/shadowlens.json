@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-07 14:25 UTC",
-  "feed_time": "2026-12-07T14:24:45.994353",
-  "total": 850,
-  "coded": 232,
-  "outlets": 67,
+  "updated": "2026-12-07 15:26 UTC",
+  "feed_time": "2026-12-07T15:26:36.287944",
+  "total": 852,
+  "coded": 234,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 58,
-    "verbal cooperation": 65,
-    "material cooperation": 19
+    "material conflict": 95,
+    "verbal conflict": 59,
+    "verbal cooperation": 62,
+    "material cooperation": 18
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
-    },
-    {
-      "label": "Consult",
-      "n": 18
+      "n": 34
     },
     {
       "label": "Threaten",
       "n": 17
     },
     {
-      "label": "Appeal",
-      "n": 12
+      "label": "Consult",
+      "n": 15
     },
     {
       "label": "Investigate",
-      "n": 12
+      "n": 14
+    },
+    {
+      "label": "Appeal",
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,17 +42,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "7 killed in Israeli airstrike on residential building in Gaza",
-      "source": "Anadolu Agency",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "Civilians join NATO for Estonia exercises amid Russian threat",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
