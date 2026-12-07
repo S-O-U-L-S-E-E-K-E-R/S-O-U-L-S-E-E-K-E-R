@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-07 12:23 UTC",
-  "feed_time": "2026-12-07T12:23:43.654116",
-  "total": 864,
-  "coded": 225,
-  "outlets": 68,
+  "updated": "2026-12-07 13:24 UTC",
+  "feed_time": "2026-12-07T13:24:43.666933",
+  "total": 857,
+  "coded": 239,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 83,
-    "verbal conflict": 58,
-    "verbal cooperation": 65,
-    "material cooperation": 19
+    "material conflict": 93,
+    "verbal conflict": 60,
+    "verbal cooperation": 68,
+    "material cooperation": 18
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 32
     },
     {
       "label": "Threaten",
@@ -21,11 +21,11 @@
     },
     {
       "label": "Consult",
-      "n": 15
+      "n": 17
     },
     {
       "label": "Appeal",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Accuse",
@@ -64,17 +64,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Exclusive: Iran says Britain has no role in negotiations with US despite re\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Iran \u2192 United States",
-      "code": "046",
-      "label": "Engage in negotiation",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "Make a visit",
       "quad": "verbal cooperation",
       "goldstein": 1.9,
+      "outlets": 1
+    },
+    {
+      "title": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Myanmar",
+      "code": "202",
+      "label": "Engage in mass killings",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     }
   ]
