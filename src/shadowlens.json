@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-07 06:17 UTC",
-  "feed_time": "2026-12-07T06:17:43.680610",
-  "total": 845,
-  "coded": 230,
+  "updated": "2026-12-07 07:18 UTC",
+  "feed_time": "2026-12-07T07:18:43.571622",
+  "total": 842,
+  "coded": 231,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 101,
-    "verbal conflict": 58,
-    "verbal cooperation": 59,
-    "material cooperation": 12
+    "material conflict": 104,
+    "verbal conflict": 54,
+    "verbal cooperation": 58,
+    "material cooperation": 15
   },
   "top_labels": [
     {
@@ -16,20 +16,20 @@
       "n": 31
     },
     {
-      "label": "Investigate",
-      "n": 14
-    },
-    {
       "label": "Threaten",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Express intent to cooperate",
       "n": 11
     },
     {
-      "label": "Appeal",
+      "label": "Investigate",
       "n": 11
+    },
+    {
+      "label": "Appeal",
+      "n": 10
     }
   ],
   "ticker": [
@@ -45,8 +45,8 @@
       "outlets": 7
     },
     {
-      "title": "Israeli military kills chief of Hamas's armed wing in Gaza strike",
-      "source": "Dawn",
+      "title": "7 killed in Israeli airstrike on residential building in Gaza",
+      "source": "Anadolu Agency",
       "risk": 10,
       "dyad": "Israel \u2192 Palestine",
       "code": "195",
@@ -54,28 +54,6 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 4
-    },
-    {
-      "title": "Israeli opposition leader Eisenkot announces new government",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
-      "outlets": 4
-    },
-    {
-      "title": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Yemen \u2192 Saudi Arabia",
-      "code": "020",
-      "label": "Appeal",
-      "quad": "verbal cooperation",
-      "goldstein": 3.0,
-      "outlets": 2
     },
     {
       "title": "F-16 fighter jet went down after \u2018incorrect targeting\u2019 by US aircraft, mili\u2026",
@@ -119,6 +97,28 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Yemen \u2192 Saudi Arabia",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
+      "outlets": 1
+    },
+    {
+      "title": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Myanmar",
+      "code": "202",
+      "label": "Engage in mass killings",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     }
   ]
