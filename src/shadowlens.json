@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-07 15:26 UTC",
-  "feed_time": "2026-12-07T15:26:36.287944",
-  "total": 852,
-  "coded": 234,
+  "updated": "2026-12-07 16:27 UTC",
+  "feed_time": "2026-12-07T16:26:37.248460",
+  "total": 853,
+  "coded": 228,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 95,
-    "verbal conflict": 59,
-    "verbal cooperation": 62,
+    "material conflict": 94,
+    "verbal conflict": 58,
+    "verbal cooperation": 58,
     "material cooperation": 18
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 34
-    },
-    {
-      "label": "Threaten",
-      "n": 17
+      "n": 33
     },
     {
       "label": "Consult",
-      "n": 15
+      "n": 18
     },
     {
       "label": "Investigate",
+      "n": 15
+    },
+    {
+      "label": "Threaten",
       "n": 14
     },
     {
-      "label": "Appeal",
+      "label": "Reject",
       "n": 11
     }
   ],
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Civilians join NATO for Estonia exercises amid Russian threat",
+      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
       "source": "France24",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Syria \u2192 Israel",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
