@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-07 21:32 UTC",
-  "feed_time": "2026-12-07T21:32:38.265395",
-  "total": 850,
-  "coded": 237,
+  "updated": "2026-12-07 22:33 UTC",
+  "feed_time": "2026-12-07T22:32:36.308615",
+  "total": 863,
+  "coded": 250,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 93,
-    "verbal conflict": 60,
-    "verbal cooperation": 65,
-    "material cooperation": 19
+    "material conflict": 100,
+    "verbal conflict": 63,
+    "verbal cooperation": 66,
+    "material cooperation": 21
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 22
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 19
     },
     {
       "label": "Investigate",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Consult",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 11
+      "n": 12
     }
   ],
   "ticker": [
@@ -43,6 +43,17 @@
       "quad": null,
       "goldstein": null,
       "outlets": 2
+    },
+    {
+      "title": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Myanmar",
+      "code": "202",
+      "label": "Engage in mass killings",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
     },
     {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
@@ -108,17 +119,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "UK counter-terrorism police investigate package found at army barracks",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "United Kingdom",
-      "code": "090",
-      "label": "Investigate",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
       "outlets": 1
     }
   ]
