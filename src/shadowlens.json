@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-07 03:14 UTC",
-  "feed_time": "2026-12-07T03:14:36.194339",
-  "total": 836,
-  "coded": 229,
+  "updated": "2026-12-07 04:15 UTC",
+  "feed_time": "2026-12-07T04:14:36.306896",
+  "total": 839,
+  "coded": 231,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 102,
+    "material conflict": 107,
     "verbal conflict": 52,
-    "verbal cooperation": 64,
+    "verbal cooperation": 61,
     "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 34
     },
     {
       "label": "Threaten",
-      "n": 15
-    },
-    {
-      "label": "Appeal",
       "n": 14
     },
     {
-      "label": "Consult",
+      "label": "Appeal",
       "n": 13
     },
     {
-      "label": "Reject",
-      "n": 10
+      "label": "Investigate",
+      "n": 12
+    },
+    {
+      "label": "Consult",
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,26 +42,26 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 10
+      "outlets": 9
     },
     {
       "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "Israel",
-      "code": "057",
-      "label": "Sign formal agreement",
+      "code": "030",
+      "label": "Express intent to cooperate",
       "quad": "verbal cooperation",
-      "goldstein": 3.5,
+      "goldstein": 4.0,
       "outlets": 8
     },
     {
       "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
       "source": "SCMP",
       "risk": 10,
-      "dyad": "United States",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "dyad": "United States \u2192 United States",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 4
@@ -111,14 +111,14 @@
       "outlets": 2
     },
     {
-      "title": "Houthi attack on Saudi Farasan Island power plant results in no injuries, S\u2026",
-      "source": "Jerusalem Post",
+      "title": "Russia unlikely to weigh deal to end Ukraine war until spring: CIA chief",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "Yemen \u2192 Saudi Arabia",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "057",
+      "label": "Sign formal agreement",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
       "outlets": 2
     }
   ]
