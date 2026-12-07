@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-07 20:31 UTC",
-  "feed_time": "2026-12-07T20:31:43.752333",
-  "total": 843,
-  "coded": 220,
-  "outlets": 65,
+  "updated": "2026-12-07 21:32 UTC",
+  "feed_time": "2026-12-07T21:32:38.265395",
+  "total": 850,
+  "coded": 237,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 57,
-    "verbal cooperation": 57,
-    "material cooperation": 16
+    "material conflict": 93,
+    "verbal conflict": 60,
+    "verbal cooperation": 65,
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 24
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Investigate",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Consult",
@@ -43,17 +43,6 @@
       "quad": null,
       "goldstein": null,
       "outlets": 2
-    },
-    {
-      "title": "RAF shot down drone heading towards UK's biggest warship",
-      "source": "BBC Top",
-      "risk": 10,
-      "dyad": "United Kingdom",
-      "code": "150",
-      "label": "Exhibit military posture",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
     },
     {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
@@ -78,8 +67,8 @@
       "outlets": 1
     },
     {
-      "title": "Civilians join NATO for Estonia exercises amid Russian threat",
-      "source": "France24",
+      "title": "RT gets exclusive look at Libya\u2019s naval defenses following Ukrainian strike\u2026",
+      "source": "RT",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -89,14 +78,14 @@
       "outlets": 1
     },
     {
-      "title": "RT gets exclusive look at Libya\u2019s naval defenses following Ukrainian strike\u2026",
-      "source": "RT",
+      "title": "Americans observe 85th anniversary of Pearl Harbour attack that thrust the\u2026",
+      "source": "SCMP",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "United States",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     },
     {
@@ -119,6 +108,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "UK counter-terrorism police investigate package found at army barracks",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "United Kingdom",
+      "code": "090",
+      "label": "Investigate",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 1
     }
   ]
