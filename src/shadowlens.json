@@ -1,49 +1,38 @@
 {
-  "updated": "2026-12-07 01:12 UTC",
-  "feed_time": "2026-12-07T01:12:43.690307",
+  "updated": "2026-12-07 02:13 UTC",
+  "feed_time": "2026-12-07T02:13:43.575854",
   "total": 828,
-  "coded": 222,
+  "coded": 225,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 92,
+    "material conflict": 97,
     "verbal conflict": 56,
-    "verbal cooperation": 62,
-    "material cooperation": 12
+    "verbal cooperation": 61,
+    "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 29
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Consult",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Appeal",
       "n": 12
     },
     {
-      "label": "Reject",
-      "n": 12
+      "label": "Investigate",
+      "n": 11
     }
   ],
   "ticker": [
-    {
-      "title": "Hamas' armed wing chief killed in Israeli military strike in Gaza",
-      "source": "Hindustan Times",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 11
-    },
     {
       "title": "Israel\u2019s Eisenkot announces he can form government and oust Netanyahu",
       "source": "Guardian Top",
@@ -56,15 +45,48 @@
       "outlets": 10
     },
     {
-      "title": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
-      "source": "ABC News",
+      "title": "Hamas' armed wing chief killed in Israeli military strike in Gaza",
+      "source": "Hindustan Times",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 10
+    },
+    {
+      "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "United States",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
+    },
+    {
+      "title": "Israeli opposition leader Eisenkot announces new government",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel",
+      "code": "030",
+      "label": "Express intent to cooperate",
+      "quad": "verbal cooperation",
+      "goldstein": 4.0,
+      "outlets": 4
+    },
+    {
+      "title": "Houthis strike Riyadh\u2019s Al Faisaliah Tower and power plant on Saudi resort\u2026",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "Saudi Arabia \u2192 Yemen",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
       "title": "F-16 fighter jet went down after \u2018incorrect targeting\u2019 by US aircraft, mili\u2026",
@@ -78,25 +100,14 @@
       "outlets": 3
     },
     {
-      "title": "Houthi attack on Saudi Farasan Island power plant results in no injuries, S\u2026",
-      "source": "Jerusalem Post",
+      "title": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
+      "source": "ABC News",
       "risk": 10,
-      "dyad": "Yemen \u2192 Saudi Arabia",
+      "dyad": "Saudi Arabia \u2192 Yemen",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
-      "title": "Israeli opposition leader Eisenkot announces new government",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
       "outlets": 3
     },
     {
@@ -109,17 +120,6 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 2
-    },
-    {
-      "title": "Ukraine war briefing: Kyiv and Moscow in \u2018strategic stalemate\u2019 but Putin po\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
     }
   ]
 }
