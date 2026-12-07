@@ -1,19 +1,23 @@
 {
-  "updated": "2026-12-06 23:10 UTC",
-  "feed_time": "2026-12-06T23:10:43.580469",
-  "total": 832,
-  "coded": 228,
+  "updated": "2026-12-07 00:11 UTC",
+  "feed_time": "2026-12-07T00:11:43.596795",
+  "total": 829,
+  "coded": 233,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 58,
-    "verbal cooperation": 62,
-    "material cooperation": 14
+    "material conflict": 97,
+    "verbal conflict": 60,
+    "verbal cooperation": 64,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
       "n": 29
+    },
+    {
+      "label": "Threaten",
+      "n": 14
     },
     {
       "label": "Consult",
@@ -24,12 +28,8 @@
       "n": 13
     },
     {
-      "label": "Threaten",
-      "n": 12
-    },
-    {
       "label": "Appeal",
-      "n": 12
+      "n": 13
     }
   ],
   "ticker": [
@@ -38,11 +38,11 @@
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "Israel",
-      "code": "030",
-      "label": "Express intent to cooperate",
+      "code": "057",
+      "label": "Sign formal agreement",
       "quad": "verbal cooperation",
-      "goldstein": 4.0,
-      "outlets": 9
+      "goldstein": 3.5,
+      "outlets": 10
     },
     {
       "title": "Israel kills Hamas military chief Nafiz Sobaih in Gaza strike, third comman\u2026",
@@ -67,15 +67,15 @@
       "outlets": 4
     },
     {
-      "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption a\u2026",
-      "source": "CNBC World",
+      "title": "Israeli opposition leader Eisenkot announces new government",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "United Kingdom",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 2
+      "dyad": "Israel",
+      "code": "030",
+      "label": "Express intent to cooperate",
+      "quad": "verbal cooperation",
+      "goldstein": 4.0,
+      "outlets": 3
     },
     {
       "title": "Car bomb used in militant attack on Pakistani mine, officials say",
@@ -100,26 +100,26 @@
       "outlets": 2
     },
     {
-      "title": "Israeli opposition leader Eisenkot announces new government",
-      "source": "MEE",
+      "title": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder\u2026",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Government \u2192 Israel",
-      "code": "141",
-      "label": "Demonstrate or rally",
-      "quad": "verbal conflict",
-      "goldstein": -6.5,
-      "outlets": 2
-    },
-    {
-      "title": "Riyadh\u2019s Faisaliah tower struck by drone, report says",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Saudi Arabia",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "dyad": "Myanmar",
+      "code": "202",
+      "label": "Engage in mass killings",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
+      "outlets": 1
+    },
+    {
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 1
     }
   ]
 }
