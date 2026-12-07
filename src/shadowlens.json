@@ -1,22 +1,26 @@
 {
-  "updated": "2026-12-07 07:18 UTC",
-  "feed_time": "2026-12-07T07:18:43.571622",
-  "total": 842,
-  "coded": 231,
-  "outlets": 67,
+  "updated": "2026-12-07 08:19 UTC",
+  "feed_time": "2026-12-07T08:19:43.803515",
+  "total": 843,
+  "coded": 238,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 104,
-    "verbal conflict": 54,
-    "verbal cooperation": 58,
-    "material cooperation": 15
+    "material conflict": 108,
+    "verbal conflict": 59,
+    "verbal cooperation": 54,
+    "material cooperation": 17
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 33
     },
     {
       "label": "Threaten",
+      "n": 15
+    },
+    {
+      "label": "Investigate",
       "n": 12
     },
     {
@@ -24,11 +28,7 @@
       "n": 11
     },
     {
-      "label": "Investigate",
-      "n": 11
-    },
-    {
-      "label": "Appeal",
+      "label": "Reject",
       "n": 10
     }
   ],
@@ -45,26 +45,15 @@
       "outlets": 7
     },
     {
-      "title": "7 killed in Israeli airstrike on residential building in Gaza",
-      "source": "Anadolu Agency",
+      "title": "IDF kills Hamas military chief in Gaza strike despite \u2018ceasefire\u2019",
+      "source": "RT",
       "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
-    },
-    {
-      "title": "F-16 fighter jet went down after \u2018incorrect targeting\u2019 by US aircraft, mili\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Fighter Jet \u2192 United States",
-      "code": "042",
-      "label": "Make a visit",
-      "quad": "verbal cooperation",
-      "goldstein": 1.9,
-      "outlets": 2
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 3
     },
     {
       "title": "Car bomb used in militant attack on Pakistani mine, officials say",
@@ -86,6 +75,17 @@
       "label": "Sign formal agreement",
       "quad": "verbal cooperation",
       "goldstein": 3.5,
+      "outlets": 2
+    },
+    {
+      "title": "7 killed in Israeli airstrike on residential building in Gaza",
+      "source": "Anadolu Agency",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 2
     },
     {
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder\u2026",
+      "title": "F-16 fighter jet went down after \u2018incorrect targeting\u2019 by US aircraft, mili\u2026",
       "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Myanmar",
-      "code": "202",
-      "label": "Engage in mass killings",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "Fighter Jet \u2192 United States",
+      "code": "042",
+      "label": "Make a visit",
+      "quad": "verbal cooperation",
+      "goldstein": 1.9,
       "outlets": 1
     }
   ]
