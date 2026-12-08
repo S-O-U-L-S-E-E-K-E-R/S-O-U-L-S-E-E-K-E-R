@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08 18:34 UTC",
-  "feed_time": "2026-12-08T18:33:40.096088",
-  "total": 861,
-  "coded": 245,
+  "updated": "2026-12-08 19:35 UTC",
+  "feed_time": "2026-12-08T19:34:50.114093",
+  "total": 858,
+  "coded": 244,
   "outlets": 70,
   "quad_hist": {
-    "material conflict": 111,
+    "material conflict": 106,
     "verbal conflict": 51,
-    "verbal cooperation": 63,
-    "material cooperation": 20
+    "verbal cooperation": 66,
+    "material cooperation": 21
   },
   "top_labels": [
     {
@@ -16,20 +16,20 @@
       "n": 25
     },
     {
+      "label": "Appeal",
+      "n": 15
+    },
+    {
       "label": "Arrest, detain or charge",
-      "n": 16
+      "n": 13
     },
     {
       "label": "Threaten",
-      "n": 14
-    },
-    {
-      "label": "Appeal",
-      "n": 14
+      "n": 12
     },
     {
       "label": "Use conventional military force",
-      "n": 12
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,17 +42,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Palestine \u2192 Neighborhood",
-      "code": "010",
-      "label": "Make statement",
-      "quad": "verbal cooperation",
-      "goldstein": 0.0,
       "outlets": 2
     },
     {
@@ -70,11 +59,11 @@
       "title": "Germany\u2019s Nazi past makes this AfD breakthrough a shocking moment | Katja H\u2026",
       "source": "Guardian Top",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Germany \u2192 Politician",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
       "outlets": 1
     },
     {
@@ -119,6 +108,17 @@
       "label": "Abduct, hijack or take hostage",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan bo\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     }
   ]
