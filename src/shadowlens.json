@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-08 20:36 UTC",
-  "feed_time": "2026-12-08T20:35:43.399694",
-  "total": 859,
-  "coded": 252,
-  "outlets": 69,
+  "updated": "2026-12-08 21:37 UTC",
+  "feed_time": "2026-12-08T21:37:00.030186",
+  "total": 853,
+  "coded": 233,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 110,
+    "material conflict": 97,
     "verbal conflict": 48,
-    "verbal cooperation": 70,
-    "material cooperation": 24
+    "verbal cooperation": 65,
+    "material cooperation": 23
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 19
     },
     {
       "label": "Appeal",
-      "n": 16
-    },
-    {
-      "label": "Arrest, detain or charge",
       "n": 15
     },
     {
       "label": "Use conventional military force",
-      "n": 12
+      "n": 13
     },
     {
-      "label": "Consult",
-      "n": 11
+      "label": "Arrest, detain or charge",
+      "n": 13
+    },
+    {
+      "label": "Threaten",
+      "n": 12
     }
   ],
   "ticker": [
@@ -42,6 +42,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Afghanistan claims retaliatory airstrikes on Pakistan after deadly strike i\u2026",
+      "source": "Times of India",
+      "risk": 10,
+      "dyad": "Afghanistan \u2192 Pakistan",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "Abduct, hijack or take hostage",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "4 soldiers martyred in exchange of fire with terrorists along Pak-Afghan bo\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
