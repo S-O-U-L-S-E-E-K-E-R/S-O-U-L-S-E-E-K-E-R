@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08 00:00 UTC",
-  "feed_time": "2026-12-07T23:59:55.234819",
-  "total": 859,
+  "updated": "2026-12-08 00:16 UTC",
+  "feed_time": "2026-12-08T00:15:42.671966",
+  "total": 861,
   "coded": 197,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 87,
-    "verbal conflict": 56,
+    "material conflict": 88,
+    "verbal conflict": 55,
     "verbal cooperation": 42,
     "material cooperation": 12
   },
@@ -20,16 +20,16 @@
       "n": 17
     },
     {
-      "label": "Investigate",
-      "n": 11
-    },
-    {
       "label": "Arrest, detain or charge",
       "n": 11
     },
     {
       "label": "Consult",
       "n": 11
+    },
+    {
+      "label": "Investigate",
+      "n": 10
     }
   ],
   "ticker": [
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Naqvi reiterates India's 'clear' involvement in Reko Diq attack, says world\u2026",
-      "source": "Dawn",
+      "title": "US Navy discloses 14 suicide deaths and 124 suicide attempts across carrier\u2026",
+      "source": "Hindustan Times",
       "risk": 10,
-      "dyad": "India \u2192 Pakistan",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "United States \u2192 Iran",
+      "code": "150",
+      "label": "Exhibit military posture",
       "quad": "material conflict",
-      "goldstein": -9.0,
+      "goldstein": -7.2,
       "outlets": 1
     }
   ]
