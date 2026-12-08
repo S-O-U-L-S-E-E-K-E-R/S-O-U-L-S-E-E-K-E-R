@@ -1,125 +1,15 @@
 {
-  "updated": "2026-12-08 14:30 UTC",
-  "feed_time": "2026-12-08T14:29:42.613109",
-  "total": 875,
-  "coded": 248,
-  "outlets": 67,
+  "updated": "2026-12-08 15:31 UTC",
+  "feed_time": "2026-12-08T15:31:09.896621",
+  "total": 0,
+  "coded": 0,
+  "outlets": 0,
   "quad_hist": {
-    "material conflict": 105,
-    "verbal conflict": 61,
-    "verbal cooperation": 62,
-    "material cooperation": 20
+    "material conflict": 0,
+    "verbal conflict": 0,
+    "verbal cooperation": 0,
+    "material cooperation": 0
   },
-  "top_labels": [
-    {
-      "label": "Use unconventional violence",
-      "n": 26
-    },
-    {
-      "label": "Threaten",
-      "n": 17
-    },
-    {
-      "label": "Investigate",
-      "n": 12
-    },
-    {
-      "label": "Criticize or denounce",
-      "n": 11
-    },
-    {
-      "label": "Use conventional military force",
-      "n": 10
-    }
-  ],
-  "ticker": [
-    {
-      "title": "Pakistan attacks Afghan site after terror attack on mine project",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Afghanistan",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 4
-    },
-    {
-      "title": "Saudi-Led Coalition Says It Downed Houthi Ballistic Missile Fired at Riyadh",
-      "source": "Sahel Intel",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Palestine \u2192 Neighborhood",
-      "code": "010",
-      "label": "Make statement",
-      "quad": "verbal cooperation",
-      "goldstein": 0.0,
-      "outlets": 2
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft\u2026",
-      "source": "CNBC World",
-      "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "RT gets exclusive look at Libya\u2019s naval defenses following Ukrainian strike\u2026",
-      "source": "RT",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "NATO\u2019s actions expose Europe to risk of nuclear conflict \u2014 Russian diplomat",
-      "source": "TASS",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Joint sitting of Parliament approves resolution for extension of governor's\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    }
-  ]
+  "top_labels": [],
+  "ticker": []
 }
