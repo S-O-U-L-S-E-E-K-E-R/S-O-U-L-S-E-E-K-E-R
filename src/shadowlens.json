@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08 05:21 UTC",
-  "feed_time": "2026-12-08T05:20:43.697507",
-  "total": 836,
-  "coded": 233,
-  "outlets": 50,
+  "updated": "2026-12-08 06:22 UTC",
+  "feed_time": "2026-12-08T06:21:42.663532",
+  "total": 863,
+  "coded": 237,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 98,
-    "verbal conflict": 55,
-    "verbal cooperation": 61,
-    "material cooperation": 19
+    "material conflict": 105,
+    "verbal conflict": 54,
+    "verbal cooperation": 60,
+    "material cooperation": 18
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Threaten",
-      "n": 18
+      "n": 17
     },
     {
       "label": "Attack cybernetically",
       "n": 12
     },
     {
-      "label": "Consult",
+      "label": "Investigate",
       "n": 11
     },
     {
-      "label": "Investigate",
-      "n": 11
+      "label": "Consult",
+      "n": 10
     }
   ],
   "ticker": [
@@ -51,6 +51,17 @@
       "dyad": "Pakistan \u2192 Afghanistan",
       "code": "195",
       "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "I covered a massacre in Myanmar in 2017. The genocide ruling is a reminder\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Myanmar",
+      "code": "202",
+      "label": "Engage in mass killings",
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 1
@@ -89,6 +100,17 @@
       "outlets": 1
     },
     {
+      "title": "Pak bombs Afghanistan's Nimroz days after attack on Balochistan mine",
+      "source": "Times of India",
+      "risk": 10,
+      "dyad": "Afghanistan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
       "title": "UN Security Council condemns Reko Diq attack as \u2018heinous and cowardly\u2019",
       "source": "Dawn",
       "risk": 10,
@@ -97,28 +119,6 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 1
-    },
-    {
-      "title": "Nine killed in coalition strikes after Houthis hit Riyadh skyscraper",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Eisenkot looks to broaden Israel coalition before key vote",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
