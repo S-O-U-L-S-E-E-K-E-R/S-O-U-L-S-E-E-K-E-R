@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-08 13:29 UTC",
-  "feed_time": "2026-12-08T13:28:42.698270",
-  "total": 870,
-  "coded": 252,
-  "outlets": 68,
+  "updated": "2026-12-08 14:30 UTC",
+  "feed_time": "2026-12-08T14:29:42.613109",
+  "total": 875,
+  "coded": 248,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 109,
+    "material conflict": 105,
     "verbal conflict": 61,
-    "verbal cooperation": 63,
-    "material cooperation": 19
+    "verbal cooperation": 62,
+    "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 28
+      "n": 26
     },
     {
       "label": "Threaten",
@@ -24,12 +24,12 @@
       "n": 12
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 12
+      "label": "Criticize or denounce",
+      "n": 11
     },
     {
-      "label": "Attack cybernetically",
-      "n": 11
+      "label": "Use conventional military force",
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,21 +42,10 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
+      "outlets": 4
     },
     {
-      "title": "India-Bangladesh water treaty vital to millions nears expiry",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Germany Revives Army Air Defense Branch Disbanded in 2012",
+      "title": "Saudi-Led Coalition Says It Downed Houthi Ballistic Missile Fired at Riyadh",
       "source": "Sahel Intel",
       "risk": 10,
       "dyad": "",
@@ -113,6 +102,17 @@
     {
       "title": "NATO\u2019s actions expose Europe to risk of nuclear conflict \u2014 Russian diplomat",
       "source": "TASS",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Joint sitting of Parliament approves resolution for extension of governor's\u2026",
+      "source": "Dawn",
       "risk": 10,
       "dyad": "",
       "code": null,
