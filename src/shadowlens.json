@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-07 23:34 UTC",
-  "feed_time": "2026-12-07T23:34:43.881342",
-  "total": 861,
-  "coded": 247,
+  "updated": "2026-12-08 00:00 UTC",
+  "feed_time": "2026-12-07T23:59:55.234819",
+  "total": 859,
+  "coded": 197,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 96,
-    "verbal conflict": 66,
-    "verbal cooperation": 64,
-    "material cooperation": 21
+    "material conflict": 87,
+    "verbal conflict": 56,
+    "verbal cooperation": 42,
+    "material cooperation": 12
   },
   "top_labels": [
     {
@@ -17,18 +17,18 @@
     },
     {
       "label": "Threaten",
-      "n": 20
-    },
-    {
-      "label": "Consult",
-      "n": 14
+      "n": 17
     },
     {
       "label": "Investigate",
-      "n": 13
+      "n": 11
     },
     {
       "label": "Arrest, detain or charge",
+      "n": 11
+    },
+    {
+      "label": "Consult",
       "n": 11
     }
   ],
