@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-08 10:26 UTC",
-  "feed_time": "2026-12-08T10:25:50.060087",
-  "total": 866,
-  "coded": 241,
-  "outlets": 67,
+  "updated": "2026-12-08 11:27 UTC",
+  "feed_time": "2026-12-08T11:26:43.709041",
+  "total": 852,
+  "coded": 245,
+  "outlets": 50,
   "quad_hist": {
-    "material conflict": 103,
-    "verbal conflict": 55,
-    "verbal cooperation": 64,
-    "material cooperation": 19
+    "material conflict": 106,
+    "verbal conflict": 56,
+    "verbal cooperation": 63,
+    "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 25
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 17
     },
     {
       "label": "Attack cybernetically",
@@ -28,7 +28,7 @@
       "n": 11
     },
     {
-      "label": "Appeal",
+      "label": "Use conventional military force",
       "n": 11
     }
   ],
@@ -59,11 +59,11 @@
       "title": "Indonesia evacuates more than 3,600 from riot-hit Papua city, military says",
       "source": "SCMP",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Papuan \u2192 Indonesia",
+      "code": "017",
+      "label": "Engage in symbolic act",
+      "quad": "verbal cooperation",
+      "goldstein": 0.0,
       "outlets": 2
     },
     {
@@ -75,6 +75,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Palestinian woman killed as storm-hit wall collapses on tents in Gaza",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Palestine \u2192 Neighborhood",
+      "code": "010",
+      "label": "Make statement",
+      "quad": "verbal cooperation",
+      "goldstein": 0.0,
       "outlets": 2
     },
     {
@@ -102,17 +113,6 @@
     {
       "title": "RT gets exclusive look at Libya\u2019s naval defenses following Ukrainian strike\u2026",
       "source": "RT",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Too hurt to hunt: Sariska tiger cub dies after territorial fight with ST-18",
-      "source": "Times of India",
       "risk": 10,
       "dyad": "",
       "code": null,
