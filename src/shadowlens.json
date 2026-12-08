@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-08 07:23 UTC",
-  "feed_time": "2026-12-08T07:22:42.677951",
-  "total": 862,
-  "coded": 233,
-  "outlets": 68,
+  "updated": "2026-12-08 08:24 UTC",
+  "feed_time": "2026-12-08T08:23:42.550980",
+  "total": 864,
+  "coded": 234,
+  "outlets": 69,
   "quad_hist": {
     "material conflict": 101,
-    "verbal conflict": 50,
-    "verbal cooperation": 63,
-    "material cooperation": 19
+    "verbal conflict": 51,
+    "verbal cooperation": 61,
+    "material cooperation": 21
   },
   "top_labels": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 14
+      "n": 15
     },
     {
       "label": "Threaten",
@@ -67,17 +67,6 @@
       "outlets": 1
     },
     {
-      "title": "Who was behind jihadist attack in southern Syria foiled by IDF?",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Syria \u2192 Israel",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
       "title": "RT gets exclusive look at Libya\u2019s naval defenses following Ukrainian strike\u2026",
       "source": "RT",
       "risk": 10,
@@ -112,6 +101,17 @@
     },
     {
       "title": "THE PARADOX OF THE MODERN WAR",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "India-Bangladesh water treaty vital to millions nears expiry",
       "source": "Dawn",
       "risk": 10,
       "dyad": "",
