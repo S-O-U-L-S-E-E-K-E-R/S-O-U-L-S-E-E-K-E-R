@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-08 19:35 UTC",
-  "feed_time": "2026-12-08T19:34:50.114093",
-  "total": 858,
-  "coded": 244,
-  "outlets": 70,
+  "updated": "2026-12-08 20:36 UTC",
+  "feed_time": "2026-12-08T20:35:43.399694",
+  "total": 859,
+  "coded": 252,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 106,
-    "verbal conflict": 51,
-    "verbal cooperation": 66,
-    "material cooperation": 21
+    "material conflict": 110,
+    "verbal conflict": 48,
+    "verbal cooperation": 70,
+    "material cooperation": 24
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 21
     },
     {
       "label": "Appeal",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 13
-    },
-    {
-      "label": "Threaten",
-      "n": 12
+      "n": 15
     },
     {
       "label": "Use conventional military force",
+      "n": 12
+    },
+    {
+      "label": "Consult",
       "n": 11
     }
   ],
@@ -56,7 +56,7 @@
       "outlets": 1
     },
     {
-      "title": "Germany\u2019s Nazi past makes this AfD breakthrough a shocking moment | Katja H\u2026",
+      "title": "Why Germany\u2019s past makes this AfD breakthrough a shocking moment | Katja Ho\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "Germany \u2192 Politician",
