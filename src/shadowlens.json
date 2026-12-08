@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-08 09:25 UTC",
-  "feed_time": "2026-12-08T09:24:35.031100",
-  "total": 860,
-  "coded": 237,
-  "outlets": 68,
+  "updated": "2026-12-08 10:26 UTC",
+  "feed_time": "2026-12-08T10:25:50.060087",
+  "total": 866,
+  "coded": 241,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 100,
-    "verbal conflict": 54,
-    "verbal cooperation": 63,
-    "material cooperation": 20
+    "material conflict": 103,
+    "verbal conflict": 55,
+    "verbal cooperation": 64,
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 23
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Attack cybernetically",
-      "n": 13
-    },
-    {
-      "label": "Appeal",
-      "n": 10
+      "n": 12
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 9
+      "n": 11
+    },
+    {
+      "label": "Appeal",
+      "n": 11
     }
   ],
   "ticker": [
+    {
+      "title": "Pakistan confirms air strike in Afghanistan, says \u2018more than three dozen\u2019 k\u2026",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "Pakistan \u2192 Afghanistan",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
+    },
     {
       "title": "IDF kills Hamas military chief in Gaza strike despite \u2018ceasefire\u2019",
       "source": "RT",
@@ -56,14 +67,14 @@
       "outlets": 2
     },
     {
-      "title": "Pakistani air strike in Afghanistan kills 3 security personnel, officials s\u2026",
-      "source": "SCMP",
+      "title": "India-Bangladesh water treaty vital to millions nears expiry",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "Pakistan \u2192 Afghanistan",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 2
     },
     {
@@ -100,25 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "PM Shehbaz addresses federal cabinet",
-      "source": "Dawn",
+      "title": "Too hurt to hunt: Sariska tiger cub dies after territorial fight with ST-18",
+      "source": "Times of India",
       "risk": 10,
       "dyad": "",
       "code": null,
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Shehbaz assures Albanese of foreign nationals' security, offers condolences\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Australia",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
       "outlets": 1
     }
   ]
