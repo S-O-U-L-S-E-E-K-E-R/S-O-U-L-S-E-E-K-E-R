@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-09 17:55 UTC",
-  "feed_time": "2026-12-09T17:54:56.144350",
-  "total": 873,
-  "coded": 240,
-  "outlets": 69,
+  "updated": "2026-12-09 18:56 UTC",
+  "feed_time": "2026-12-09T18:55:49.823572",
+  "total": 874,
+  "coded": 247,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 122,
-    "verbal conflict": 51,
-    "verbal cooperation": 54,
-    "material cooperation": 13
+    "material conflict": 119,
+    "verbal conflict": 54,
+    "verbal cooperation": 60,
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 32
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Threaten",
@@ -25,14 +25,25 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 14
+      "n": 13
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Attack cybernetically",
       "n": 13
     }
   ],
   "ticker": [
+    {
+      "title": "Child among three killed in Israeli attacks on Gaza",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
     {
       "title": "Israeli parliament set to hold confidence vote on new Eisenkot government o\u2026",
       "source": "Dawn",
@@ -43,17 +54,6 @@
       "quad": "verbal cooperation",
       "goldstein": 1.9,
       "outlets": 3
-    },
-    {
-      "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Afghanistan",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
     },
     {
       "title": "2 dead at Japan dental clinic after reports of gunfire",
@@ -78,6 +78,17 @@
       "outlets": 2
     },
     {
+      "title": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi offici\u2026",
       "source": "BBC World",
       "risk": 10,
@@ -89,25 +100,14 @@
       "outlets": 1
     },
     {
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian at\u2026",
-      "source": "BBC Top",
+      "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+      "source": "NYT World",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
+      "dyad": "Pakistan \u2192 Afghanistan",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Child among two killed in Israeli drone attack on northern Gaza",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     },
     {
