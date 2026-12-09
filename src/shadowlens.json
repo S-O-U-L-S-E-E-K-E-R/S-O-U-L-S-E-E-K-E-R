@@ -1,15 +1,125 @@
 {
-  "updated": "2026-12-09 14:52 UTC",
-  "feed_time": "2026-12-09T14:51:51.371943",
-  "total": 0,
-  "coded": 0,
-  "outlets": 0,
+  "updated": "2026-12-09 15:53 UTC",
+  "feed_time": "2026-12-09T15:52:58.081479",
+  "total": 875,
+  "coded": 236,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 0,
-    "verbal conflict": 0,
-    "verbal cooperation": 0,
-    "material cooperation": 0
+    "material conflict": 113,
+    "verbal conflict": 48,
+    "verbal cooperation": 61,
+    "material cooperation": 14
   },
-  "top_labels": [],
-  "ticker": []
+  "top_labels": [
+    {
+      "label": "Use unconventional violence",
+      "n": 33
+    },
+    {
+      "label": "Threaten",
+      "n": 13
+    },
+    {
+      "label": "Appeal",
+      "n": 13
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 13
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 12
+    }
+  ],
+  "ticker": [
+    {
+      "title": "UK minister says Iran likely behind global cyberattack",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Iran",
+      "code": "173",
+      "label": "Arrest, detain or charge",
+      "quad": "material conflict",
+      "goldstein": -7.0,
+      "outlets": 4
+    },
+    {
+      "title": "Israeli parliament set to hold confidence vote on new Eisenkot government o\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Israel",
+      "code": "042",
+      "label": "Make a visit",
+      "quad": "verbal cooperation",
+      "goldstein": 1.9,
+      "outlets": 3
+    },
+    {
+      "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
+      "source": "NYT World",
+      "risk": 10,
+      "dyad": "Pakistan \u2192 Afghanistan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh l\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Saudi Arabia \u2192 Yemen",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "2 dead at Japan dental clinic after reports of gunfire",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Japan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Fact check: Viral video of Houthi missile strike on Riyadh's Kingdom Tower\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Yemen \u2192 Saudi Arabia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi offici\u2026",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian at\u2026",
+      "source": "BBC Top",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    }
+  ]
 }
