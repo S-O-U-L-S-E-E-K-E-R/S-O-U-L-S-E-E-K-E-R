@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-09 16:54 UTC",
-  "feed_time": "2026-12-09T16:53:58.224309",
-  "total": 876,
-  "coded": 232,
-  "outlets": 70,
+  "updated": "2026-12-09 17:55 UTC",
+  "feed_time": "2026-12-09T17:54:56.144350",
+  "total": 873,
+  "coded": 240,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 118,
-    "verbal conflict": 48,
-    "verbal cooperation": 52,
-    "material cooperation": 14
+    "material conflict": 122,
+    "verbal conflict": 51,
+    "verbal cooperation": 54,
+    "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
+      "n": 31
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 19
     },
     {
       "label": "Threaten",
       "n": 17
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 15
     },
     {
       "label": "Employ aerial weapons",
@@ -33,17 +33,6 @@
     }
   ],
   "ticker": [
-    {
-      "title": "UK minister says Iran likely behind global cyberattack",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Iran",
-      "code": "173",
-      "label": "Arrest, detain or charge",
-      "quad": "material conflict",
-      "goldstein": -7.0,
-      "outlets": 4
-    },
     {
       "title": "Israeli parliament set to hold confidence vote on new Eisenkot government o\u2026",
       "source": "Dawn",
@@ -60,17 +49,6 @@
       "source": "NYT World",
       "risk": 10,
       "dyad": "Pakistan \u2192 Afghanistan",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on Riyadh l\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Saudi Arabia \u2192 Yemen",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
@@ -100,19 +78,41 @@
       "outlets": 2
     },
     {
-      "title": "UK police say no action will be taken against four men arrested near RAF Fa\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "United Kingdom",
-      "code": "173",
-      "label": "Arrest, detain or charge",
-      "quad": "material conflict",
-      "goldstein": -7.0,
-      "outlets": 2
-    },
-    {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi offici\u2026",
       "source": "BBC World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian at\u2026",
+      "source": "BBC Top",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Child among two killed in Israeli drone attack on northern Gaza",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "Former premier calls on world to prevent Sudan becoming failed state \u2018worse\u2026",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "",
       "code": null,
