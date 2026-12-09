@@ -1,15 +1,125 @@
 {
-  "updated": "2026-12-09 03:43 UTC",
-  "feed_time": "2026-12-09T03:41:51.372540",
-  "total": 0,
-  "coded": 0,
-  "outlets": 0,
+  "updated": "2026-12-09 04:44 UTC",
+  "feed_time": "2026-12-09T04:43:56.090023",
+  "total": 872,
+  "coded": 240,
+  "outlets": 70,
   "quad_hist": {
-    "material conflict": 0,
-    "verbal conflict": 0,
-    "verbal cooperation": 0,
-    "material cooperation": 0
+    "material conflict": 108,
+    "verbal conflict": 49,
+    "verbal cooperation": 64,
+    "material cooperation": 19
   },
-  "top_labels": [],
-  "ticker": []
+  "top_labels": [
+    {
+      "label": "Use unconventional violence",
+      "n": 29
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 14
+    },
+    {
+      "label": "Threaten",
+      "n": 14
+    },
+    {
+      "label": "Consult",
+      "n": 13
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 13
+    }
+  ],
+  "ticker": [
+    {
+      "title": "Houthi missile attack on Riyadh\u2019s Kingdom Tower in Saudi Arabia injures 13",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Yemen \u2192 Saudi Arabia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 6
+    },
+    {
+      "title": "Pakistan attacks Afghan site after terror attack on mine project",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Pakistan \u2192 Afghanistan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
+    {
+      "title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Afghanistan \u2192 Pakistan",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "Riyadh\u2019s iconic Kingdom Tower damaged as Houthi attacks on Saudi capital es\u2026",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "Saudi Arabia \u2192 Yemen",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
+    {
+      "title": "US intelligence chief says world no longer needs Iranian oil",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "United States \u2192 Iran",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 3
+    },
+    {
+      "title": "Navy discloses 14 suicides by service members since start of Iran war",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "United States \u2192 Iran",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 2
+    },
+    {
+      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi offici\u2026",
+      "source": "BBC Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Iran war live: US tightens sanctions; 13 wounded in attack on Riyadh tower",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "United States \u2192 Saudi Arabia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    }
+  ]
 }
