@@ -1,125 +1,15 @@
 {
-  "updated": "2026-12-09 18:56 UTC",
-  "feed_time": "2026-12-09T18:55:49.823572",
-  "total": 874,
-  "coded": 247,
-  "outlets": 68,
+  "updated": "2026-12-09 19:57 UTC",
+  "feed_time": "2026-12-09T19:56:51.437811",
+  "total": 0,
+  "coded": 0,
+  "outlets": 0,
   "quad_hist": {
-    "material conflict": 119,
-    "verbal conflict": 54,
-    "verbal cooperation": 60,
-    "material cooperation": 14
+    "material conflict": 0,
+    "verbal conflict": 0,
+    "verbal cooperation": 0,
+    "material cooperation": 0
   },
-  "top_labels": [
-    {
-      "label": "Use unconventional violence",
-      "n": 32
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 18
-    },
-    {
-      "label": "Threaten",
-      "n": 17
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 13
-    }
-  ],
-  "ticker": [
-    {
-      "title": "Child among three killed in Israeli attacks on Gaza",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
-      "title": "Israeli parliament set to hold confidence vote on new Eisenkot government o\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "042",
-      "label": "Make a visit",
-      "quad": "verbal cooperation",
-      "goldstein": 1.9,
-      "outlets": 3
-    },
-    {
-      "title": "2 dead at Japan dental clinic after reports of gunfire",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Japan",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Afghanistan Says It Struck Pakistani Intelligence Site, Pakistan Denies",
-      "source": "Sahel Intel",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Afghanistan",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi offici\u2026",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Pakistan and Afghanistan Widen Their Conflict After Attack on Mining Project",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Afghanistan",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Former premier calls on world to prevent Sudan becoming failed state \u2018worse\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    }
-  ]
+  "top_labels": [],
+  "ticker": []
 }
