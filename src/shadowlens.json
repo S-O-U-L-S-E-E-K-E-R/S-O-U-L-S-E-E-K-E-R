@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-09 15:53 UTC",
-  "feed_time": "2026-12-09T15:52:58.081479",
-  "total": 875,
-  "coded": 236,
-  "outlets": 69,
+  "updated": "2026-12-09 16:54 UTC",
+  "feed_time": "2026-12-09T16:53:58.224309",
+  "total": 876,
+  "coded": 232,
+  "outlets": 70,
   "quad_hist": {
-    "material conflict": 113,
+    "material conflict": 118,
     "verbal conflict": 48,
-    "verbal cooperation": 61,
+    "verbal cooperation": 52,
     "material cooperation": 14
   },
   "top_labels": [
@@ -17,19 +17,19 @@
     },
     {
       "label": "Threaten",
-      "n": 13
-    },
-    {
-      "label": "Appeal",
-      "n": 13
+      "n": 17
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 13
+      "n": 15
     },
     {
       "label": "Employ aerial weapons",
-      "n": 12
+      "n": 14
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 13
     }
   ],
   "ticker": [
@@ -89,14 +89,25 @@
       "outlets": 2
     },
     {
-      "title": "Fact check: Viral video of Houthi missile strike on Riyadh's Kingdom Tower\u2026",
-      "source": "Dawn",
+      "title": "Afghanistan Says It Struck Pakistani Intelligence Site, Pakistan Denies",
+      "source": "Sahel Intel",
       "risk": 10,
-      "dyad": "Yemen \u2192 Saudi Arabia",
+      "dyad": "Pakistan \u2192 Afghanistan",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "UK police say no action will be taken against four men arrested near RAF Fa\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "United Kingdom",
+      "code": "173",
+      "label": "Arrest, detain or charge",
+      "quad": "material conflict",
+      "goldstein": -7.0,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Nurses, rescuers and a librarian: Tracing the dozens killed in a Russian at\u2026",
-      "source": "BBC Top",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
