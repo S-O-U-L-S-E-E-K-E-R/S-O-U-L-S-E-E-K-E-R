@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-10 15:16 UTC",
-  "feed_time": "2026-12-10T15:15:56.109166",
-  "total": 877,
-  "coded": 234,
+  "updated": "2026-12-10 16:16 UTC",
+  "feed_time": "2026-12-10T16:15:56.110569",
+  "total": 869,
+  "coded": 226,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 96,
-    "verbal conflict": 52,
-    "verbal cooperation": 76,
+    "material conflict": 93,
+    "verbal conflict": 53,
+    "verbal cooperation": 70,
     "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
-    },
-    {
-      "label": "Threaten",
-      "n": 16
+      "n": 23
     },
     {
       "label": "Appeal",
-      "n": 13
+      "n": 15
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Threaten",
       "n": 13
     },
     {
       "label": "Use conventional military force",
-      "n": 11
+      "n": 12
+    },
+    {
+      "label": "Make a visit",
+      "n": 12
     }
   ],
   "ticker": [
@@ -42,7 +42,18 @@
       "label": "Use conventional military for\u2026",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 6
+    },
+    {
+      "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "120",
+      "label": "Reject",
+      "quad": "verbal conflict",
+      "goldstein": -4.0,
+      "outlets": 4
     },
     {
       "title": "EU Strikes Deal on Military Mobility Rules to Speed Troop Movements",
@@ -56,17 +67,6 @@
       "outlets": 2
     },
     {
-      "title": "US Fighter Drones Fly 1,700 Nautical Miles Unescorted Across Country",
-      "source": "Sahel Intel",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
       "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi offici\u2026",
       "source": "BBC World",
       "risk": 10,
@@ -75,6 +75,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Deadly Russian air strike hits northern Ukraine shopping centre",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     },
     {
@@ -108,17 +119,6 @@
       "label": "Use conventional military for\u2026",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
