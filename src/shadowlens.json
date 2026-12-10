@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-10 17:17 UTC",
-  "feed_time": "2026-12-10T17:16:56.176390",
-  "total": 864,
-  "coded": 221,
-  "outlets": 67,
+  "updated": "2026-12-10 18:31 UTC",
+  "feed_time": "2026-12-10T18:30:40.109214",
+  "total": 851,
+  "coded": 195,
+  "outlets": 50,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 51,
-    "verbal cooperation": 68,
-    "material cooperation": 12
+    "material conflict": 92,
+    "verbal conflict": 48,
+    "verbal cooperation": 47,
+    "material cooperation": 8
   },
   "top_labels": [
     {
@@ -16,7 +16,11 @@
       "n": 24
     },
     {
-      "label": "Use conventional military force",
+      "label": "Attack cybernetically",
+      "n": 14
+    },
+    {
+      "label": "Express intent to cooperate",
       "n": 12
     },
     {
@@ -24,12 +28,8 @@
       "n": 12
     },
     {
-      "label": "Attack cybernetically",
-      "n": 12
-    },
-    {
-      "label": "Appeal",
-      "n": 11
+      "label": "Make a visit",
+      "n": 10
     }
   ],
   "ticker": [
@@ -37,9 +37,9 @@
       "title": "Colombian president says his helicopter was targeted in drone attack that k\u2026",
       "source": "BBC World",
       "risk": 10,
-      "dyad": "Colombia \u2192 Colombia",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
+      "dyad": "Colombia",
+      "code": "195",
+      "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 5
