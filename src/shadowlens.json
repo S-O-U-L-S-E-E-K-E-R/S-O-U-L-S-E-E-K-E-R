@@ -1,125 +1,15 @@
 {
-  "updated": "2026-12-10 04:05 UTC",
-  "feed_time": "2026-12-10T04:04:57.402177",
-  "total": 848,
-  "coded": 248,
-  "outlets": 50,
+  "updated": "2026-12-10 05:06 UTC",
+  "feed_time": "2026-12-10T05:05:51.329393",
+  "total": 0,
+  "coded": 0,
+  "outlets": 0,
   "quad_hist": {
-    "material conflict": 117,
-    "verbal conflict": 48,
-    "verbal cooperation": 68,
-    "material cooperation": 15
+    "material conflict": 0,
+    "verbal conflict": 0,
+    "verbal cooperation": 0,
+    "material cooperation": 0
   },
-  "top_labels": [
-    {
-      "label": "Use unconventional violence",
-      "n": 32
-    },
-    {
-      "label": "Threaten",
-      "n": 19
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 17
-    },
-    {
-      "label": "Appeal",
-      "n": 15
-    },
-    {
-      "label": "Express intent to cooperate",
-      "n": 13
-    }
-  ],
-  "ticker": [
-    {
-      "title": "Colombia president says his helicopter targeted in drone attack",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Colombia",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 5
-    },
-    {
-      "title": "Ukraine war briefing: Rubio says Zelenskyy being \u2018ungrateful\u2019 to Trump and\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 3
-    },
-    {
-      "title": "Afghanistan Says It Struck Pakistani Intelligence Site, Pakistan Denies",
-      "source": "Sahel Intel",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Afghanistan",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Saudi skyscraper hit by Houthi strike, with at least 13 wounded",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi offici\u2026",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Pakistan and Afghanistan Trade Strikes After Attack on Mining Project",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "Pakistan \u2192 Afghanistan",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Former premier calls on world to prevent Sudan becoming failed state \u2018worse\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on ga\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Haiti",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    }
-  ]
+  "top_labels": [],
+  "ticker": []
 }
