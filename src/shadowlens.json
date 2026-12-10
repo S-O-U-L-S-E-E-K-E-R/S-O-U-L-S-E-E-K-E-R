@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-10 19:31 UTC",
-  "feed_time": "2026-12-10T19:31:31.879710",
-  "total": 855,
-  "coded": 235,
-  "outlets": 50,
+  "updated": "2026-12-10 20:32 UTC",
+  "feed_time": "2026-12-10T20:31:40.484779",
+  "total": 876,
+  "coded": 226,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 100,
-    "verbal conflict": 53,
-    "verbal cooperation": 70,
-    "material cooperation": 12
+    "material conflict": 96,
+    "verbal conflict": 49,
+    "verbal cooperation": 67,
+    "material cooperation": 14
   },
   "top_labels": [
     {
@@ -17,18 +17,18 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 16
-    },
-    {
-      "label": "Express intent to cooperate",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Consult",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Threaten",
+      "n": 13
+    },
+    {
+      "label": "Attack cybernetically",
       "n": 12
     }
   ],
@@ -48,11 +48,11 @@
       "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
       "source": "France24",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "120",
-      "label": "Reject",
-      "quad": "verbal conflict",
-      "goldstein": -4.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 4
     },
     {
@@ -65,6 +65,28 @@
       "quad": null,
       "goldstein": null,
       "outlets": 3
+    },
+    {
+      "title": "Israeli parliament to vote on new government today, pushing Netanyahu from\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strate\u2026",
+      "source": "DefenseNews",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
     },
     {
       "title": "EU Strikes Deal on Military Mobility Rules to Speed Troop Movements",
@@ -97,28 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "NATO",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Hundreds flee critical crossroads in Haiti as forces intensify attack on ga\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Haiti",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
