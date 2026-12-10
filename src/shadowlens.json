@@ -1,125 +1,15 @@
 {
-  "updated": "2026-12-10 21:33 UTC",
-  "feed_time": "2026-12-10T21:32:39.219374",
-  "total": 861,
-  "coded": 219,
-  "outlets": 70,
+  "updated": "2026-12-10 22:34 UTC",
+  "feed_time": "2026-12-10T22:32:34.281397",
+  "total": 0,
+  "coded": 0,
+  "outlets": 0,
   "quad_hist": {
-    "material conflict": 99,
-    "verbal conflict": 45,
-    "verbal cooperation": 61,
-    "material cooperation": 14
+    "material conflict": 0,
+    "verbal conflict": 0,
+    "verbal cooperation": 0,
+    "material cooperation": 0
   },
-  "top_labels": [
-    {
-      "label": "Use unconventional violence",
-      "n": 23
-    },
-    {
-      "label": "Use conventional military force",
-      "n": 14
-    },
-    {
-      "label": "Threaten",
-      "n": 12
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 11
-    },
-    {
-      "label": "Consult",
-      "n": 11
-    }
-  ],
-  "ticker": [
-    {
-      "title": "Colombian president says his helicopter was targeted in drone attack that k\u2026",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Colombia \u2192 Colombia",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
-    },
-    {
-      "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 4
-    },
-    {
-      "title": "Israeli parliament approves Gadi Eisenkot's new government, ending Netanyah\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 3
-    },
-    {
-      "title": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize?",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 3
-    },
-    {
-      "title": "Israeli parliament to vote on new government today, pushing Netanyahu from\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strate\u2026",
-      "source": "DefenseNews",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "EU Strikes Deal on Military Mobility Rules to Speed Troop Movements",
-      "source": "Sahel Intel",
-      "risk": 10,
-      "dyad": "EU",
-      "code": "057",
-      "label": "Sign formal agreement",
-      "quad": "verbal cooperation",
-      "goldstein": 3.5,
-      "outlets": 2
-    },
-    {
-      "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi offici\u2026",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    }
-  ]
+  "top_labels": [],
+  "ticker": []
 }
