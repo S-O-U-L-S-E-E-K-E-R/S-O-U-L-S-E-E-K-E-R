@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-10 16:16 UTC",
-  "feed_time": "2026-12-10T16:15:56.110569",
-  "total": 869,
-  "coded": 226,
+  "updated": "2026-12-10 17:17 UTC",
+  "feed_time": "2026-12-10T17:16:56.176390",
+  "total": 864,
+  "coded": 221,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 93,
-    "verbal conflict": 53,
-    "verbal cooperation": 70,
-    "material cooperation": 10
+    "material conflict": 90,
+    "verbal conflict": 51,
+    "verbal cooperation": 68,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
-    },
-    {
-      "label": "Appeal",
-      "n": 15
-    },
-    {
-      "label": "Threaten",
-      "n": 13
+      "n": 24
     },
     {
       "label": "Use conventional military force",
       "n": 12
     },
     {
-      "label": "Make a visit",
+      "label": "Threaten",
       "n": 12
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 12
+    },
+    {
+      "label": "Appeal",
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,11 +42,11 @@
       "label": "Use conventional military for\u2026",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
-      "title": "Putin doubles down on Ukraine war and makes veiled nuclear threat at annual\u2026",
-      "source": "Guardian World",
+      "title": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+      "source": "France24",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
       "code": "120",
@@ -54,6 +54,17 @@
       "quad": "verbal conflict",
       "goldstein": -4.0,
       "outlets": 4
+    },
+    {
+      "title": "Who is Navi Pillay, the South African judge awarded the Nobel Peace Prize?",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 3
     },
     {
       "title": "EU Strikes Deal on Military Mobility Rules to Speed Troop Movements",
@@ -108,17 +119,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "China",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
