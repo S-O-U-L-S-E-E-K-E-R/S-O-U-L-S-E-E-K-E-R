@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-11 18:54 UTC",
-  "feed_time": "2026-12-11T18:54:32.428464",
-  "total": 861,
-  "coded": 232,
-  "outlets": 68,
+  "updated": "2026-12-11 19:54 UTC",
+  "feed_time": "2026-12-11T19:54:41.206955",
+  "total": 850,
+  "coded": 227,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 101,
-    "verbal conflict": 52,
-    "verbal cooperation": 63,
+    "material conflict": 95,
+    "verbal conflict": 58,
+    "verbal cooperation": 58,
     "material cooperation": 16
   },
   "top_labels": [
     {
+      "label": "Accuse",
+      "n": 15
+    },
+    {
       "label": "Use unconventional violence",
-      "n": 17
+      "n": 15
     },
     {
       "label": "Threaten",
       "n": 14
     },
     {
-      "label": "Accuse",
-      "n": 13
-    },
-    {
       "label": "Attack cybernetically",
       "n": 12
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Use conventional military force",
       "n": 11
     }
   ],
@@ -42,18 +42,18 @@
       "label": "Sign formal agreement",
       "quad": "verbal cooperation",
       "goldstein": 3.5,
-      "outlets": 8
+      "outlets": 9
     },
     {
-      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed\u2026",
-      "source": "Guardian World",
+      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
+      "source": "Dawn",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
+      "code": "057",
+      "label": "Sign formal agreement",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
+      "outlets": 5
     },
     {
       "title": "Ukrainian general among 4 people killed in Kyiv car explosion",
@@ -67,14 +67,14 @@
       "outlets": 4
     },
     {
-      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
-      "source": "Dawn",
+      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed\u2026",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
-      "code": "057",
-      "label": "Sign formal agreement",
-      "quad": "verbal cooperation",
-      "goldstein": 3.5,
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 3
     },
     {
@@ -89,36 +89,36 @@
       "outlets": 2
     },
     {
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "title": "Friday death toll from Israeli strikes on Gaza rises to ten",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Israeli attacks kill eight Palestinians in Gaza today",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss\u2026",
       "source": "BBC World",
       "risk": 10,
-      "dyad": "Ukraine",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine\u2019s Capital",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 1
     }
   ]
