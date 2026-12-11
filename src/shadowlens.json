@@ -1,60 +1,38 @@
 {
-  "updated": "2026-12-11 16:52 UTC",
-  "feed_time": "2026-12-11T16:51:46.418243",
-  "total": 855,
-  "coded": 235,
-  "outlets": 69,
+  "updated": "2026-12-11 17:53 UTC",
+  "feed_time": "2026-12-11T17:52:44.360289",
+  "total": 859,
+  "coded": 233,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 100,
-    "verbal conflict": 54,
-    "verbal cooperation": 66,
+    "material conflict": 97,
+    "verbal conflict": 57,
+    "verbal cooperation": 64,
     "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Threaten",
-      "n": 18
+      "n": 17
     },
     {
       "label": "Use unconventional violence",
-      "n": 16
+      "n": 14
     },
     {
-      "label": "Use conventional military force",
-      "n": 13
-    },
-    {
-      "label": "Appeal",
+      "label": "Employ aerial weapons",
       "n": 11
     },
     {
-      "label": "Investigate",
+      "label": "Accuse",
+      "n": 11
+    },
+    {
+      "label": "Use conventional military force",
       "n": 11
     }
   ],
   "ticker": [
-    {
-      "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 4
-    },
-    {
-      "title": "Ukrainian general among 4 people killed in Kyiv car explosion",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 4
-    },
     {
       "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed\u2026",
       "source": "Guardian World",
@@ -64,28 +42,28 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 5
+    },
+    {
+      "title": "Ukrainian general among those killed in car blast in Kyiv",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Ukraine",
+      "code": "1832",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 3
     },
     {
-      "title": "Ukraine: Kyiv car explosion kills several",
-      "source": "DW",
+      "title": "Air defenses down 34 missiles, 130 drones in Russian overnight attack on Uk\u2026",
+      "source": "Ukrinform",
       "risk": 10,
-      "dyad": "Ukraine",
-      "code": "183",
-      "label": "Conduct bombing",
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Navy stands up US 9th Fleet to oversee ballistic missile submarines, strate\u2026",
-      "source": "DefenseNews",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 2
     },
     {
@@ -97,6 +75,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 2
+    },
+    {
+      "title": "Israeli air strikes kill four, injure 12, in Gaza since dawn",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 2
     },
     {
@@ -113,6 +102,17 @@
     {
       "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
       "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Ukraine",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Car Bomb Explodes in Kyiv, a New Type of Attack in Ukraine\u2019s Capital",
+      "source": "NYT World",
       "risk": 10,
       "dyad": "Ukraine",
       "code": "183",
