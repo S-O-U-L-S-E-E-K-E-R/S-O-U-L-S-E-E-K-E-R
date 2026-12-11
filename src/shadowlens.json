@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-11 17:53 UTC",
-  "feed_time": "2026-12-11T17:52:44.360289",
-  "total": 859,
-  "coded": 233,
+  "updated": "2026-12-11 18:54 UTC",
+  "feed_time": "2026-12-11T18:54:32.428464",
+  "total": 861,
+  "coded": 232,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 57,
-    "verbal cooperation": 64,
-    "material cooperation": 15
+    "material conflict": 101,
+    "verbal conflict": 52,
+    "verbal cooperation": 63,
+    "material cooperation": 16
   },
   "top_labels": [
     {
-      "label": "Threaten",
+      "label": "Use unconventional violence",
       "n": 17
     },
     {
-      "label": "Use unconventional violence",
+      "label": "Threaten",
       "n": 14
+    },
+    {
+      "label": "Accuse",
+      "n": 13
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 12
     },
     {
       "label": "Employ aerial weapons",
       "n": 11
-    },
-    {
-      "label": "Accuse",
-      "n": 11
-    },
-    {
-      "label": "Use conventional military force",
-      "n": 11
     }
   ],
   "ticker": [
+    {
+      "title": "Trump says Putin agreed to two short ceasefires with Ukraine",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "057",
+      "label": "Sign formal agreement",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
+      "outlets": 8
+    },
     {
       "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed\u2026",
       "source": "Guardian World",
@@ -42,29 +53,29 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 4
     },
     {
-      "title": "Ukrainian general among those killed in car blast in Kyiv",
-      "source": "DW",
+      "title": "Ukrainian general among 4 people killed in Kyiv car explosion",
+      "source": "CBS News",
       "risk": 10,
       "dyad": "Ukraine \u2192 Ukraine",
       "code": "1832",
       "label": "Conduct bombing",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
-      "title": "Air defenses down 34 missiles, 130 drones in Russian overnight attack on Uk\u2026",
-      "source": "Ukrinform",
+      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
+      "source": "Dawn",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
+      "code": "057",
+      "label": "Sign formal agreement",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
+      "outlets": 3
     },
     {
       "title": "Japan Deploys Glide Missile System on Hokkaido Near Russia",
@@ -78,18 +89,7 @@
       "outlets": 2
     },
     {
-      "title": "Israeli air strikes kill four, injure 12, in Gaza since dawn",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
       "source": "BBC World",
       "risk": 10,
       "dyad": "Ukraine",
