@@ -1,69 +1,80 @@
 {
-  "updated": "2026-12-11 15:51 UTC",
-  "feed_time": "2026-12-11T15:50:32.006903",
-  "total": 859,
-  "coded": 231,
-  "outlets": 68,
+  "updated": "2026-12-11 16:52 UTC",
+  "feed_time": "2026-12-11T16:51:46.418243",
+  "total": 855,
+  "coded": 235,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 104,
-    "verbal conflict": 49,
-    "verbal cooperation": 65,
-    "material cooperation": 13
+    "material conflict": 100,
+    "verbal conflict": 54,
+    "verbal cooperation": 66,
+    "material cooperation": 15
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
-      "n": 20
+      "label": "Threaten",
+      "n": 18
     },
     {
-      "label": "Threaten",
+      "label": "Use unconventional violence",
       "n": 16
     },
     {
       "label": "Use conventional military force",
-      "n": 15
+      "n": 13
     },
     {
       "label": "Appeal",
-      "n": 12
+      "n": 11
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 12
+      "label": "Investigate",
+      "n": 11
     }
   ],
   "ticker": [
     {
-      "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
+      "title": "Car bomb kills 4 in Kyiv as Russian strikes leave dozens dead in Ukraine",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 4
+    },
+    {
+      "title": "Ukrainian general among 4 people killed in Kyiv car explosion",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "Ukraine",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 4
+    },
+    {
+      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed\u2026",
       "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 6
-    },
-    {
-      "title": "'No siren, no warning': At scene of Kyiv car bomb attack",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
-      "title": "Russian Strikes on Ukrainian Military Industry Send Western Investments Up\u2026",
-      "source": "Sputnik",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "Ukraine: Kyiv car explosion kills several",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Ukraine",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 2
     },
     {
@@ -78,6 +89,17 @@
       "outlets": 2
     },
     {
+      "title": "Japan Deploys Glide Missile System on Hokkaido Near Russia",
+      "source": "Sahel Intel",
+      "risk": 10,
+      "dyad": "Japan \u2192 Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 2
+    },
+    {
       "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
       "source": "BBC World",
       "risk": 10,
@@ -89,36 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-      "source": "Guardian World",
+      "title": "Al Jazeera reports from scene of suspected Kyiv car bomb",
+      "source": "AlJazeera",
       "risk": 10,
-      "dyad": "Colombia",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "dyad": "Ukraine",
+      "code": "183",
+      "label": "Conduct bombing",
       "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Australia cyber-attacks live: Taylor accuses government of failing to prote\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Australia",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
