@@ -1,125 +1,15 @@
 {
-  "updated": "2026-12-11 19:54 UTC",
-  "feed_time": "2026-12-11T19:54:41.206955",
-  "total": 850,
-  "coded": 227,
-  "outlets": 69,
+  "updated": "2026-12-11 20:55 UTC",
+  "feed_time": "2026-12-11T20:53:34.233300",
+  "total": 0,
+  "coded": 0,
+  "outlets": 0,
   "quad_hist": {
-    "material conflict": 95,
-    "verbal conflict": 58,
-    "verbal cooperation": 58,
-    "material cooperation": 16
+    "material conflict": 0,
+    "verbal conflict": 0,
+    "verbal cooperation": 0,
+    "material cooperation": 0
   },
-  "top_labels": [
-    {
-      "label": "Accuse",
-      "n": 15
-    },
-    {
-      "label": "Use unconventional violence",
-      "n": 15
-    },
-    {
-      "label": "Threaten",
-      "n": 14
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 12
-    },
-    {
-      "label": "Use conventional military force",
-      "n": 11
-    }
-  ],
-  "ticker": [
-    {
-      "title": "Trump says Putin agreed to two short ceasefires with Ukraine",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "057",
-      "label": "Sign formal agreement",
-      "quad": "verbal cooperation",
-      "goldstein": 3.5,
-      "outlets": 9
-    },
-    {
-      "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "057",
-      "label": "Sign formal agreement",
-      "quad": "verbal cooperation",
-      "goldstein": 3.5,
-      "outlets": 5
-    },
-    {
-      "title": "Ukrainian general among 4 people killed in Kyiv car explosion",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Ukraine",
-      "code": "1832",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
-    },
-    {
-      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
-      "title": "Japan Deploys Glide Missile System on Hokkaido Near Russia",
-      "source": "Sahel Intel",
-      "risk": 10,
-      "dyad": "Japan \u2192 Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 2
-    },
-    {
-      "title": "Friday death toll from Israeli strikes on Gaza rises to ten",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Israeli attacks kill eight Palestinians in Gaza today",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss\u2026",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 1
-    }
-  ]
+  "top_labels": [],
+  "ticker": []
 }
