@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-12 03:01 UTC",
-  "feed_time": "2026-12-12T03:01:32.132836",
-  "total": 849,
-  "coded": 253,
-  "outlets": 67,
+  "updated": "2026-12-12 04:02 UTC",
+  "feed_time": "2026-12-12T04:02:32.377432",
+  "total": 829,
+  "coded": 249,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 120,
-    "verbal conflict": 50,
-    "verbal cooperation": 67,
+    "material conflict": 113,
+    "verbal conflict": 52,
+    "verbal cooperation": 68,
     "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 39
+      "n": 37
     },
     {
       "label": "Attack cybernetically",
-      "n": 17
+      "n": 16
     },
     {
       "label": "Threaten",
-      "n": 13
-    },
-    {
-      "label": "Use conventional military force",
-      "n": 12
+      "n": 14
     },
     {
       "label": "Consult",
-      "n": 10
+      "n": 11
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 11
     }
   ],
   "ticker": [
@@ -89,14 +89,14 @@
       "outlets": 2
     },
     {
-      "title": "Israeli strikes kill 10 in Gaza on Gadi Eisenkot\u2019s first day as PM",
-      "source": "Guardian Top",
+      "title": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid h\u2026",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Pakistan",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
       "outlets": 2
     },
     {
@@ -111,15 +111,15 @@
       "outlets": 2
     },
     {
-      "title": "Israeli attacks kill eight Palestinians in Gaza today",
-      "source": "MEE",
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "source": "BBC World",
       "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "Ukraine",
+      "code": "183",
+      "label": "Conduct bombing",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 2
+      "outlets": 1
     }
   ]
 }
