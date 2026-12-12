@@ -1,60 +1,38 @@
 {
-  "updated": "2026-12-12 04:02 UTC",
-  "feed_time": "2026-12-12T04:02:32.377432",
-  "total": 829,
-  "coded": 249,
-  "outlets": 49,
+  "updated": "2026-12-12 05:03 UTC",
+  "feed_time": "2026-12-12T05:03:32.511694",
+  "total": 814,
+  "coded": 247,
+  "outlets": 50,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 52,
-    "verbal cooperation": 68,
+    "material conflict": 114,
+    "verbal conflict": 54,
+    "verbal cooperation": 63,
     "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 37
+      "n": 39
     },
     {
       "label": "Attack cybernetically",
-      "n": 16
+      "n": 18
     },
     {
       "label": "Threaten",
-      "n": 14
+      "n": 15
     },
     {
       "label": "Consult",
-      "n": 11
+      "n": 10
     },
     {
       "label": "Use conventional military force",
-      "n": 11
+      "n": 10
     }
   ],
   "ticker": [
-    {
-      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
-    },
-    {
-      "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Russia \u2192 United States",
-      "code": "040",
-      "label": "Consult",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
-      "outlets": 4
-    },
     {
       "title": "Trump says Russia's Putin has agreed to a holiday ceasefire",
       "source": "Dawn",
@@ -64,6 +42,17 @@
       "label": "Sign formal agreement",
       "quad": "verbal cooperation",
       "goldstein": 3.5,
+      "outlets": 5
+    },
+    {
+      "title": "Russian strikes on Zaporizhzhia buses kill 25, as Ukrainian general killed\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 4
     },
     {
@@ -78,8 +67,19 @@
       "outlets": 3
     },
     {
+      "title": "Ukraine: Zelenskyy backs holiday ceasefires announced by Trump",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Russia \u2192 United States",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
+      "outlets": 3
+    },
+    {
       "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukra\u2026",
-      "source": "BBC World",
+      "source": "BBC Top",
       "risk": 10,
       "dyad": "Ukraine \u2192 Russia",
       "code": "111",
@@ -111,8 +111,8 @@
       "outlets": 2
     },
     {
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "source": "BBC World",
+      "title": "Car Bomb Attack, a First in Kyiv, Unnerves Ukraine\u2019s Capital",
+      "source": "NYT World",
       "risk": 10,
       "dyad": "Ukraine",
       "code": "183",
