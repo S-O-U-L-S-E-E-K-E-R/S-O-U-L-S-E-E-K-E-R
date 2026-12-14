@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-14 06:51 UTC",
-  "feed_time": "2026-12-14T06:50:32.101471",
-  "total": 827,
-  "coded": 244,
-  "outlets": 66,
+  "updated": "2026-12-14 07:52 UTC",
+  "feed_time": "2026-12-14T07:51:46.470306",
+  "total": 846,
+  "coded": 249,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 110,
-    "verbal conflict": 38,
-    "verbal cooperation": 78,
-    "material cooperation": 18
+    "material conflict": 116,
+    "verbal conflict": 34,
+    "verbal cooperation": 80,
+    "material cooperation": 19
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
-      "n": 28
+      "label": "Consult",
+      "n": 30
     },
     {
-      "label": "Consult",
-      "n": 27
+      "label": "Use unconventional violence",
+      "n": 28
     },
     {
       "label": "Demonstrate or rally",
@@ -29,10 +29,21 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 12
+      "n": 13
     }
   ],
   "ticker": [
+    {
+      "title": "Iran's IRGC Strikes US Drone Command Center at Base in Kuwait - Reports",
+      "source": "Sputnik",
+      "risk": 10,
+      "dyad": "United States \u2192 Iran",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 7
+    },
     {
       "title": "Serbia: Death toll from factory blast rises to 13",
       "source": "France24",
@@ -43,28 +54,6 @@
       "quad": "verbal cooperation",
       "goldstein": 0.4,
       "outlets": 4
-    },
-    {
-      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Palestine \u2192 Israel",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Russia deploys new Sarmat nuclear missile",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 2
     },
     {
       "title": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at\u2026",
@@ -111,14 +100,25 @@
       "outlets": 1
     },
     {
-      "title": "Bondi anniversary latest updates: Minns tells service antisemitism \u2018can nev\u2026",
+      "title": "Bondi anniversary latest updates: hundreds observe minute\u2019s silence at Bond\u2026",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Russia",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 1
     }
   ]
