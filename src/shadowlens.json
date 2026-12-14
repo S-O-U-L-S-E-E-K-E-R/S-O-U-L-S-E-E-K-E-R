@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-14 13:58 UTC",
-  "feed_time": "2026-12-14T13:57:46.533020",
-  "total": 835,
-  "coded": 258,
-  "outlets": 67,
+  "updated": "2026-12-14 14:59 UTC",
+  "feed_time": "2026-12-14T14:57:46.580074",
+  "total": 831,
+  "coded": 255,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 122,
+    "material conflict": 129,
     "verbal conflict": 47,
-    "verbal cooperation": 67,
-    "material cooperation": 22
+    "verbal cooperation": 63,
+    "material cooperation": 16
   },
   "top_labels": [
     {
@@ -17,33 +17,22 @@
     },
     {
       "label": "Consult",
-      "n": 27
+      "n": 25
     },
     {
       "label": "Use conventional military force",
-      "n": 16
+      "n": 17
     },
     {
-      "label": "Threaten",
+      "label": "Employ aerial weapons",
       "n": 15
     },
     {
-      "label": "Investigate",
-      "n": 13
+      "label": "Threaten",
+      "n": 14
     }
   ],
   "ticker": [
-    {
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Russia",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 11
-    },
     {
       "title": "Israel's new government launches inquiry into Oct 7 security lapses",
       "source": "Dawn",
@@ -51,6 +40,17 @@
       "dyad": "Israel",
       "code": "090",
       "label": "Investigate",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 11
+    },
+    {
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Russia",
+      "code": "112",
+      "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 9
@@ -78,7 +78,18 @@
       "outlets": 4
     },
     {
-      "title": "Russian forces strike Ukrainian army\u2019s UAV launch sites over past day \u2014 top\u2026",
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "source": "The Record",
+      "risk": 10,
+      "dyad": "EU \u2192 Iran",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
+      "quad": "material conflict",
+      "goldstein": -4.0,
+      "outlets": 3
+    },
+    {
+      "title": "What we know about Russia-Ukraine ceasefire during Christmas, New Year holi\u2026",
       "source": "TASS",
       "risk": 10,
       "dyad": "",
@@ -86,17 +97,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Russia deploys new Sarmat nuclear missile",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 2
     },
     {
