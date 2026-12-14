@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-14 19:52 UTC",
-  "feed_time": "2026-12-14T19:51:52.502994",
-  "total": 807,
-  "coded": 247,
-  "outlets": 49,
+  "updated": "2026-12-14 20:12 UTC",
+  "feed_time": "2026-12-14T20:11:25.015509",
+  "total": 826,
+  "coded": 240,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 118,
-    "verbal conflict": 48,
-    "verbal cooperation": 69,
-    "material cooperation": 12
+    "material conflict": 117,
+    "verbal conflict": 46,
+    "verbal cooperation": 67,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 30
     },
     {
       "label": "Consult",
-      "n": 30
+      "n": 27
     },
     {
       "label": "Attack cybernetically",
@@ -28,8 +28,8 @@
       "n": 15
     },
     {
-      "label": "Use conventional military force",
-      "n": 14
+      "label": "Appeal",
+      "n": 15
     }
   ],
   "ticker": [
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Robot dogs, drones and data: China\u2019s AI-driven, connected vision of future\u2026",
-      "source": "SCMP",
+      "title": "G20 Live: A 'simple' way to ease painful sanctions is to end Ukraine war, M\u2026",
+      "source": "France24",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Ukraine \u2192 France",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
+      "quad": "material conflict",
+      "goldstein": -4.0,
       "outlets": 1
     }
   ]
