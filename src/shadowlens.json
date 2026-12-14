@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-14 11:56 UTC",
-  "feed_time": "2026-12-14T11:56:32.070681",
-  "total": 830,
-  "coded": 250,
-  "outlets": 67,
+  "updated": "2026-12-14 12:57 UTC",
+  "feed_time": "2026-12-14T12:56:31.901367",
+  "total": 836,
+  "coded": 257,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 39,
-    "verbal cooperation": 77,
+    "material conflict": 119,
+    "verbal conflict": 47,
+    "verbal cooperation": 70,
     "material cooperation": 21
   },
   "top_labels": [
     {
       "label": "Consult",
-      "n": 31
+      "n": 30
     },
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 29
+    },
+    {
+      "label": "Threaten",
+      "n": 16
     },
     {
       "label": "Use conventional military force",
       "n": 15
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 12
-    },
-    {
-      "label": "Threaten",
-      "n": 11
+      "label": "Investigate",
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,18 +42,7 @@
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 10
-    },
-    {
-      "title": "Meta\u2019s Instagram, Facebook, WhatsApp recover after outage hits thousands of\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 5
+      "outlets": 11
     },
     {
       "title": "Iran's IRGC Strikes US Drone Command Center at Base in Kuwait - Reports",
@@ -67,25 +56,25 @@
       "outlets": 5
     },
     {
-      "title": "Kuwait condemns \u2018dangerous escalation\u2019 after Iranian drones target base use\u2026",
-      "source": "SCMP",
+      "title": "Meta\u2019s Instagram, Facebook, WhatsApp recover after outage hits thousands of\u2026",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "Iran",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 4
     },
     {
-      "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To\u2026",
-      "source": "NYT World",
+      "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
+      "source": "BBC World",
       "risk": 10,
-      "dyad": "Russia",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "Colombia",
+      "code": "195",
+      "label": "Employ aerial weapons",
       "quad": "material conflict",
-      "goldstein": -9.0,
+      "goldstein": -10.0,
       "outlets": 1
     },
     {
@@ -111,14 +100,25 @@
       "outlets": 1
     },
     {
-      "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
-      "source": "Guardian World",
+      "title": "Houthi strikes have ruined Saudi Arabia\u2019s grand plans, and put its very fut\u2026",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "040",
-      "label": "Consult",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
       "outlets": 1
     }
   ]
