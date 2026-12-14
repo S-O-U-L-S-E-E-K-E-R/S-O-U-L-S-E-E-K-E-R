@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-14 17:51 UTC",
-  "feed_time": "2026-12-14T17:51:16.672491",
-  "total": 847,
-  "coded": 219,
-  "outlets": 64,
+  "updated": "2026-12-14 18:52 UTC",
+  "feed_time": "2026-12-14T18:51:58.080371",
+  "total": 841,
+  "coded": 258,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 119,
-    "verbal conflict": 40,
-    "verbal cooperation": 54,
-    "material cooperation": 6
+    "material conflict": 122,
+    "verbal conflict": 49,
+    "verbal cooperation": 73,
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 29
+      "n": 30
     },
     {
       "label": "Consult",
-      "n": 27
+      "n": 30
     },
     {
       "label": "Attack cybernetically",
       "n": 17
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Use conventional military force",
       "n": 14
     },
     {
-      "label": "Threaten",
-      "n": 12
+      "label": "Employ aerial weapons",
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Investigate",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 11
+      "outlets": 4
     },
     {
       "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
