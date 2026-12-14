@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-14 08:53 UTC",
-  "feed_time": "2026-12-14T08:53:32.058621",
-  "total": 843,
-  "coded": 251,
+  "updated": "2026-12-14 09:54 UTC",
+  "feed_time": "2026-12-14T09:54:32.600206",
+  "total": 836,
+  "coded": 249,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 118,
-    "verbal conflict": 37,
+    "material conflict": 121,
+    "verbal conflict": 34,
     "verbal cooperation": 74,
-    "material cooperation": 22
+    "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 28
+      "n": 31
     },
     {
       "label": "Consult",
-      "n": 27
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 14
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
+      "n": 29
     },
     {
       "label": "Use conventional military force",
+      "n": 14
+    },
+    {
+      "label": "Demonstrate or rally",
       "n": 13
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 12
     }
   ],
   "ticker": [
+    {
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Russia",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 8
+    },
     {
       "title": "Iran's IRGC Strikes US Drone Command Center at Base in Kuwait - Reports",
       "source": "Sputnik",
@@ -42,17 +53,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
-      "title": "Serbia: Death toll from factory blast rises to 13",
-      "source": "France24",
+      "title": "Meta\u2019s Instagram, Facebook, WhatsApp recover after outage hits thousands of\u2026",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "Serbia",
-      "code": "013",
-      "label": "Make optimistic comment",
-      "quad": "verbal cooperation",
-      "goldstein": 0.4,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 4
     },
     {
@@ -86,17 +97,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "EU \u2192 Russia",
-      "code": "163",
-      "label": "Impose embargo, boycott or sa\u2026",
-      "quad": "material conflict",
-      "goldstein": -4.0,
       "outlets": 1
     },
     {
