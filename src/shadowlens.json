@@ -1,15 +1,125 @@
 {
-  "updated": "2026-12-14 03:49 UTC",
-  "feed_time": "2026-12-14T03:47:34.210540",
-  "total": 0,
-  "coded": 0,
-  "outlets": 0,
+  "updated": "2026-12-14 04:50 UTC",
+  "feed_time": "2026-12-14T04:50:32.653461",
+  "total": 854,
+  "coded": 255,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 0,
-    "verbal conflict": 0,
-    "verbal cooperation": 0,
-    "material cooperation": 0
+    "material conflict": 115,
+    "verbal conflict": 39,
+    "verbal cooperation": 84,
+    "material cooperation": 17
   },
-  "top_labels": [],
-  "ticker": []
+  "top_labels": [
+    {
+      "label": "Use unconventional violence",
+      "n": 32
+    },
+    {
+      "label": "Consult",
+      "n": 28
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 17
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 13
+    },
+    {
+      "label": "Investigate",
+      "n": 12
+    }
+  ],
+  "ticker": [
+    {
+      "title": "Serbia: Death toll from factory blast rises to 13",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Serbia",
+      "code": "013",
+      "label": "Make optimistic comment",
+      "quad": "verbal cooperation",
+      "goldstein": 0.4,
+      "outlets": 4
+    },
+    {
+      "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Palestine \u2192 Israel",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Russia deploys new Sarmat nuclear missile",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 2
+    },
+    {
+      "title": "New Israel FM reaches out to world, vows to address Palestinian suffering",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "030",
+      "label": "Express intent to cooperate",
+      "quad": "verbal cooperation",
+      "goldstein": 4.0,
+      "outlets": 2
+    },
+    {
+      "title": "T\u00fcrkiye, 7 other countries condemn latest Israeli airstrike on Gaza",
+      "source": "Anadolu Agency",
+      "risk": 10,
+      "dyad": "Israel",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 2
+    },
+    {
+      "title": "Gaza death toll rises to seven after Israeli attack on Khan Younis kills at\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Ukraine",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To\u2026",
+      "source": "NYT World",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    }
+  ]
 }
