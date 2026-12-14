@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-14 14:59 UTC",
-  "feed_time": "2026-12-14T14:57:46.580074",
-  "total": 831,
-  "coded": 255,
-  "outlets": 66,
+  "updated": "2026-12-14 16:00 UTC",
+  "feed_time": "2026-12-14T15:59:46.593626",
+  "total": 841,
+  "coded": 265,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 129,
-    "verbal conflict": 47,
-    "verbal cooperation": 63,
-    "material cooperation": 16
+    "material conflict": 135,
+    "verbal conflict": 45,
+    "verbal cooperation": 66,
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
+      "n": 34
     },
     {
       "label": "Consult",
-      "n": 25
+      "n": 24
     },
     {
       "label": "Use conventional military force",
-      "n": 17
+      "n": 18
     },
     {
       "label": "Employ aerial weapons",
@@ -42,18 +42,7 @@
       "label": "Investigate",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 11
-    },
-    {
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Russia",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 9
+      "outlets": 12
     },
     {
       "title": "Meta\u2019s Instagram, Facebook, WhatsApp recover after outage hits thousands of\u2026",
@@ -64,17 +53,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 4
-    },
-    {
-      "title": "Iran\u2019s Guards Say They Hit US Drone Center at Kuwait Air Base",
-      "source": "Sahel Intel",
-      "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 4
     },
     {
@@ -91,6 +69,17 @@
     {
       "title": "What we know about Russia-Ukraine ceasefire during Christmas, New Year holi\u2026",
       "source": "TASS",
+      "risk": 10,
+      "dyad": "Russia \u2192 Orthodox Christian",
+      "code": "043",
+      "label": "Host a visit",
+      "quad": "verbal cooperation",
+      "goldstein": 2.8,
+      "outlets": 2
+    },
+    {
+      "title": "Zelensky Says US Now Delaying NASAMS Interceptors, Not Just Patriots",
+      "source": "Sahel Intel",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -113,6 +102,17 @@
     {
       "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
       "source": "BBC World",
+      "risk": 10,
+      "dyad": "Colombia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "Colombia",
       "code": "195",
