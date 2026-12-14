@@ -1,49 +1,38 @@
 {
-  "updated": "2026-12-14 20:12 UTC",
-  "feed_time": "2026-12-14T20:11:25.015509",
-  "total": 826,
-  "coded": 240,
-  "outlets": 69,
+  "updated": "2026-12-14 21:13 UTC",
+  "feed_time": "2026-12-14T21:13:22.713386",
+  "total": 830,
+  "coded": 251,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 117,
+    "material conflict": 120,
     "verbal conflict": 46,
-    "verbal cooperation": 67,
-    "material cooperation": 10
+    "verbal cooperation": 73,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
+      "n": 31
     },
     {
       "label": "Consult",
-      "n": 27
+      "n": 29
+    },
+    {
+      "label": "Appeal",
+      "n": 17
     },
     {
       "label": "Attack cybernetically",
       "n": 16
     },
     {
-      "label": "Threaten",
-      "n": 15
-    },
-    {
-      "label": "Appeal",
-      "n": 15
+      "label": "Use conventional military force",
+      "n": 14
     }
   ],
   "ticker": [
-    {
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Russia",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 4
-    },
     {
       "title": "Israel's new government launches inquiry into Oct 7 security lapses",
       "source": "Dawn",
@@ -67,15 +56,26 @@
       "outlets": 3
     },
     {
-      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
-      "source": "The Record",
+      "title": "Saudi-led coalition \u2018thwarts Houthi drone attack on Riyadh tower\u2019",
+      "source": "SCMP",
       "risk": 10,
-      "dyad": "EU \u2192 Iran",
+      "dyad": "Yemen \u2192 Saudi Arabia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "'Not an invasion': Putin defends Ukraine conflict, blasts western sanctions\u2026",
+      "source": "Times of India",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
       "code": "163",
       "label": "Impose embargo, boycott or sa\u2026",
       "quad": "material conflict",
       "goldstein": -4.0,
-      "outlets": 3
+      "outlets": 2
     },
     {
       "title": "Zelensky Says US Now Delaying NASAMS Interceptors, Not Just Patriots",
@@ -86,6 +86,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
+      "source": "The Record",
+      "risk": 10,
+      "dyad": "EU \u2192 Iran",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
+      "quad": "material conflict",
+      "goldstein": -4.0,
       "outlets": 2
     },
     {
@@ -100,25 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
+      "title": "UK has new plans to defend UK and Nato from Russian attack, defence chief s\u2026",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
+      "dyad": "United Kingdom \u2192 NATO",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "G20 Live: A 'simple' way to ease painful sanctions is to end Ukraine war, M\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 France",
-      "code": "163",
-      "label": "Impose embargo, boycott or sa\u2026",
-      "quad": "material conflict",
-      "goldstein": -4.0,
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
