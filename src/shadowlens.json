@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-14 04:50 UTC",
-  "feed_time": "2026-12-14T04:50:32.653461",
-  "total": 854,
-  "coded": 255,
-  "outlets": 66,
+  "updated": "2026-12-14 05:50 UTC",
+  "feed_time": "2026-12-14T05:50:31.922532",
+  "total": 847,
+  "coded": 253,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 39,
-    "verbal cooperation": 84,
-    "material cooperation": 17
+    "material conflict": 112,
+    "verbal conflict": 41,
+    "verbal cooperation": 81,
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 32
+      "n": 30
     },
     {
       "label": "Consult",
-      "n": 28
+      "n": 26
     },
     {
       "label": "Demonstrate or rally",
-      "n": 17
+      "n": 15
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 13
     },
     {
       "label": "Attack cybernetically",
       "n": 13
-    },
-    {
-      "label": "Investigate",
-      "n": 12
     }
   ],
   "ticker": [
@@ -64,17 +64,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 2
-    },
-    {
-      "title": "New Israel FM reaches out to world, vows to address Palestinian suffering",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Colombia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     }
   ]
