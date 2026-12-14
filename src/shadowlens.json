@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-14 12:57 UTC",
-  "feed_time": "2026-12-14T12:56:31.901367",
-  "total": 836,
-  "coded": 257,
-  "outlets": 66,
+  "updated": "2026-12-14 13:58 UTC",
+  "feed_time": "2026-12-14T13:57:46.533020",
+  "total": 835,
+  "coded": 258,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 119,
+    "material conflict": 122,
     "verbal conflict": 47,
-    "verbal cooperation": 70,
-    "material cooperation": 21
+    "verbal cooperation": 67,
+    "material cooperation": 22
   },
   "top_labels": [
     {
-      "label": "Consult",
-      "n": 30
-    },
-    {
       "label": "Use unconventional violence",
-      "n": 29
+      "n": 33
     },
     {
-      "label": "Threaten",
-      "n": 16
+      "label": "Consult",
+      "n": 27
     },
     {
       "label": "Use conventional military force",
+      "n": 16
+    },
+    {
+      "label": "Threaten",
       "n": 15
     },
     {
@@ -45,15 +45,15 @@
       "outlets": 11
     },
     {
-      "title": "Iran's IRGC Strikes US Drone Command Center at Base in Kuwait - Reports",
-      "source": "Sputnik",
+      "title": "Israel's new government launches inquiry into Oct 7 security lapses",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 5
+      "dyad": "Israel",
+      "code": "090",
+      "label": "Investigate",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 9
     },
     {
       "title": "Meta\u2019s Instagram, Facebook, WhatsApp recover after outage hits thousands of\u2026",
@@ -67,6 +67,50 @@
       "outlets": 4
     },
     {
+      "title": "Iran\u2019s Guards Say They Hit US Drone Center at Kuwait Air Base",
+      "source": "Sahel Intel",
+      "risk": 10,
+      "dyad": "United States \u2192 Iran",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
+    },
+    {
+      "title": "Russian forces strike Ukrainian army\u2019s UAV launch sites over past day \u2014 top\u2026",
+      "source": "TASS",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Russia deploys new Sarmat nuclear missile",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 2
+    },
+    {
+      "title": "UK Military Chief to Warn Russia Likely to Escalate Ukraine War in 2027",
+      "source": "Sahel Intel",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 2
+    },
+    {
       "title": "Six soldiers killed and nine injured in drone attacks in Colombia, army says",
       "source": "BBC World",
       "risk": 10,
@@ -75,50 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Colombia",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "From dawn to dusk, survivors and families find light after darkness of Bond\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Houthi strikes have ruined Saudi Arabia\u2019s grand plans, and put its very fut\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
