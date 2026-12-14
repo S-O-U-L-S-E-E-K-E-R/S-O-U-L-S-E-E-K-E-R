@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-14 05:50 UTC",
-  "feed_time": "2026-12-14T05:50:31.922532",
-  "total": 847,
-  "coded": 253,
-  "outlets": 67,
+  "updated": "2026-12-14 06:51 UTC",
+  "feed_time": "2026-12-14T06:50:32.101471",
+  "total": 827,
+  "coded": 244,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 112,
-    "verbal conflict": 41,
-    "verbal cooperation": 81,
-    "material cooperation": 19
+    "material conflict": 110,
+    "verbal conflict": 38,
+    "verbal cooperation": 78,
+    "material cooperation": 18
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
+      "n": 28
     },
     {
       "label": "Consult",
-      "n": 26
+      "n": 27
     },
     {
       "label": "Demonstrate or rally",
-      "n": 15
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Attack cybernetically",
-      "n": 13
+      "n": 14
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 12
     }
   ],
   "ticker": [
@@ -64,17 +64,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 2
-    },
-    {
-      "title": "T\u00fcrkiye, 7 other countries condemn latest Israeli airstrike on Gaza",
-      "source": "Anadolu Agency",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "Bondi anniversary latest updates: Minns tells service antisemitism \u2018can nev\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
