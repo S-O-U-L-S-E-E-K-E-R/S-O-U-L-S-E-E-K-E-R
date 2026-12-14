@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-14 18:52 UTC",
-  "feed_time": "2026-12-14T18:51:58.080371",
-  "total": 841,
-  "coded": 258,
-  "outlets": 67,
+  "updated": "2026-12-14 19:52 UTC",
+  "feed_time": "2026-12-14T19:51:52.502994",
+  "total": 807,
+  "coded": 247,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 122,
-    "verbal conflict": 49,
-    "verbal cooperation": 73,
-    "material cooperation": 14
+    "material conflict": 118,
+    "verbal conflict": 48,
+    "verbal cooperation": 69,
+    "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
+      "n": 31
     },
     {
       "label": "Consult",
@@ -21,18 +21,29 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 17
+      "n": 16
+    },
+    {
+      "label": "Threaten",
+      "n": 15
     },
     {
       "label": "Use conventional military force",
       "n": 14
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
     }
   ],
   "ticker": [
+    {
+      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Russia",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 4
+    },
     {
       "title": "Israel's new government launches inquiry into Oct 7 security lapses",
       "source": "Dawn",
@@ -43,6 +54,17 @@
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 4
+    },
+    {
+      "title": "Meta\u2019s Instagram, Facebook, WhatsApp recover after outage hits thousands of\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 3
     },
     {
       "title": "EU sanctions Iranian cyber unit over fridge sabotage attacks in France",
@@ -56,17 +78,6 @@
       "outlets": 3
     },
     {
-      "title": "Meta\u2019s Instagram, Facebook, WhatsApp recover after outage hits thousands of\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
       "title": "Zelensky Says US Now Delaying NASAMS Interceptors, Not Just Patriots",
       "source": "Sahel Intel",
       "risk": 10,
@@ -75,17 +86,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "UK Military Chief to Warn Russia Likely to Escalate Ukraine War in 2027",
-      "source": "Sahel Intel",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
       "outlets": 2
     },
     {
@@ -100,17 +100,6 @@
       "outlets": 1
     },
     {
-      "title": "From dawn to dusk, survivors and families find light after darkness of Bond\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
       "source": "CNN Top",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Robot dogs, drones and data: China\u2019s AI-driven, connected vision of future\u2026",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
