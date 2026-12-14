@@ -1,27 +1,23 @@
 {
-  "updated": "2026-12-14 07:52 UTC",
-  "feed_time": "2026-12-14T07:51:46.470306",
-  "total": 846,
-  "coded": 249,
-  "outlets": 67,
+  "updated": "2026-12-14 08:53 UTC",
+  "feed_time": "2026-12-14T08:53:32.058621",
+  "total": 843,
+  "coded": 251,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 116,
-    "verbal conflict": 34,
-    "verbal cooperation": 80,
-    "material cooperation": 19
+    "material conflict": 118,
+    "verbal conflict": 37,
+    "verbal cooperation": 74,
+    "material cooperation": 22
   },
   "top_labels": [
-    {
-      "label": "Consult",
-      "n": 30
-    },
     {
       "label": "Use unconventional violence",
       "n": 28
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 14
+      "label": "Consult",
+      "n": 27
     },
     {
       "label": "Attack cybernetically",
@@ -29,6 +25,10 @@
     },
     {
       "label": "Employ aerial weapons",
+      "n": 13
+    },
+    {
+      "label": "Use conventional military force",
       "n": 13
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
       "title": "Serbia: Death toll from factory blast rises to 13",
@@ -67,17 +67,6 @@
       "outlets": 2
     },
     {
-      "title": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Ukraine",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
       "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To\u2026",
       "source": "NYT World",
       "risk": 10,
@@ -100,25 +89,36 @@
       "outlets": 1
     },
     {
-      "title": "Bondi anniversary latest updates: hundreds observe minute\u2019s silence at Bond\u2026",
+      "title": "EU meets to discuss Russian sanctions as Kallas says Zelenskyy should be at\u2026",
       "source": "Guardian World",
       "risk": 10,
-      "dyad": "",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "EU \u2192 Russia",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
       "quad": "material conflict",
-      "goldstein": -9.0,
+      "goldstein": -4.0,
       "outlets": 1
     },
     {
-      "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+      "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
       "source": "Guardian World",
       "risk": 10,
-      "dyad": "United Kingdom \u2192 Russia",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
+      "outlets": 1
+    },
+    {
+      "title": "Two survivors on a day that changed Australia \u2013 podcast",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
