@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-15 09:25 UTC",
-  "feed_time": "2026-12-15T09:25:22.619537",
-  "total": 845,
-  "coded": 250,
-  "outlets": 68,
+  "updated": "2026-12-15 10:26 UTC",
+  "feed_time": "2026-12-15T10:26:23.299037",
+  "total": 851,
+  "coded": 257,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 117,
-    "verbal conflict": 41,
+    "material conflict": 121,
+    "verbal conflict": 45,
     "verbal cooperation": 69,
-    "material cooperation": 23
+    "material cooperation": 22
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 26
     },
     {
       "label": "Consult",
-      "n": 23
+      "n": 24
     },
     {
       "label": "Attack cybernetically",
-      "n": 17
+      "n": 18
     },
     {
       "label": "Threaten",
-      "n": 12
+      "n": 15
     },
     {
-      "label": "Express intent to cooperate",
-      "n": 11
+      "label": "Use conventional military force",
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Occupy territory",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 6
     },
     {
       "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
