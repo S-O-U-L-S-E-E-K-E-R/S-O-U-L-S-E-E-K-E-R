@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-15 05:21 UTC",
-  "feed_time": "2026-12-15T05:20:15.566328",
-  "total": 840,
-  "coded": 250,
-  "outlets": 67,
+  "updated": "2026-12-15 06:22 UTC",
+  "feed_time": "2026-12-15T06:22:22.580255",
+  "total": 837,
+  "coded": 252,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 118,
+    "material conflict": 119,
     "verbal conflict": 49,
     "verbal cooperation": 69,
-    "material cooperation": 14
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 28
     },
     {
       "label": "Consult",
-      "n": 23
+      "n": 22
     },
     {
       "label": "Attack cybernetically",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Investigate",
-      "n": 13
+      "n": 14
     },
     {
-      "label": "Use conventional military force",
-      "n": 13
+      "label": "Threaten",
+      "n": 12
     }
   ],
   "ticker": [
+    {
+      "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
+      "outlets": 3
+    },
     {
       "title": "UK military chief warns Russia will likely step up attacks on Ukraine, hybr\u2026",
       "source": "Ukrinform",
@@ -108,17 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Putin denies Russian 'invasion' of Ukraine in speech to G20",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "192",
-      "label": "Occupy territory",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
