@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-15 13:29 UTC",
-  "feed_time": "2026-12-15T13:29:22.639099",
-  "total": 858,
-  "coded": 255,
-  "outlets": 67,
+  "updated": "2026-12-15 14:30 UTC",
+  "feed_time": "2026-12-15T14:30:22.603459",
+  "total": 832,
+  "coded": 237,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 120,
+    "material conflict": 111,
     "verbal conflict": 47,
-    "verbal cooperation": 67,
-    "material cooperation": 21
+    "verbal cooperation": 60,
+    "material cooperation": 19
   },
   "top_labels": [
     {
-      "label": "Consult",
-      "n": 26
+      "label": "Use unconventional violence",
+      "n": 21
     },
     {
-      "label": "Use unconventional violence",
+      "label": "Consult",
       "n": 20
     },
     {
-      "label": "Attack cybernetically",
-      "n": 17
-    },
-    {
       "label": "Threaten",
-      "n": 16
+      "n": 18
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 13
+      "label": "Attack cybernetically",
+      "n": 15
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 12
     }
   ],
   "ticker": [
@@ -67,17 +67,6 @@
       "outlets": 2
     },
     {
-      "title": "Australia marks 1 year since deadly Bondi Beach shooting",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "Australia",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
       "title": "North Korea says will bolster nuclear posture due to threats",
       "source": "Dawn",
       "risk": 10,
@@ -100,8 +89,8 @@
       "outlets": 2
     },
     {
-      "title": "Sudan\u2019s army bombs RSF paramilitary headquarters in Nyala",
-      "source": "AlJazeera",
+      "title": "The killings began in Guatemala\u2019s rural areas. Now the whole country is pay\u2026",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -111,14 +100,25 @@
       "outlets": 1
     },
     {
-      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
-      "source": "Guardian World",
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
       "risk": 10,
-      "dyad": "Colombia",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
       "quad": "material conflict",
-      "goldstein": -10.0,
+      "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Russia's hybrid warfare attacks could intensify, British military head warns",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "Russia \u2192 United Kingdom",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
