@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-15 08:24 UTC",
-  "feed_time": "2026-12-15T08:24:22.620880",
+  "updated": "2026-12-15 09:25 UTC",
+  "feed_time": "2026-12-15T09:25:22.619537",
   "total": 845,
-  "coded": 252,
+  "coded": 250,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 44,
-    "verbal cooperation": 75,
-    "material cooperation": 18
+    "material conflict": 117,
+    "verbal conflict": 41,
+    "verbal cooperation": 69,
+    "material cooperation": 23
   },
   "top_labels": [
     {
@@ -17,18 +17,18 @@
     },
     {
       "label": "Consult",
-      "n": 25
+      "n": 23
     },
     {
       "label": "Attack cybernetically",
-      "n": 16
+      "n": 17
     },
     {
       "label": "Threaten",
-      "n": 14
+      "n": 12
     },
     {
-      "label": "Investigate",
+      "label": "Express intent to cooperate",
       "n": 11
     }
   ],
@@ -78,6 +78,17 @@
       "outlets": 2
     },
     {
+      "title": "Sudan\u2019s army bombs RSF military headquarters in Nyala",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
       "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
       "source": "Guardian World",
       "risk": 10,
@@ -100,25 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Embargo by Philip Delves Broughton \u2013 what can we learn from the 70s oil sho\u2026",
+      "title": "Wars are now easier to start and harder to end, and aid is disappearing. If\u2026",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
-      "code": "163",
-      "label": "Impose embargo, boycott or sa\u2026",
-      "quad": "material conflict",
-      "goldstein": -4.0,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
+      "code": "070",
+      "label": "Provide aid",
+      "quad": "material cooperation",
+      "goldstein": 7.0,
       "outlets": 1
     }
   ]
