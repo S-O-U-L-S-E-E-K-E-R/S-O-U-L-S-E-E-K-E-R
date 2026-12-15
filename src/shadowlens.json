@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-15 10:26 UTC",
-  "feed_time": "2026-12-15T10:26:23.299037",
-  "total": 851,
-  "coded": 257,
+  "updated": "2026-12-15 11:27 UTC",
+  "feed_time": "2026-12-15T11:26:15.360876",
+  "total": 848,
+  "coded": 262,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 121,
-    "verbal conflict": 45,
-    "verbal cooperation": 69,
-    "material cooperation": 22
+    "material conflict": 120,
+    "verbal conflict": 46,
+    "verbal cooperation": 71,
+    "material cooperation": 25
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 25
     },
     {
       "label": "Consult",
-      "n": 24
+      "n": 21
     },
     {
       "label": "Attack cybernetically",
@@ -67,18 +67,29 @@
       "outlets": 2
     },
     {
-      "title": "UK military chief warns Russia will likely step up attacks on Ukraine, hybr\u2026",
-      "source": "Ukrinform",
+      "title": "North Korea says will bolster nuclear posture due to threats",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "United Kingdom \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
+      "dyad": "North Korea",
+      "code": "030",
+      "label": "Express intent to cooperate",
+      "quad": "verbal cooperation",
+      "goldstein": 4.0,
       "outlets": 2
     },
     {
-      "title": "Sudan\u2019s army bombs RSF military headquarters in Nyala",
+      "title": "EU Sanctions Iran Guards Cyber Unit Over French Supermarket Fridge Attacks",
+      "source": "Sahel Intel",
+      "risk": 10,
+      "dyad": "EU \u2192 Iran",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
+      "quad": "material conflict",
+      "goldstein": -4.0,
+      "outlets": 2
+    },
+    {
+      "title": "Sudan\u2019s army bombs RSF paramilitary headquarters in Nyala",
       "source": "AlJazeera",
       "risk": 10,
       "dyad": "",
@@ -108,17 +119,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Wars are now easier to start and harder to end, and aid is disappearing. If\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": "070",
-      "label": "Provide aid",
-      "quad": "material cooperation",
-      "goldstein": 7.0,
       "outlets": 1
     }
   ]
