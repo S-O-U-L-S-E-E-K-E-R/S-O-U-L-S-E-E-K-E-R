@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-15 06:22 UTC",
-  "feed_time": "2026-12-15T06:22:22.580255",
-  "total": 837,
-  "coded": 252,
-  "outlets": 68,
+  "updated": "2026-12-15 07:23 UTC",
+  "feed_time": "2026-12-15T07:23:22.640668",
+  "total": 839,
+  "coded": 250,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 119,
-    "verbal conflict": 49,
-    "verbal cooperation": 69,
-    "material cooperation": 15
+    "material conflict": 116,
+    "verbal conflict": 46,
+    "verbal cooperation": 71,
+    "material cooperation": 17
   },
   "top_labels": [
     {
@@ -17,15 +17,15 @@
     },
     {
       "label": "Consult",
-      "n": 22
+      "n": 25
     },
     {
       "label": "Attack cybernetically",
-      "n": 18
+      "n": 16
     },
     {
       "label": "Investigate",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Threaten",
@@ -33,6 +33,17 @@
     }
   ],
   "ticker": [
+    {
+      "title": "Full speech: Putin tells G20 Ukraine war was not an \u2018invasion\u2019",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "192",
+      "label": "Occupy territory",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 7
+    },
     {
       "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
       "source": "Guardian Top",
@@ -78,6 +89,17 @@
       "outlets": 1
     },
     {
+      "title": "Embargo by Philip Delves Broughton \u2013 what can we learn from the 70s oil sho\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
+      "quad": "material conflict",
+      "goldstein": -4.0,
+      "outlets": 1
+    },
+    {
       "title": "Wars are now easier to start and harder to end, and aid is disappearing. If\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -97,28 +119,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "Australia marks 1 year since deadly Bondi Beach shooting",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "Australia",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "North Korea to revise nuclear posture over threats from South Korea and Jap\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
