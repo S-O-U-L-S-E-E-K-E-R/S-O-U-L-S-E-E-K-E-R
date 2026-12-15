@@ -1,38 +1,49 @@
 {
-  "updated": "2026-12-15 18:32 UTC",
-  "feed_time": "2026-12-15T18:32:22.601332",
-  "total": 865,
-  "coded": 248,
-  "outlets": 66,
+  "updated": "2026-12-15 19:33 UTC",
+  "feed_time": "2026-12-15T19:32:19.334245",
+  "total": 852,
+  "coded": 237,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 109,
-    "verbal conflict": 47,
-    "verbal cooperation": 65,
-    "material cooperation": 27
+    "material conflict": 99,
+    "verbal conflict": 49,
+    "verbal cooperation": 64,
+    "material cooperation": 25
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 22
     },
     {
       "label": "Consult",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Threaten",
       "n": 15
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 15
-    },
-    {
       "label": "Attack cybernetically",
       "n": 14
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 12
     }
   ],
   "ticker": [
+    {
+      "title": "Trump says Turkiye will receive F-35 warplanes 'quickly'",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Turkey \u2192 Turkey",
+      "code": "010",
+      "label": "Make statement",
+      "quad": "verbal cooperation",
+      "goldstein": 0.0,
+      "outlets": 2
+    },
     {
       "title": "Trump tells world leaders US rejects AI \u2018over-regulation\u2019 as second day of\u2026",
       "source": "Guardian Top",
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Trump says Turkiye will receive F-35 warplanes 'quickly'",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Turkey \u2192 Turkey",
-      "code": "010",
-      "label": "Make statement",
-      "quad": "verbal cooperation",
-      "goldstein": 0.0,
       "outlets": 1
     }
   ]
