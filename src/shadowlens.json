@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-15 16:31 UTC",
-  "feed_time": "2026-12-15T16:30:24.790260",
-  "total": 854,
-  "coded": 249,
+  "updated": "2026-12-15 17:31 UTC",
+  "feed_time": "2026-12-15T17:31:30.132696",
+  "total": 851,
+  "coded": 235,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 117,
-    "verbal conflict": 45,
-    "verbal cooperation": 69,
-    "material cooperation": 18
+    "material conflict": 106,
+    "verbal conflict": 44,
+    "verbal cooperation": 63,
+    "material cooperation": 22
   },
   "top_labels": [
     {
-      "label": "Consult",
-      "n": 22
+      "label": "Use unconventional violence",
+      "n": 19
     },
     {
-      "label": "Use unconventional violence",
-      "n": 21
+      "label": "Consult",
+      "n": 16
     },
     {
       "label": "Threaten",
-      "n": 18
+      "n": 15
     },
     {
       "label": "Attack cybernetically",
-      "n": 16
+      "n": 15
     },
     {
       "label": "Arrest, detain or charge",
@@ -42,17 +42,17 @@
       "label": "Engage in mass killings",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
-      "title": "Trump insists both Zelenskyy and Putin must \u2018work out\u2019 end to Ukraine war a\u2026",
+      "title": "Trump tells world leaders US rejects AI \u2018over-regulation\u2019 as second day of\u2026",
       "source": "Guardian Top",
       "risk": 10,
-      "dyad": "United States \u2192 Ukraine",
-      "code": "100",
-      "label": "Demand",
+      "dyad": "United States",
+      "code": "120",
+      "label": "Reject",
       "quad": "verbal conflict",
-      "goldstein": -5.0,
+      "goldstein": -4.0,
       "outlets": 1
     },
     {
@@ -89,17 +89,6 @@
       "outlets": 1
     },
     {
-      "title": "Russia's hybrid warfare attacks could intensify, British military head warns",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "Russia \u2192 United Kingdom",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
       "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
       "source": "France24",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Saudi airstrike kills seven at Yemeni hospital \u2013 Houthis (VIDEO)",
+      "source": "RT",
+      "risk": 10,
+      "dyad": "Saudi Arabia \u2192 Yemen",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     }
   ]
