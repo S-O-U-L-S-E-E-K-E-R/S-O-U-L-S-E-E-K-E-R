@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-15 11:27 UTC",
-  "feed_time": "2026-12-15T11:26:15.360876",
-  "total": 848,
-  "coded": 262,
+  "updated": "2026-12-15 12:28 UTC",
+  "feed_time": "2026-12-15T12:28:22.727704",
+  "total": 859,
+  "coded": 252,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 120,
-    "verbal conflict": 46,
-    "verbal cooperation": 71,
-    "material cooperation": 25
+    "material conflict": 117,
+    "verbal conflict": 47,
+    "verbal cooperation": 68,
+    "material cooperation": 20
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Consult",
-      "n": 21
+      "n": 24
     },
     {
       "label": "Attack cybernetically",
-      "n": 18
+      "n": 17
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Use conventional military force",
-      "n": 13
+      "n": 12
     }
   ],
   "ticker": [
