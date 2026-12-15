@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-15 12:28 UTC",
-  "feed_time": "2026-12-15T12:28:22.727704",
-  "total": 859,
-  "coded": 252,
+  "updated": "2026-12-15 13:29 UTC",
+  "feed_time": "2026-12-15T13:29:22.639099",
+  "total": 858,
+  "coded": 255,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 117,
+    "material conflict": 120,
     "verbal conflict": 47,
-    "verbal cooperation": 68,
-    "material cooperation": 20
+    "verbal cooperation": 67,
+    "material cooperation": 21
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
-      "n": 25
+      "label": "Consult",
+      "n": 26
     },
     {
-      "label": "Consult",
-      "n": 24
+      "label": "Use unconventional violence",
+      "n": 20
     },
     {
       "label": "Attack cybernetically",
@@ -25,24 +25,35 @@
     },
     {
       "label": "Threaten",
-      "n": 14
+      "n": 16
     },
     {
-      "label": "Use conventional military force",
-      "n": 12
+      "label": "Arrest, detain or charge",
+      "n": 13
     }
   ],
   "ticker": [
     {
-      "title": "Full speech: Putin tells G20 Ukraine war was not an \u2018invasion\u2019",
-      "source": "AlJazeera",
+      "title": "Russia loses 1,355 more soldiers and 28 artillery systems in war against Uk\u2026",
+      "source": "Ukrinform",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
-      "code": "192",
-      "label": "Occupy territory",
+      "code": "194",
+      "label": "Fight with artillery and tanks",
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 6
+    },
+    {
+      "title": "Morocco appoints first ambassador to Israel despite Gaza genocide and publi\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Morocco \u2192 Israel",
+      "code": "202",
+      "label": "Engage in mass killings",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
     },
     {
       "title": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "UK prepares new war plan in event of Russian attack",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Russia",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
