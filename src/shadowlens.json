@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-15 04:20 UTC",
-  "feed_time": "2026-12-15T04:20:24.692595",
-  "total": 829,
-  "coded": 245,
+  "updated": "2026-12-15 05:21 UTC",
+  "feed_time": "2026-12-15T05:20:15.566328",
+  "total": 840,
+  "coded": 250,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 52,
-    "verbal cooperation": 68,
-    "material cooperation": 10
+    "material conflict": 118,
+    "verbal conflict": 49,
+    "verbal cooperation": 69,
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 28
+      "n": 27
     },
     {
       "label": "Consult",
-      "n": 25
+      "n": 23
     },
     {
       "label": "Attack cybernetically",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Investigate",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Use conventional military force",
@@ -67,14 +67,14 @@
       "outlets": 1
     },
     {
-      "title": "Ukraine war briefing: Fresh EU sanctions take aim at Russia\u2019s version of St\u2026",
+      "title": "Wars are now easier to start and harder to end, and aid is disappearing. If\u2026",
       "source": "Guardian Top",
       "risk": 10,
-      "dyad": "EU \u2192 Russia",
-      "code": "163",
-      "label": "Impose embargo, boycott or sa\u2026",
-      "quad": "material conflict",
-      "goldstein": -4.0,
+      "dyad": "",
+      "code": "070",
+      "label": "Provide aid",
+      "quad": "material cooperation",
+      "goldstein": 7.0,
       "outlets": 1
     },
     {
