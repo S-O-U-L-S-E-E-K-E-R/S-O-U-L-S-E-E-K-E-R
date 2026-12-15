@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-15 15:30 UTC",
-  "feed_time": "2026-12-15T15:30:16.042261",
-  "total": 836,
-  "coded": 247,
-  "outlets": 49,
+  "updated": "2026-12-15 16:31 UTC",
+  "feed_time": "2026-12-15T16:30:24.790260",
+  "total": 854,
+  "coded": 249,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 47,
-    "verbal cooperation": 64,
-    "material cooperation": 21
+    "material conflict": 117,
+    "verbal conflict": 45,
+    "verbal cooperation": 69,
+    "material cooperation": 18
   },
   "top_labels": [
     {
@@ -17,11 +17,11 @@
     },
     {
       "label": "Use unconventional violence",
-      "n": 20
+      "n": 21
     },
     {
       "label": "Threaten",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Attack cybernetically",
@@ -29,21 +29,10 @@
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 12
+      "n": 13
     }
   ],
   "ticker": [
-    {
-      "title": "Russia loses 1,355 more soldiers and 28 artillery systems in war against Uk\u2026",
-      "source": "Ukrinform",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "194",
-      "label": "Fight with artillery and tanks",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 6
-    },
     {
       "title": "Morocco appoints first ambassador to Israel despite Gaza genocide and publi\u2026",
       "source": "MEE",
@@ -56,14 +45,14 @@
       "outlets": 4
     },
     {
-      "title": "Donald Trump speaks at G20 signing ceremony after saying he does not like o\u2026",
+      "title": "Trump insists both Zelenskyy and Putin must \u2018work out\u2019 end to Ukraine war a\u2026",
       "source": "Guardian Top",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "United States \u2192 Ukraine",
+      "code": "100",
+      "label": "Demand",
+      "quad": "verbal conflict",
+      "goldstein": -5.0,
       "outlets": 1
     },
     {
@@ -119,6 +108,17 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
+      "outlets": 1
+    },
+    {
+      "title": "North Korea to revise nuclear posture over threats from South Korea and Jap\u2026",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
