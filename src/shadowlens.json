@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-16 13:51 UTC",
-  "feed_time": "2026-12-16T13:50:16.418171",
-  "total": 882,
-  "coded": 253,
-  "outlets": 68,
+  "updated": "2026-12-16 14:52 UTC",
+  "feed_time": "2026-12-16T14:52:24.396485",
+  "total": 853,
+  "coded": 239,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 51,
-    "verbal cooperation": 69,
-    "material cooperation": 18
+    "material conflict": 110,
+    "verbal conflict": 48,
+    "verbal cooperation": 62,
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 20
     },
     {
       "label": "Attack cybernetically",
-      "n": 19
+      "n": 20
     },
     {
       "label": "Consult",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Use conventional military force",
@@ -29,7 +29,7 @@
     },
     {
       "label": "Threaten",
-      "n": 11
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,6 +42,17 @@
       "label": "Seize or damage property",
       "quad": "material conflict",
       "goldstein": -7.0,
+      "outlets": 4
+    },
+    {
+      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 3
     },
     {
@@ -56,14 +67,14 @@
       "outlets": 2
     },
     {
-      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
-      "source": "Dawn",
+      "title": "'A hunt against Arabs': Israeli anti-government protesters attack Palestini\u2026",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Hundreds of thousands flee as fighting between Houthis and S Arabia intensi\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Yemen",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
