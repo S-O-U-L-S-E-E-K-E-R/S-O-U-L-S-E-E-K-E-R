@@ -1,125 +1,15 @@
 {
-  "updated": "2026-12-16 19:56 UTC",
-  "feed_time": "2026-12-16T19:56:22.736668",
-  "total": 860,
-  "coded": 250,
-  "outlets": 69,
+  "updated": "2026-12-16 20:57 UTC",
+  "feed_time": "2026-12-16T20:57:05.917512",
+  "total": 0,
+  "coded": 0,
+  "outlets": 0,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 58,
-    "verbal cooperation": 58,
-    "material cooperation": 21
+    "material conflict": 0,
+    "verbal conflict": 0,
+    "verbal cooperation": 0,
+    "material cooperation": 0
   },
-  "top_labels": [
-    {
-      "label": "Use unconventional violence",
-      "n": 24
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 15
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 15
-    },
-    {
-      "label": "Investigate",
-      "n": 15
-    },
-    {
-      "label": "Consult",
-      "n": 13
-    }
-  ],
-  "ticker": [
-    {
-      "title": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Israel \u2192 UN",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 8
-    },
-    {
-      "title": "Israel PM Eisenkot vows crackdown after 'racist' anti-Arab riot",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "171",
-      "label": "Seize or damage property",
-      "quad": "material conflict",
-      "goldstein": -7.0,
-      "outlets": 3
-    },
-    {
-      "title": "Death toll from Israeli strike on UN peacekeepers rises to three",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel \u2192 UN",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
-      "title": "Congress urged to grill Musk over surge in hate speech on X after mosque at\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Why CNews, France\u2019s answer to Fox, should have its licence revoked | Rokhay\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "France",
-      "code": "017",
-      "label": "Engage in symbolic act",
-      "quad": "verbal cooperation",
-      "goldstein": 0.0,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "IMF says Pakistan stable despite Middle East headwinds, but warns of popula\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Pakistan",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 1
-    },
-    {
-      "title": "EU, India formally sign 'mother of all' trade deals",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    }
-  ]
+  "top_labels": [],
+  "ticker": []
 }
