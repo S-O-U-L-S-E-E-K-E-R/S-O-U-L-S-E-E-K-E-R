@@ -1,48 +1,92 @@
 {
-  "updated": "2026-12-16 00:38 UTC",
-  "feed_time": "2026-12-16T00:38:19.181017",
-  "total": 856,
-  "coded": 270,
-  "outlets": 63,
+  "updated": "2026-12-16 13:51 UTC",
+  "feed_time": "2026-12-16T13:50:16.418171",
+  "total": 882,
+  "coded": 253,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 111,
-    "verbal conflict": 57,
-    "verbal cooperation": 79,
-    "material cooperation": 23
+    "material conflict": 115,
+    "verbal conflict": 51,
+    "verbal cooperation": 69,
+    "material cooperation": 18
   },
   "top_labels": [
-    {
-      "label": "Consult",
-      "n": 29
-    },
     {
       "label": "Use unconventional violence",
       "n": 24
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 18
+      "label": "Attack cybernetically",
+      "n": 19
     },
     {
-      "label": "Attack cybernetically",
-      "n": 14
+      "label": "Consult",
+      "n": 19
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 12
     },
     {
       "label": "Threaten",
-      "n": 13
+      "n": 11
     }
   ],
   "ticker": [
     {
-      "title": "Trump says Turkiye will receive F-35 warplanes 'quickly'",
+      "title": "Israel PM Eisenkot vows crackdown after 'racist' anti-Arab riot",
       "source": "Dawn",
       "risk": 10,
-      "dyad": "Turkey \u2192 Turkey",
-      "code": "010",
-      "label": "Make statement",
+      "dyad": "Israel",
+      "code": "171",
+      "label": "Seize or damage property",
+      "quad": "material conflict",
+      "goldstein": -7.0,
+      "outlets": 3
+    },
+    {
+      "title": "Russia carries out \u2018massive\u2019 strike on Ukraine\u2019s military targets, kills 7\u2026",
+      "source": "Hindustan Times",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Health Minist",
+      "code": "084",
+      "label": "Return or release",
+      "quad": "material cooperation",
+      "goldstein": 7.0,
+      "outlets": 2
+    },
+    {
+      "title": "Why CNews, France\u2019s answer to Fox, should have its licence revoked | Rokhay\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "France",
+      "code": "017",
+      "label": "Engage in symbolic act",
       "quad": "verbal cooperation",
       "goldstein": 0.0,
-      "outlets": 2
+      "outlets": 1
     },
     {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
@@ -56,54 +100,10 @@
       "outlets": 1
     },
     {
-      "title": "Live: Russian missile attack kills 7 in Ukraine as Trump encourages Zelensk\u2026",
+      "title": "\u2018Political warfare\u2019: Inside Russian \u2018hybrid\u2019 attacks in Europe",
       "source": "France24",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Serbia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 1
-    },
-    {
-      "title": "North Korea to revise nuclear posture over threats from South Korea and Jap\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Saudi airstrike kills seven at Yemeni hospital \u2013 Houthis (VIDEO)",
-      "source": "RT",
-      "risk": 10,
-      "dyad": "Saudi Arabia \u2192 Yemen",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Houthis say launched six attacks on Saudi as Riyadh reports intercepting mi\u2026",
-      "source": "Hindustan Times",
-      "risk": 10,
-      "dyad": "Yemen \u2192 Saudi Arabia",
+      "dyad": "Russia",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "10 civilians martyred, 6 terrorists killed as clearance operation launched\u2026",
-      "source": "Dawn",
+      "title": "Hundreds of thousands flee as fighting between Houthis and S Arabia intensi\u2026",
+      "source": "France24",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Yemen",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 1
     }
   ]
