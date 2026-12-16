@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-15 23:37 UTC",
-  "feed_time": "2026-12-15T23:37:22.594873",
-  "total": 851,
-  "coded": 262,
-  "outlets": 62,
+  "updated": "2026-12-16 00:38 UTC",
+  "feed_time": "2026-12-16T00:38:19.181017",
+  "total": 856,
+  "coded": 270,
+  "outlets": 63,
   "quad_hist": {
-    "material conflict": 107,
-    "verbal conflict": 54,
-    "verbal cooperation": 75,
-    "material cooperation": 26
+    "material conflict": 111,
+    "verbal conflict": 57,
+    "verbal cooperation": 79,
+    "material cooperation": 23
   },
   "top_labels": [
     {
@@ -17,11 +17,11 @@
     },
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 24
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 17
+      "n": 18
     },
     {
       "label": "Attack cybernetically",
