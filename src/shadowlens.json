@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16 16:54 UTC",
-  "feed_time": "2026-12-16T16:53:24.717398",
-  "total": 869,
-  "coded": 250,
+  "updated": "2026-12-16 17:55 UTC",
+  "feed_time": "2026-12-16T17:54:30.278179",
+  "total": 867,
+  "coded": 243,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 111,
-    "verbal conflict": 52,
-    "verbal cooperation": 67,
+    "material conflict": 108,
+    "verbal conflict": 54,
+    "verbal cooperation": 61,
     "material cooperation": 20
   },
   "top_labels": [
@@ -17,11 +17,11 @@
     },
     {
       "label": "Consult",
-      "n": 19
+      "n": 16
     },
     {
       "label": "Attack cybernetically",
-      "n": 18
+      "n": 16
     },
     {
       "label": "Threaten",
@@ -34,26 +34,26 @@
   ],
   "ticker": [
     {
-      "title": "2 killed after Israeli artillery shell inadvertently hits UN facility in Sy\u2026",
-      "source": "SCMP",
-      "risk": 10,
-      "dyad": "Israel \u2192 UN",
-      "code": "194",
-      "label": "Fight with artillery and tanks",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 6
-    },
-    {
-      "title": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
-      "source": "DW",
+      "title": "Israel \u2018inadvertently\u2019 kills two UN peacekeepers in strike in southern Syria",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "Israel \u2192 UN",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 9
+    },
+    {
+      "title": "Death toll from Israeli strike on UN peacekeepers rises to three",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 UN",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
     },
     {
       "title": "Israel PM Eisenkot vows crackdown after 'racist' anti-Arab riot",
@@ -78,39 +78,6 @@
       "outlets": 2
     },
     {
-      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "'A hunt against Arabs': Israeli anti-government protesters attack Palestini\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Conjoined twins die in Gaza as Israeli siege blocks medical evacuation",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "124",
-      "label": "Refuse to yield",
-      "quad": "verbal conflict",
-      "goldstein": -4.0,
-      "outlets": 2
-    },
-    {
       "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
       "source": "CNN Top",
       "risk": 10,
@@ -119,6 +86,39 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "IMF says Pakistan stable despite Middle East headwinds, but warns of popula\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Pakistan",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 1
+    },
+    {
+      "title": "EU, India formally sign 'mother of all' trade deals",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Dar departs for Berlin to attend R4, E4 ministerial meetings: FO",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
