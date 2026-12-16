@@ -1,38 +1,60 @@
 {
-  "updated": "2026-12-16 15:53 UTC",
-  "feed_time": "2026-12-16T15:53:24.797862",
-  "total": 873,
-  "coded": 244,
+  "updated": "2026-12-16 16:54 UTC",
+  "feed_time": "2026-12-16T16:53:24.717398",
+  "total": 869,
+  "coded": 250,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 109,
-    "verbal conflict": 49,
-    "verbal cooperation": 64,
-    "material cooperation": 22
+    "material conflict": 111,
+    "verbal conflict": 52,
+    "verbal cooperation": 67,
+    "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 20
+      "n": 22
     },
     {
       "label": "Consult",
-      "n": 16
+      "n": 19
     },
     {
-      "label": "Use conventional military force",
-      "n": 11
+      "label": "Attack cybernetically",
+      "n": 18
     },
     {
       "label": "Threaten",
-      "n": 10
+      "n": 13
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 13
     }
   ],
   "ticker": [
+    {
+      "title": "2 killed after Israeli artillery shell inadvertently hits UN facility in Sy\u2026",
+      "source": "SCMP",
+      "risk": 10,
+      "dyad": "Israel \u2192 UN",
+      "code": "194",
+      "label": "Fight with artillery and tanks",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 6
+    },
+    {
+      "title": "UN peacekeepers from Nepal killed in Israeli strike in Syria",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Israel \u2192 UN",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 5
+    },
     {
       "title": "Israel PM Eisenkot vows crackdown after 'racist' anti-Arab riot",
       "source": "Dawn",
@@ -42,17 +64,6 @@
       "label": "Seize or damage property",
       "quad": "material conflict",
       "goldstein": -7.0,
-      "outlets": 3
-    },
-    {
-      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 3
     },
     {
@@ -67,8 +78,8 @@
       "outlets": 2
     },
     {
-      "title": "Israeli military \u2018inadvertently\u2019 strikes UN facility in southern Syria",
-      "source": "MEE",
+      "title": "India coal mine blast death toll rises to 18, worst possible in two decades",
+      "source": "Dawn",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -108,17 +119,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "Romania on the front line against Russian hybrid warfare",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
