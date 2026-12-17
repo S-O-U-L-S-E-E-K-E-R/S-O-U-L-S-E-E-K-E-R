@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-17 17:12 UTC",
-  "feed_time": "2026-12-17T17:12:30.238237",
-  "total": 868,
-  "coded": 241,
-  "outlets": 66,
+  "updated": "2026-12-17 18:13 UTC",
+  "feed_time": "2026-12-17T18:13:23.313277",
+  "total": 870,
+  "coded": 258,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 102,
-    "verbal conflict": 53,
-    "verbal cooperation": 69,
-    "material cooperation": 17
+    "material conflict": 107,
+    "verbal conflict": 58,
+    "verbal cooperation": 73,
+    "material cooperation": 20
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
-      "n": 19
-    },
-    {
       "label": "Arrest, detain or charge",
-      "n": 17
+      "n": 20
     },
     {
-      "label": "Express intent to cooperate",
-      "n": 14
+      "label": "Use unconventional violence",
+      "n": 18
     },
     {
       "label": "Reject",
-      "n": 14
+      "n": 15
     },
     {
       "label": "Attack cybernetically",
       "n": 12
+    },
+    {
+      "label": "Appeal",
+      "n": 11
     }
   ],
   "ticker": [
@@ -37,11 +37,11 @@
       "title": "US House votes to overturn Trump Epstein veto in extraordinary act of defia\u2026",
       "source": "Dawn",
       "risk": 10,
-      "dyad": "United States",
+      "dyad": "United States \u2192 United States",
       "code": "129",
       "label": "Veto",
       "quad": "verbal conflict",
-      "goldstein": -4.0,
+      "goldstein": -5.0,
       "outlets": 9
     },
     {
@@ -53,17 +53,17 @@
       "label": "Express intent to cooperate",
       "quad": "verbal cooperation",
       "goldstein": 4.0,
-      "outlets": 2
+      "outlets": 5
     },
     {
-      "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
-      "source": "Intercept",
+      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century wa\u2026",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Iran",
-      "code": "013",
-      "label": "Make optimistic comment",
-      "quad": "verbal cooperation",
-      "goldstein": 0.4,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 2
     },
     {
@@ -89,17 +89,6 @@
       "outlets": 1
     },
     {
-      "title": "Russian attack on Ukrainian museum destroys three priceless 18th-century wa\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
       "title": "The west wants to believe Israel\u2019s new prime minister is a moderate. Tell t\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Russian Armed Forces to receive two nuclear submarines, 20 missile carriers\u2026",
+      "source": "TASS",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
