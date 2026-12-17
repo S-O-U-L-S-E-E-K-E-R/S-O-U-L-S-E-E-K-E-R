@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-17 03:02 UTC",
-  "feed_time": "2026-12-17T03:01:26.720638",
-  "total": 873,
-  "coded": 265,
-  "outlets": 69,
+  "updated": "2026-12-17 04:02 UTC",
+  "feed_time": "2026-12-17T04:02:24.605741",
+  "total": 853,
+  "coded": 253,
+  "outlets": 50,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 63,
-    "verbal cooperation": 67,
-    "material cooperation": 22
+    "material conflict": 115,
+    "verbal conflict": 58,
+    "verbal cooperation": 60,
+    "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 29
-    },
-    {
-      "label": "Threaten",
-      "n": 15
-    },
-    {
-      "label": "Appeal",
-      "n": 15
+      "n": 28
     },
     {
       "label": "Attack cybernetically",
       "n": 15
     },
     {
-      "label": "Investigate",
-      "n": 15
+      "label": "Arrest, detain or charge",
+      "n": 14
+    },
+    {
+      "label": "Threaten",
+      "n": 13
+    },
+    {
+      "label": "Appeal",
+      "n": 12
     }
   ],
   "ticker": [
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Sixteen shelling attacks by Ukrainian troops reported in DPR in past day, s\u2026",
+      "title": "Saudi air defenses intercept two Houthi ballistic missiles",
       "source": "TASS",
       "risk": 10,
-      "dyad": "Ukraine",
-      "code": "194",
-      "label": "Fight with artillery and tanks",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
