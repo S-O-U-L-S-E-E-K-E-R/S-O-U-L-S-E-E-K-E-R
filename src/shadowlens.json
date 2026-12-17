@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-17 18:13 UTC",
-  "feed_time": "2026-12-17T18:13:23.313277",
-  "total": 870,
-  "coded": 258,
-  "outlets": 69,
+  "updated": "2026-12-17 19:14 UTC",
+  "feed_time": "2026-12-17T19:14:22.702782",
+  "total": 860,
+  "coded": 253,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 107,
+    "material conflict": 102,
     "verbal conflict": 58,
-    "verbal cooperation": 73,
-    "material cooperation": 20
+    "verbal cooperation": 70,
+    "material cooperation": 23
   },
   "top_labels": [
     {
@@ -21,15 +21,15 @@
     },
     {
       "label": "Reject",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Attack cybernetically",
       "n": 12
     },
     {
-      "label": "Appeal",
-      "n": 11
+      "label": "Consult",
+      "n": 12
     }
   ],
   "ticker": [
@@ -37,12 +37,12 @@
       "title": "US House votes to overturn Trump Epstein veto in extraordinary act of defia\u2026",
       "source": "Dawn",
       "risk": 10,
-      "dyad": "United States \u2192 United States",
+      "dyad": "United States",
       "code": "129",
       "label": "Veto",
       "quad": "verbal conflict",
-      "goldstein": -5.0,
-      "outlets": 9
+      "goldstein": -4.0,
+      "outlets": 6
     },
     {
       "title": "UK PM aims to replace House of Lords with elected Senate as he unveils 10-y\u2026",
@@ -89,6 +89,28 @@
       "outlets": 1
     },
     {
+      "title": "\u2018Life\u2019s victory over death\u2019: the IVF children born after their fathers died\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Neutrality is a cop-out: why 2026 was the year for politically aware pop mu\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
       "title": "The west wants to believe Israel\u2019s new prime minister is a moderate. Tell t\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -97,28 +119,6 @@
       "label": "Appeal",
       "quad": "verbal cooperation",
       "goldstein": 3.0,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "Russian Armed Forces to receive two nuclear submarines, 20 missile carriers\u2026",
-      "source": "TASS",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
