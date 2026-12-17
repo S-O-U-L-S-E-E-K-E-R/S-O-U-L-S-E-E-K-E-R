@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-17 16:12 UTC",
-  "feed_time": "2026-12-17T16:12:30.260391",
-  "total": 869,
-  "coded": 251,
-  "outlets": 65,
+  "updated": "2026-12-17 17:12 UTC",
+  "feed_time": "2026-12-17T17:12:30.238237",
+  "total": 868,
+  "coded": 241,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 108,
-    "verbal conflict": 52,
-    "verbal cooperation": 74,
+    "material conflict": 102,
+    "verbal conflict": 53,
+    "verbal cooperation": 69,
     "material cooperation": 17
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 19
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
+      "n": 17
     },
     {
       "label": "Express intent to cooperate",
-      "n": 15
-    },
-    {
-      "label": "Attack cybernetically",
       "n": 14
     },
     {
-      "label": "Appeal",
-      "n": 13
+      "label": "Reject",
+      "n": 14
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 12
     }
   ],
   "ticker": [
     {
-      "title": "Nepal demands investigation after Israeli attack kills four UN peacekeepers\u2026",
-      "source": "MEE",
+      "title": "US House votes to overturn Trump Epstein veto in extraordinary act of defia\u2026",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "Israel \u2192 UN",
-      "code": "194",
-      "label": "Fight with artillery and tanks",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
+      "dyad": "United States",
+      "code": "129",
+      "label": "Veto",
+      "quad": "verbal conflict",
+      "goldstein": -4.0,
+      "outlets": 9
     },
     {
       "title": "UK PM aims to replace House of Lords with elected Senate as he unveils 10-y\u2026",
