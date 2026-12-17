@@ -1,15 +1,125 @@
 {
-  "updated": "2026-12-17 00:00 UTC",
-  "feed_time": "2026-12-16T23:59:05.913157",
-  "total": 0,
-  "coded": 0,
-  "outlets": 0,
+  "updated": "2026-12-17 03:02 UTC",
+  "feed_time": "2026-12-17T03:01:26.720638",
+  "total": 873,
+  "coded": 265,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 0,
-    "verbal conflict": 0,
-    "verbal cooperation": 0,
-    "material cooperation": 0
+    "material conflict": 113,
+    "verbal conflict": 63,
+    "verbal cooperation": 67,
+    "material cooperation": 22
   },
-  "top_labels": [],
-  "ticker": []
+  "top_labels": [
+    {
+      "label": "Use unconventional violence",
+      "n": 29
+    },
+    {
+      "label": "Threaten",
+      "n": 15
+    },
+    {
+      "label": "Appeal",
+      "n": 15
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 15
+    },
+    {
+      "label": "Investigate",
+      "n": 15
+    }
+  ],
+  "ticker": [
+    {
+      "title": "Israel \u2018inadvertently\u2019 kills four UN peacekeepers in strike in southern Syr\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Israel \u2192 UN",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 9
+    },
+    {
+      "title": "EU, India formally sign 'mother of all' trade deals",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Israel PM Eisenkot vows crackdown after 'racist' anti-Arab riot",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Israel",
+      "code": "171",
+      "label": "Seize or damage property",
+      "quad": "material conflict",
+      "goldstein": -7.0,
+      "outlets": 2
+    },
+    {
+      "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
+      "source": "Intercept",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Ukraine war briefing: US envoys Witkoff and Kushner travel to Belarus to wi\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Prisoner \u2192 Belarus",
+      "code": "042",
+      "label": "Make a visit",
+      "quad": "verbal cooperation",
+      "goldstein": 1.9,
+      "outlets": 1
+    },
+    {
+      "title": "Why CNews, France\u2019s answer to Fox, should have its licence revoked | Rokhay\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "France",
+      "code": "017",
+      "label": "Engage in symbolic act",
+      "quad": "verbal cooperation",
+      "goldstein": 0.0,
+      "outlets": 1
+    },
+    {
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Sixteen shelling attacks by Ukrainian troops reported in DPR in past day, s\u2026",
+      "source": "TASS",
+      "risk": 10,
+      "dyad": "Ukraine",
+      "code": "194",
+      "label": "Fight with artillery and tanks",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
+    }
+  ]
 }
