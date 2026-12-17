@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-17 04:02 UTC",
-  "feed_time": "2026-12-17T04:02:24.605741",
-  "total": 853,
-  "coded": 253,
-  "outlets": 50,
+  "updated": "2026-12-17 05:02 UTC",
+  "feed_time": "2026-12-17T05:02:24.651517",
+  "total": 873,
+  "coded": 247,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 58,
-    "verbal cooperation": 60,
+    "material conflict": 111,
+    "verbal conflict": 55,
+    "verbal cooperation": 61,
     "material cooperation": 20
   },
   "top_labels": [
@@ -16,19 +16,19 @@
       "n": 28
     },
     {
-      "label": "Attack cybernetically",
-      "n": 15
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 14
-    },
-    {
       "label": "Threaten",
       "n": 13
     },
     {
-      "label": "Appeal",
+      "label": "Consult",
+      "n": 13
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 12
+    },
+    {
+      "label": "Attack cybernetically",
       "n": 12
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 9
+      "outlets": 8
     },
     {
       "title": "EU, India formally sign 'mother of all' trade deals",
