@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18 20:38 UTC",
-  "feed_time": "2026-12-18T20:37:25.325230",
-  "total": 877,
-  "coded": 258,
-  "outlets": 64,
+  "updated": "2026-12-18 21:39 UTC",
+  "feed_time": "2026-12-18T21:39:25.717399",
+  "total": 870,
+  "coded": 260,
+  "outlets": 63,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 58,
-    "verbal cooperation": 66,
-    "material cooperation": 21
+    "material conflict": 109,
+    "verbal conflict": 60,
+    "verbal cooperation": 67,
+    "material cooperation": 24
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 32
     },
     {
       "label": "Appeal",
@@ -21,11 +21,11 @@
     },
     {
       "label": "Threaten",
-      "n": 12
+      "n": 13
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 11
+      "label": "Investigate",
+      "n": 13
     },
     {
       "label": "Arrest, detain or charge",
@@ -65,6 +65,17 @@
       "quad": "material conflict",
       "goldstein": -4.0,
       "outlets": 2
+    },
+    {
+      "title": "Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Chad \u2192 Sudan",
+      "code": "070",
+      "label": "Provide aid",
+      "quad": "material cooperation",
+      "goldstein": 7.0,
+      "outlets": 1
     },
     {
       "title": "Protesters rally outside Israeli Embassy in Kathmandu",
@@ -108,17 +119,6 @@
       "label": "Make statement",
       "quad": "verbal cooperation",
       "goldstein": 0.0,
-      "outlets": 1
-    },
-    {
-      "title": "Japan announces record defence spending as it tells citizens to prepare for\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Japan \u2192 Industry",
-      "code": "020",
-      "label": "Appeal",
-      "quad": "verbal cooperation",
-      "goldstein": 3.0,
       "outlets": 1
     }
   ]
