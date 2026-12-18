@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-18 21:39 UTC",
-  "feed_time": "2026-12-18T21:39:25.717399",
-  "total": 870,
-  "coded": 260,
-  "outlets": 63,
+  "updated": "2026-12-18 22:40 UTC",
+  "feed_time": "2026-12-18T22:40:24.712128",
+  "total": 866,
+  "coded": 265,
+  "outlets": 65,
   "quad_hist": {
     "material conflict": 109,
     "verbal conflict": 60,
-    "verbal cooperation": 67,
-    "material cooperation": 24
+    "verbal cooperation": 73,
+    "material cooperation": 23
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 32
+      "n": 33
     },
     {
       "label": "Appeal",
-      "n": 14
+      "n": 15
     },
     {
       "label": "Threaten",
@@ -28,8 +28,8 @@
       "n": 13
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 11
+      "label": "Make a visit",
+      "n": 10
     }
   ],
   "ticker": [
@@ -89,17 +89,6 @@
       "outlets": 1
     },
     {
-      "title": "WHO chief urges end to conflict complicating Congo\u2019s bid to beat Ebola",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "DR Congo \u2192 DR Congo",
-      "code": "042",
-      "label": "Make a visit",
-      "quad": "verbal cooperation",
-      "goldstein": 1.9,
-      "outlets": 1
-    },
-    {
       "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
       "source": "Guardian World",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "Make statement",
       "quad": "verbal cooperation",
       "goldstein": 0.0,
+      "outlets": 1
+    },
+    {
+      "title": "Japan announces record defence spending as it tells citizens to prepare for\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Japan \u2192 Industry",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
       "outlets": 1
     }
   ]
