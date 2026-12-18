@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-18 11:29 UTC",
-  "feed_time": "2026-12-18T11:29:22.712341",
-  "total": 861,
-  "coded": 261,
-  "outlets": 67,
+  "updated": "2026-12-18 12:30 UTC",
+  "feed_time": "2026-12-18T12:30:22.629490",
+  "total": 860,
+  "coded": 255,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 117,
-    "verbal conflict": 61,
+    "material conflict": 110,
+    "verbal conflict": 66,
     "verbal cooperation": 58,
-    "material cooperation": 25
+    "material cooperation": 21
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 34
+      "n": 35
     },
     {
       "label": "Accuse",
-      "n": 14
+      "n": 16
     },
     {
       "label": "Threaten",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 12
+      "n": 11
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 11
+      "label": "Investigate",
+      "n": 10
     }
   ],
   "ticker": [
@@ -38,11 +38,11 @@
       "source": "AlJazeera",
       "risk": 10,
       "dyad": "Ukraine \u2192 Russia",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "code": "192",
+      "label": "Occupy territory",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 6
     },
     {
       "title": "Nepalis demand Israel \u2018answer for the attack\u2019 after UN peacekeepers killed\u2026",
@@ -54,6 +54,28 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 4
+    },
+    {
+      "title": "Trump-led \u2018Board of Peace\u2019 says Egypt to help train Gaza police",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "United States \u2192 Palestine",
+      "code": "057",
+      "label": "Sign formal agreement",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
+      "outlets": 2
+    },
+    {
+      "title": "EU Targets Russian Starlink Rival, Defense Industry in Latest Sanctions Pac\u2026",
+      "source": "Sahel Intel",
+      "risk": 10,
+      "dyad": "EU \u2192 Russia",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
+      "quad": "material conflict",
+      "goldstein": -4.0,
+      "outlets": 2
     },
     {
       "title": "Japan announces record defence spending as it tells citizens to prepare for\u2026",
@@ -78,7 +100,7 @@
       "outlets": 1
     },
     {
-      "title": "Minotaur star Iris Lebedeva: \u2018I was thirsty for my life to change\u2019",
+      "title": "Best movies of 2026 in the US: No 1 \u2013 Minotaur",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
@@ -97,28 +119,6 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Diplomat warns of catastrophic consequences of direct clash between Russia,\u2026",
-      "source": "TASS",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
       "outlets": 1
     }
   ]
