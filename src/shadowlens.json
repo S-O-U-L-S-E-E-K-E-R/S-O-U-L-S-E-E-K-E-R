@@ -1,58 +1,69 @@
 {
-  "updated": "2026-12-18 10:28 UTC",
-  "feed_time": "2026-12-18T10:28:24.654516",
-  "total": 863,
-  "coded": 265,
+  "updated": "2026-12-18 11:29 UTC",
+  "feed_time": "2026-12-18T11:29:22.712341",
+  "total": 861,
+  "coded": 261,
   "outlets": 67,
   "quad_hist": {
     "material conflict": 117,
-    "verbal conflict": 60,
-    "verbal cooperation": 63,
+    "verbal conflict": 61,
+    "verbal cooperation": 58,
     "material cooperation": 25
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
+      "n": 34
     },
     {
       "label": "Accuse",
       "n": 14
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 14
+      "label": "Threaten",
+      "n": 13
     },
     {
-      "label": "Threaten",
+      "label": "Arrest, detain or charge",
       "n": 12
     },
     {
-      "label": "Make a visit",
+      "label": "Demonstrate or rally",
       "n": 11
     }
   ],
   "ticker": [
     {
+      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 5
+    },
+    {
       "title": "Nepalis demand Israel \u2018answer for the attack\u2019 after UN peacekeepers killed\u2026",
       "source": "SCMP",
       "risk": 10,
-      "dyad": "UN \u2192 Israel",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
+      "dyad": "Israel \u2192 UN",
+      "code": "194",
+      "label": "Fight with artillery and tanks",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
     },
     {
       "title": "Japan announces record defence spending as it tells citizens to prepare for\u2026",
       "source": "Guardian World",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Japan \u2192 Industry",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
       "outlets": 1
     },
     {
@@ -100,25 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Three people killed in Ukrainian attack on passenger minibus in Lugansk",
+      "title": "Diplomat warns of catastrophic consequences of direct clash between Russia,\u2026",
       "source": "TASS",
       "risk": 10,
-      "dyad": "Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "North Korea blasts Japan\u2019s \u2018conspiratorial way\u2019 to build nuclear submarines",
-      "source": "SCMP",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 1
     }
   ]
