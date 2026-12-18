@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18 12:30 UTC",
-  "feed_time": "2026-12-18T12:30:22.629490",
-  "total": 860,
-  "coded": 255,
+  "updated": "2026-12-18 13:31 UTC",
+  "feed_time": "2026-12-18T13:31:24.665329",
+  "total": 862,
+  "coded": 254,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 110,
-    "verbal conflict": 66,
-    "verbal cooperation": 58,
-    "material cooperation": 21
+    "material conflict": 106,
+    "verbal conflict": 64,
+    "verbal cooperation": 62,
+    "material cooperation": 22
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 35
+      "n": 34
     },
     {
       "label": "Accuse",
@@ -21,14 +21,14 @@
     },
     {
       "label": "Threaten",
-      "n": 14
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 11
+      "n": 12
     },
     {
       "label": "Investigate",
+      "n": 12
+    },
+    {
+      "label": "Appeal",
       "n": 10
     }
   ],
@@ -45,15 +45,15 @@
       "outlets": 6
     },
     {
-      "title": "Nepalis demand Israel \u2018answer for the attack\u2019 after UN peacekeepers killed\u2026",
-      "source": "SCMP",
+      "title": "EU Targets Russian Starlink Rival, Defense Industry in Latest Sanctions Pac\u2026",
+      "source": "Sahel Intel",
       "risk": 10,
-      "dyad": "Israel \u2192 UN",
-      "code": "194",
-      "label": "Fight with artillery and tanks",
+      "dyad": "EU \u2192 Russia",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
       "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
+      "goldstein": -4.0,
+      "outlets": 3
     },
     {
       "title": "Trump-led \u2018Board of Peace\u2019 says Egypt to help train Gaza police",
@@ -67,14 +67,14 @@
       "outlets": 2
     },
     {
-      "title": "EU Targets Russian Starlink Rival, Defense Industry in Latest Sanctions Pac\u2026",
+      "title": "Israeli Probe Blames Data Error for Shell That Killed UN Peacekeepers",
       "source": "Sahel Intel",
       "risk": 10,
-      "dyad": "EU \u2192 Russia",
-      "code": "163",
-      "label": "Impose embargo, boycott or sa\u2026",
-      "quad": "material conflict",
-      "goldstein": -4.0,
+      "dyad": "Israel \u2192 UN",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 2
     },
     {
