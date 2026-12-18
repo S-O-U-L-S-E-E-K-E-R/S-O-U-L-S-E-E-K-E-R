@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-18 13:31 UTC",
-  "feed_time": "2026-12-18T13:31:24.665329",
-  "total": 862,
-  "coded": 254,
-  "outlets": 68,
+  "updated": "2026-12-18 14:32 UTC",
+  "feed_time": "2026-12-18T14:31:15.688731",
+  "total": 870,
+  "coded": 264,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 106,
-    "verbal conflict": 64,
-    "verbal cooperation": 62,
-    "material cooperation": 22
+    "material conflict": 109,
+    "verbal conflict": 70,
+    "verbal cooperation": 59,
+    "material cooperation": 26
   },
   "top_labels": [
     {
@@ -16,20 +16,20 @@
       "n": 34
     },
     {
-      "label": "Accuse",
-      "n": 16
+      "label": "Threaten",
+      "n": 15
     },
     {
-      "label": "Threaten",
-      "n": 12
+      "label": "Accuse",
+      "n": 15
     },
     {
       "label": "Investigate",
-      "n": 12
+      "n": 13
     },
     {
       "label": "Appeal",
-      "n": 10
+      "n": 12
     }
   ],
   "ticker": [
@@ -67,14 +67,14 @@
       "outlets": 2
     },
     {
-      "title": "Israeli Probe Blames Data Error for Shell That Killed UN Peacekeepers",
-      "source": "Sahel Intel",
+      "title": "Economic war \u2018more dangerous, more complex\u2019 than military conflict amid US\u2026",
+      "source": "Anadolu Agency",
       "risk": 10,
-      "dyad": "Israel \u2192 UN",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
+      "dyad": "United States \u2192 Iran",
+      "code": "163",
+      "label": "Impose embargo, boycott or sa\u2026",
+      "quad": "material conflict",
+      "goldstein": -4.0,
       "outlets": 2
     },
     {
@@ -100,7 +100,7 @@
       "outlets": 1
     },
     {
-      "title": "Best movies of 2026 in the US: No 1 \u2013 Minotaur",
+      "title": "Minotaur star Iris Lebedeva: \u2018I was thirsty for my life to change\u2019",
       "source": "Guardian Top",
       "risk": 10,
       "dyad": "",
