@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-18 22:40 UTC",
-  "feed_time": "2026-12-18T22:40:24.712128",
-  "total": 866,
+  "updated": "2026-12-18 23:41 UTC",
+  "feed_time": "2026-12-18T23:41:22.684481",
+  "total": 868,
   "coded": 265,
-  "outlets": 65,
+  "outlets": 64,
   "quad_hist": {
-    "material conflict": 109,
+    "material conflict": 108,
     "verbal conflict": 60,
     "verbal cooperation": 73,
-    "material cooperation": 23
+    "material cooperation": 24
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
+      "n": 32
     },
     {
       "label": "Appeal",
@@ -21,11 +21,11 @@
     },
     {
       "label": "Threaten",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Investigate",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Make a visit",
