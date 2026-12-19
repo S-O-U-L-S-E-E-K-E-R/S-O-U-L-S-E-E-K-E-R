@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19 08:50 UTC",
-  "feed_time": "2026-12-19T08:49:15.374962",
-  "total": 863,
-  "coded": 252,
-  "outlets": 67,
+  "updated": "2026-12-19 09:51 UTC",
+  "feed_time": "2026-12-19T09:51:22.516588",
+  "total": 867,
+  "coded": 251,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 113,
-    "verbal conflict": 57,
-    "verbal cooperation": 65,
+    "material conflict": 114,
+    "verbal conflict": 58,
+    "verbal cooperation": 62,
     "material cooperation": 17
   },
   "top_labels": [
@@ -16,20 +16,20 @@
       "n": 31
     },
     {
-      "label": "Appeal",
-      "n": 13
-    },
-    {
       "label": "Investigate",
       "n": 13
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Threaten",
       "n": 12
     },
     {
-      "label": "Threaten",
+      "label": "Appeal",
       "n": 11
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 10
     }
   ],
   "ticker": [
@@ -53,17 +53,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Gaza supply curbs persist under new Israeli govt: aid groups",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Palestine \u2192 Israel",
-      "code": "070",
-      "label": "Provide aid",
-      "quad": "material cooperation",
-      "goldstein": 7.0,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "Make statement",
       "quad": "verbal cooperation",
       "goldstein": 0.0,
+      "outlets": 1
+    },
+    {
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
