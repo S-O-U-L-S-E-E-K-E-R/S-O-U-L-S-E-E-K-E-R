@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-19 11:53 UTC",
-  "feed_time": "2026-12-19T11:53:22.514666",
-  "total": 865,
-  "coded": 261,
+  "updated": "2026-12-19 12:54 UTC",
+  "feed_time": "2026-12-19T12:54:22.498312",
+  "total": 860,
+  "coded": 257,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 116,
-    "verbal conflict": 61,
-    "verbal cooperation": 65,
-    "material cooperation": 19
+    "material conflict": 114,
+    "verbal conflict": 60,
+    "verbal cooperation": 63,
+    "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 32
+      "n": 31
     },
     {
       "label": "Investigate",
-      "n": 14
+      "n": 17
     },
     {
       "label": "Threaten",
       "n": 12
     },
     {
-      "label": "Accuse",
+      "label": "Arrest, detain or charge",
       "n": 11
     },
     {
-      "label": "Appeal",
-      "n": 11
+      "label": "Consult",
+      "n": 10
     }
   ],
   "ticker": [
@@ -56,17 +56,6 @@
       "outlets": 3
     },
     {
-      "title": "US approves $6bn in arms sales to Israel",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
-    },
-    {
       "title": "France faces fresh protests amid Christmas shopping rush",
       "source": "Dawn",
       "risk": 10,
@@ -75,6 +64,17 @@
       "label": "Demonstrate or rally",
       "quad": "material conflict",
       "goldstein": -6.5,
+      "outlets": 3
+    },
+    {
+      "title": "US approves $6bn in arms sales to Israel",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 2
     },
     {
@@ -89,14 +89,14 @@
       "outlets": 2
     },
     {
-      "title": "EU Targets Russian Starlink Rival, Defense Industry in Latest Sanctions Pac\u2026",
-      "source": "Sahel Intel",
+      "title": "Trump pushes through $7bn Israel arms package despite Democratic opposition",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "EU \u2192 Russia",
-      "code": "163",
-      "label": "Impose embargo, boycott or sa\u2026",
-      "quad": "material conflict",
-      "goldstein": -4.0,
+      "dyad": "United States \u2192 Israel",
+      "code": "072",
+      "label": "Provide military aid",
+      "quad": "material cooperation",
+      "goldstein": 7.0,
       "outlets": 2
     },
     {
@@ -111,15 +111,15 @@
       "outlets": 2
     },
     {
-      "title": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp",
-      "source": "MEE",
+      "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "Palestine \u2192 Israel",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
+      "dyad": "Peru",
+      "code": "042",
+      "label": "Make a visit",
+      "quad": "verbal cooperation",
+      "goldstein": 1.9,
+      "outlets": 1
     }
   ]
 }
