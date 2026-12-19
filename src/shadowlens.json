@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-19 17:59 UTC",
-  "feed_time": "2026-12-19T17:59:22.536444",
-  "total": 854,
-  "coded": 253,
-  "outlets": 66,
+  "updated": "2026-12-19 19:00 UTC",
+  "feed_time": "2026-12-19T19:00:22.679548",
+  "total": 856,
+  "coded": 255,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 119,
-    "verbal conflict": 64,
+    "material conflict": 116,
+    "verbal conflict": 69,
     "verbal cooperation": 51,
     "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 33
     },
     {
       "label": "Investigate",
-      "n": 16
+      "n": 18
     },
     {
       "label": "Threaten",
       "n": 12
     },
     {
-      "label": "Consult",
-      "n": 11
+      "label": "Mobilize armed forces",
+      "n": 10
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Consult",
       "n": 10
     }
   ],
@@ -45,6 +45,17 @@
       "outlets": 7
     },
     {
+      "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
       "title": "US approves $6bn in arms sales to Israel",
       "source": "Dawn",
       "risk": 10,
@@ -56,28 +67,6 @@
       "outlets": 3
     },
     {
-      "title": "France faces fresh protests amid Christmas shopping rush",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "France",
-      "code": "141",
-      "label": "Demonstrate or rally",
-      "quad": "material conflict",
-      "goldstein": -6.5,
-      "outlets": 3
-    },
-    {
-      "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they'\u2026",
       "source": "Dawn",
       "risk": 10,
@@ -86,6 +75,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "France faces fresh protests amid Christmas shopping rush",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "France",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "material conflict",
+      "goldstein": -6.5,
       "outlets": 2
     },
     {
