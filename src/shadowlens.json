@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-19 10:52 UTC",
-  "feed_time": "2026-12-19T10:52:22.533422",
-  "total": 868,
-  "coded": 254,
+  "updated": "2026-12-19 11:53 UTC",
+  "feed_time": "2026-12-19T11:53:22.514666",
+  "total": 865,
+  "coded": 261,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 114,
-    "verbal conflict": 59,
-    "verbal cooperation": 62,
+    "material conflict": 116,
+    "verbal conflict": 61,
+    "verbal cooperation": 65,
     "material cooperation": 19
   },
   "top_labels": [
@@ -24,15 +24,26 @@
       "n": 12
     },
     {
-      "label": "Appeal",
-      "n": 12
+      "label": "Accuse",
+      "n": 11
     },
     {
-      "label": "Demonstrate or rally",
-      "n": 9
+      "label": "Appeal",
+      "n": 11
     }
   ],
   "ticker": [
+    {
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 10
+    },
     {
       "title": "Trump threatens to pull troops from South Korea, presses Seoul on trade gap",
       "source": "Dawn",
@@ -89,6 +100,17 @@
       "outlets": 2
     },
     {
+      "title": "Israel kills several members of Gaza family in strike: hospital",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Palestine",
+      "code": "045",
+      "label": "Mediate",
+      "quad": "verbal cooperation",
+      "goldstein": 5.0,
+      "outlets": 2
+    },
+    {
       "title": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp",
       "source": "MEE",
       "risk": 10,
@@ -98,28 +120,6 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 2
-    },
-    {
-      "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Peru",
-      "code": "042",
-      "label": "Make a visit",
-      "quad": "verbal cooperation",
-      "goldstein": 1.9,
-      "outlets": 1
-    },
-    {
-      "title": "Guardian publishes US government records on RFK Jr\u2019s trip to Samoa",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Representatives \u2192 United Stat\u2026",
-      "code": "010",
-      "label": "Make statement",
-      "quad": "verbal cooperation",
-      "goldstein": 0.0,
-      "outlets": 1
     }
   ]
 }
