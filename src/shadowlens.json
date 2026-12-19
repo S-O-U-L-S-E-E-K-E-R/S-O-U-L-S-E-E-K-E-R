@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-19 09:51 UTC",
-  "feed_time": "2026-12-19T09:51:22.516588",
-  "total": 867,
-  "coded": 251,
-  "outlets": 68,
+  "updated": "2026-12-19 10:52 UTC",
+  "feed_time": "2026-12-19T10:52:22.533422",
+  "total": 868,
+  "coded": 254,
+  "outlets": 67,
   "quad_hist": {
     "material conflict": 114,
-    "verbal conflict": 58,
+    "verbal conflict": 59,
     "verbal cooperation": 62,
-    "material cooperation": 17
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 32
     },
     {
       "label": "Investigate",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Threaten",
@@ -25,11 +25,11 @@
     },
     {
       "label": "Appeal",
-      "n": 11
+      "n": 12
     },
     {
       "label": "Demonstrate or rally",
-      "n": 10
+      "n": 9
     }
   ],
   "ticker": [
@@ -53,6 +53,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "France faces fresh protests amid Christmas shopping rush",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "France",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "material conflict",
+      "goldstein": -6.5,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "Make statement",
       "quad": "verbal cooperation",
       "goldstein": 0.0,
-      "outlets": 1
-    },
-    {
-      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
