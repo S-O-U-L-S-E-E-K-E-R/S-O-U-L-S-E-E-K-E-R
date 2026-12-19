@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-19 00:42 UTC",
-  "feed_time": "2026-12-19T00:42:22.686721",
-  "total": 868,
-  "coded": 260,
-  "outlets": 64,
+  "updated": "2026-12-19 02:44 UTC",
+  "feed_time": "2026-12-19T02:43:15.373973",
+  "total": 865,
+  "coded": 258,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 107,
-    "verbal conflict": 59,
-    "verbal cooperation": 72,
-    "material cooperation": 22
+    "material conflict": 115,
+    "verbal conflict": 53,
+    "verbal cooperation": 71,
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 29
+      "n": 31
     },
     {
       "label": "Appeal",
-      "n": 16
+      "n": 15
     },
     {
       "label": "Threaten",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Investigate",
-      "n": 14
+      "n": 13
     },
     {
-      "label": "Make a visit",
-      "n": 10
+      "label": "Arrest, detain or charge",
+      "n": 12
     }
   ],
   "ticker": [
@@ -67,17 +67,6 @@
       "outlets": 1
     },
     {
-      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Israel",
-      "code": "141",
-      "label": "Demonstrate or rally",
-      "quad": "material conflict",
-      "goldstein": -6.5,
-      "outlets": 1
-    },
-    {
       "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
       "source": "Guardian World",
       "risk": 10,
@@ -100,19 +89,30 @@
       "outlets": 1
     },
     {
-      "title": "Japan announces record defence spending as it tells citizens to prepare for\u2026",
-      "source": "Guardian World",
+      "title": "Minotaur star Iris Lebedeva: \u2018I was thirsty for my life to change\u2019",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Japan \u2192 Industry",
-      "code": "020",
-      "label": "Appeal",
-      "quad": "verbal cooperation",
-      "goldstein": 3.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     },
     {
-      "title": "Minotaur star Iris Lebedeva: \u2018I was thirsty for my life to change\u2019",
-      "source": "Guardian Top",
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Japan embarks on largest postwar military buildup",
+      "source": "DW",
       "risk": 10,
       "dyad": "",
       "code": null,
