@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-19 16:58 UTC",
-  "feed_time": "2026-12-19T16:58:24.839323",
-  "total": 857,
-  "coded": 258,
-  "outlets": 67,
+  "updated": "2026-12-19 17:59 UTC",
+  "feed_time": "2026-12-19T17:59:22.536444",
+  "total": 854,
+  "coded": 253,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 118,
-    "verbal conflict": 69,
-    "verbal cooperation": 54,
-    "material cooperation": 17
+    "material conflict": 119,
+    "verbal conflict": 64,
+    "verbal cooperation": 51,
+    "material cooperation": 19
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
+      "n": 31
     },
     {
       "label": "Investigate",
-      "n": 18
+      "n": 16
     },
     {
       "label": "Threaten",
@@ -25,11 +25,11 @@
     },
     {
       "label": "Consult",
-      "n": 10
+      "n": 11
     },
     {
       "label": "Employ aerial weapons",
-      "n": 9
+      "n": 10
     }
   ],
   "ticker": [
@@ -43,17 +43,6 @@
       "quad": null,
       "goldstein": null,
       "outlets": 7
-    },
-    {
-      "title": "Romanian president blames Russia for drone strikes on ships in the Black Sea",
-      "source": "Jerusalem Post",
-      "risk": 10,
-      "dyad": "Romania \u2192 Russia",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 4
     },
     {
       "title": "US approves $6bn in arms sales to Israel",
@@ -89,17 +78,6 @@
       "outlets": 2
     },
     {
-      "title": "Trump threatens to pull troops from South Korea, presses Seoul on trade gap",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "United States \u2192 South Korea",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 2
-    },
-    {
       "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they'\u2026",
       "source": "Dawn",
       "risk": 10,
@@ -120,6 +98,28 @@
       "quad": null,
       "goldstein": null,
       "outlets": 2
+    },
+    {
+      "title": "Israel kills several members of Gaza family in strike: hospital",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Israel",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Israel \u2192 Lebanon",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
     }
   ]
 }
