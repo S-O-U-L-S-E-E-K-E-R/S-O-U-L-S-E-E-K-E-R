@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-19 13:55 UTC",
-  "feed_time": "2026-12-19T13:55:15.257370",
-  "total": 863,
-  "coded": 262,
-  "outlets": 67,
+  "updated": "2026-12-19 14:56 UTC",
+  "feed_time": "2026-12-19T14:55:15.217806",
+  "total": 841,
+  "coded": 249,
+  "outlets": 64,
   "quad_hist": {
-    "material conflict": 117,
+    "material conflict": 110,
     "verbal conflict": 64,
-    "verbal cooperation": 64,
+    "verbal cooperation": 58,
     "material cooperation": 17
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
+      "n": 30
     },
     {
       "label": "Investigate",
@@ -28,8 +28,8 @@
       "n": 11
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 11
+      "label": "Accuse",
+      "n": 10
     }
   ],
   "ticker": [
@@ -42,18 +42,7 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 9
-    },
-    {
-      "title": "Trump threatens to pull troops from South Korea, presses Seoul on trade gap",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "United States \u2192 South Korea",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 3
+      "outlets": 7
     },
     {
       "title": "France faces fresh protests amid Christmas shopping rush",
@@ -78,6 +67,17 @@
       "outlets": 2
     },
     {
+      "title": "Trump threatens to pull troops from South Korea, presses Seoul on trade gap",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "United States \u2192 South Korea",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 2
+    },
+    {
       "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
       "source": "Intercept",
       "risk": 10,
@@ -86,17 +86,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Trump pushes through $7bn Israel arms package despite Democratic opposition",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "United States \u2192 Israel",
-      "code": "072",
-      "label": "Provide military aid",
-      "quad": "material cooperation",
-      "goldstein": 7.0,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "Make a visit",
       "quad": "verbal cooperation",
       "goldstein": 1.9,
+      "outlets": 1
+    },
+    {
+      "title": "Guardian publishes US government records on RFK Jr\u2019s trip to Samoa",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Representatives \u2192 United Stat\u2026",
+      "code": "010",
+      "label": "Make statement",
+      "quad": "verbal cooperation",
+      "goldstein": 0.0,
       "outlets": 1
     }
   ]
