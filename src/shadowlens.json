@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-20 04:09 UTC",
-  "feed_time": "2026-12-20T04:08:24.918045",
-  "total": 861,
-  "coded": 256,
-  "outlets": 66,
+  "updated": "2026-12-20 05:10 UTC",
+  "feed_time": "2026-12-20T05:10:22.977212",
+  "total": 847,
+  "coded": 254,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 135,
-    "verbal conflict": 65,
-    "verbal cooperation": 45,
+    "material conflict": 130,
+    "verbal conflict": 67,
+    "verbal cooperation": 46,
     "material cooperation": 11
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 36
+      "n": 34
     },
     {
       "label": "Demonstrate or rally",
-      "n": 23
+      "n": 24
     },
     {
       "label": "Investigate",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Threaten",
-      "n": 11
+      "n": 12
     },
     {
-      "label": "Attack cybernetically",
-      "n": 11
+      "label": "Demand",
+      "n": 10
     }
   ],
   "ticker": [
@@ -56,6 +56,17 @@
       "outlets": 3
     },
     {
+      "title": "Jordan executes October church attack perpetrators",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Jordan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
+    {
       "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian\u2026",
       "source": "France24",
       "risk": 10,
@@ -67,17 +78,6 @@
       "outlets": 2
     },
     {
-      "title": "Cuban President warns of \u2018hell on Earth\u2019 for invaders amid reports of US pl\u2026",
-      "source": "Hindustan Times",
-      "risk": 10,
-      "dyad": "Cuba \u2192 United States",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 2
-    },
-    {
       "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
       "source": "Intercept",
       "risk": 10,
@@ -86,17 +86,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Jordan executes October church attack perpetrators",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Jordan",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 2
     },
     {
@@ -112,6 +101,17 @@
     },
     {
       "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Guardian publishes US government records on RFK Jr\u2019s trip to Samoa",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "",
