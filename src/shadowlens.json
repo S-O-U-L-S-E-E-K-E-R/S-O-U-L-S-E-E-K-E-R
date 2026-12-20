@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-20 18:23 UTC",
-  "feed_time": "2026-12-20T18:23:23.738364",
-  "total": 859,
-  "coded": 252,
-  "outlets": 66,
+  "updated": "2026-12-20 19:24 UTC",
+  "feed_time": "2026-12-20T19:24:22.543347",
+  "total": 857,
+  "coded": 251,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 135,
+    "material conflict": 133,
     "verbal conflict": 59,
-    "verbal cooperation": 39,
+    "verbal cooperation": 40,
     "material cooperation": 19
   },
   "top_labels": [
@@ -17,19 +17,19 @@
     },
     {
       "label": "Demonstrate or rally",
-      "n": 20
+      "n": 21
     },
     {
       "label": "Threaten",
-      "n": 13
-    },
-    {
-      "label": "Reject",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Use conventional military force",
       "n": 13
+    },
+    {
+      "label": "Reject",
+      "n": 12
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Demonstrate or rally",
       "quad": "material conflict",
       "goldstein": -6.5,
-      "outlets": 6
+      "outlets": 7
     },
     {
       "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi\u2026",
@@ -53,17 +53,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Iran",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 2
     },
     {
@@ -111,14 +100,25 @@
       "outlets": 2
     },
     {
-      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
-      "source": "AlJazeera",
+      "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "Sudan",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Guardian publishes US government records on RFK Jr\u2019s trip to Samoa",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
