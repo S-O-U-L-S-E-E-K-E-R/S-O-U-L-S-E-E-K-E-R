@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-20 08:13 UTC",
-  "feed_time": "2026-12-20T08:13:23.492935",
-  "total": 870,
-  "coded": 258,
+  "updated": "2026-12-20 09:14 UTC",
+  "feed_time": "2026-12-20T09:14:15.119906",
+  "total": 867,
+  "coded": 259,
   "outlets": 66,
   "quad_hist": {
     "material conflict": 133,
     "verbal conflict": 64,
     "verbal cooperation": 48,
-    "material cooperation": 13
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
+      "n": 31
     },
     {
       "label": "Demonstrate or rally",
-      "n": 26
+      "n": 27
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 14
     },
     {
       "label": "Threaten",
       "n": 13
     },
     {
-      "label": "Attack cybernetically",
-      "n": 13
-    },
-    {
-      "label": "Arrest, detain or charge",
+      "label": "Investigate",
       "n": 13
     }
   ],
@@ -56,14 +56,14 @@
       "outlets": 2
     },
     {
-      "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
+      "title": "29 Israeli cops wounded as protests against new govt turn violent",
       "source": "Dawn",
       "risk": 10,
-      "dyad": "",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
+      "dyad": "Israel",
+      "code": "141",
+      "label": "Demonstrate or rally",
       "quad": "material conflict",
-      "goldstein": -10.0,
+      "goldstein": -6.5,
       "outlets": 2
     },
     {
