@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-20 17:22 UTC",
-  "feed_time": "2026-12-20T17:22:22.626239",
-  "total": 854,
-  "coded": 247,
-  "outlets": 65,
+  "updated": "2026-12-20 18:23 UTC",
+  "feed_time": "2026-12-20T18:23:23.738364",
+  "total": 859,
+  "coded": 252,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 131,
+    "material conflict": 135,
     "verbal conflict": 59,
-    "verbal cooperation": 36,
-    "material cooperation": 21
+    "verbal cooperation": 39,
+    "material cooperation": 19
   },
   "top_labels": [
     {
@@ -17,18 +17,18 @@
     },
     {
       "label": "Demonstrate or rally",
-      "n": 21
+      "n": 20
     },
     {
       "label": "Threaten",
-      "n": 14
-    },
-    {
-      "label": "Attack cybernetically",
       "n": 13
     },
     {
-      "label": "Investigate",
+      "label": "Reject",
+      "n": 13
+    },
+    {
+      "label": "Use conventional military force",
       "n": 13
     }
   ],
