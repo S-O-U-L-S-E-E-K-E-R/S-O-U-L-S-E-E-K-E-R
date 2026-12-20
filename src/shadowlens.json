@@ -1,27 +1,23 @@
 {
-  "updated": "2026-12-20 13:18 UTC",
-  "feed_time": "2026-12-20T13:18:22.511056",
-  "total": 868,
-  "coded": 247,
+  "updated": "2026-12-20 14:19 UTC",
+  "feed_time": "2026-12-20T14:19:22.486330",
+  "total": 865,
+  "coded": 249,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 134,
-    "verbal conflict": 59,
-    "verbal cooperation": 41,
-    "material cooperation": 13
+    "material conflict": 136,
+    "verbal conflict": 55,
+    "verbal cooperation": 42,
+    "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
+      "n": 33
     },
     {
       "label": "Demonstrate or rally",
-      "n": 25
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 14
+      "n": 24
     },
     {
       "label": "Investigate",
@@ -29,6 +25,10 @@
     },
     {
       "label": "Attack cybernetically",
+      "n": 13
+    },
+    {
+      "label": "Arrest, detain or charge",
       "n": 13
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Demonstrate or rally",
       "quad": "material conflict",
       "goldstein": -6.5,
-      "outlets": 6
+      "outlets": 7
     },
     {
       "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
@@ -89,6 +89,17 @@
       "outlets": 2
     },
     {
+      "title": "Iranian media alleges assassination after 'senior expert' killed in car bla\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "Iran",
+      "code": "186",
+      "label": "Assassinate",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
       "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
       "source": "Intercept",
       "risk": 10,
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
