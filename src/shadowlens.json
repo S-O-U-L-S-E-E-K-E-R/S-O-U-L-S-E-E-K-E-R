@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-19 23:04 UTC",
-  "feed_time": "2026-12-19T23:04:23.541823",
-  "total": 860,
-  "coded": 265,
-  "outlets": 67,
+  "updated": "2026-12-20 00:05 UTC",
+  "feed_time": "2026-12-20T00:05:22.519034",
+  "total": 855,
+  "coded": 262,
+  "outlets": 66,
   "quad_hist": {
     "material conflict": 129,
-    "verbal conflict": 67,
+    "verbal conflict": 64,
     "verbal cooperation": 52,
     "material cooperation": 17
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
+      "n": 34
     },
     {
       "label": "Demonstrate or rally",
-      "n": 17
+      "n": 19
     },
     {
       "label": "Investigate",
-      "n": 16
+      "n": 15
     },
     {
       "label": "Consult",
       "n": 12
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 11
+      "label": "Arrest, detain or charge",
+      "n": 12
     }
   ],
   "ticker": [
@@ -111,15 +111,15 @@
       "outlets": 2
     },
     {
-      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
-      "source": "AlJazeera",
+      "title": "Israeli far-right protests turn violent as Netanyahu vows to bring down Eis\u2026",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "Israel \u2192 Lebanon",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
+      "dyad": "Israel \u2192 Israel",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "verbal conflict",
+      "goldstein": -6.5,
+      "outlets": 2
     }
   ]
 }
