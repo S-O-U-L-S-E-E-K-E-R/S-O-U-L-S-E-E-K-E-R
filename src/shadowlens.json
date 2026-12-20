@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-20 16:21 UTC",
-  "feed_time": "2026-12-20T16:20:15.422699",
-  "total": 862,
-  "coded": 248,
-  "outlets": 64,
+  "updated": "2026-12-20 17:22 UTC",
+  "feed_time": "2026-12-20T17:22:22.626239",
+  "total": 854,
+  "coded": 247,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 132,
-    "verbal conflict": 60,
-    "verbal cooperation": 37,
-    "material cooperation": 19
+    "material conflict": 131,
+    "verbal conflict": 59,
+    "verbal cooperation": 36,
+    "material cooperation": 21
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 35
+      "n": 37
     },
     {
       "label": "Demonstrate or rally",
-      "n": 22
-    },
-    {
-      "label": "Investigate",
-      "n": 15
+      "n": 21
     },
     {
       "label": "Threaten",
+      "n": 14
+    },
+    {
+      "label": "Attack cybernetically",
       "n": 13
     },
     {
-      "label": "Arrest, detain or charge",
+      "label": "Investigate",
       "n": 13
     }
   ],
@@ -42,29 +42,7 @@
       "label": "Demonstrate or rally",
       "quad": "material conflict",
       "goldstein": -6.5,
-      "outlets": 7
-    },
-    {
-      "title": "Bangladesh deploys thousands of security personnel after 8 killed in clashe\u2026",
-      "source": "Hindustan Times",
-      "risk": 10,
-      "dyad": "",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 3
-    },
-    {
-      "title": "Iranian media alleges assassination after 'senior expert' killed in car bla\u2026",
-      "source": "Jerusalem Post",
-      "risk": 10,
-      "dyad": "Iran",
-      "code": "186",
-      "label": "Assassinate",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
+      "outlets": 6
     },
     {
       "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi\u2026",
@@ -78,6 +56,28 @@
       "outlets": 2
     },
     {
+      "title": "4 Pakistanis killed, 2 injured in attack in Iran's Sistan-Baluchestan: FO",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Iran",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Bangladesh deploys security personnel after 8 killed in clashes between Has\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 2
+    },
+    {
       "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrant\u2026",
       "source": "Dawn",
       "risk": 10,
@@ -86,6 +86,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Iranian media alleges assassination after 'senior expert' killed in car bla\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "Iran",
+      "code": "186",
+      "label": "Assassinate",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
