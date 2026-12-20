@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-20 21:26 UTC",
-  "feed_time": "2026-12-20T21:26:16.399078",
-  "total": 859,
-  "coded": 259,
+  "updated": "2026-12-20 22:27 UTC",
+  "feed_time": "2026-12-20T22:26:15.447486",
+  "total": 846,
+  "coded": 257,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 130,
-    "verbal conflict": 67,
+    "material conflict": 128,
+    "verbal conflict": 66,
     "verbal cooperation": 41,
-    "material cooperation": 21
+    "material cooperation": 22
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 35
+      "n": 36
     },
     {
       "label": "Demonstrate or rally",
-      "n": 20
+      "n": 21
     },
     {
       "label": "Threaten",
       "n": 17
     },
     {
-      "label": "Investigate",
-      "n": 12
+      "label": "Arrest, detain or charge",
+      "n": 13
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 12
+      "label": "Reject",
+      "n": 11
     }
   ],
   "ticker": [
@@ -43,6 +43,17 @@
       "quad": "material conflict",
       "goldstein": -6.5,
       "outlets": 6
+    },
+    {
+      "title": "Mystery blast kills Iranian technology expert near Tehran, state media call\u2026",
+      "source": "Hindustan Times",
+      "risk": 10,
+      "dyad": "Iran",
+      "code": "183",
+      "label": "Conduct bombing",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
     },
     {
       "title": "Russia kills 4 in Ukraine as Kyiv attacks Crimea\u2019s Kerch Bridge with drones\u2026",
@@ -75,17 +86,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Iranian media alleges assassination after 'senior expert' killed in car bla\u2026",
-      "source": "Jerusalem Post",
-      "risk": 10,
-      "dyad": "Iran",
-      "code": "186",
-      "label": "Assassinate",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 2
     },
     {
