@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-20 15:20 UTC",
-  "feed_time": "2026-12-20T15:20:15.358833",
-  "total": 864,
-  "coded": 249,
+  "updated": "2026-12-20 16:21 UTC",
+  "feed_time": "2026-12-20T16:20:15.422699",
+  "total": 862,
+  "coded": 248,
   "outlets": 64,
   "quad_hist": {
-    "material conflict": 138,
-    "verbal conflict": 54,
-    "verbal cooperation": 42,
-    "material cooperation": 15
+    "material conflict": 132,
+    "verbal conflict": 60,
+    "verbal cooperation": 37,
+    "material cooperation": 19
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Demonstrate or rally",
-      "n": 25
+      "n": 22
     },
     {
       "label": "Investigate",
-      "n": 14
+      "n": 15
+    },
+    {
+      "label": "Threaten",
+      "n": 13
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 14
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 12
+      "n": 13
     }
   ],
   "ticker": [
