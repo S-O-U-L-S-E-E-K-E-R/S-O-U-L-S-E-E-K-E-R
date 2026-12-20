@@ -1,23 +1,27 @@
 {
-  "updated": "2026-12-20 12:17 UTC",
-  "feed_time": "2026-12-20T12:17:22.623480",
-  "total": 864,
-  "coded": 252,
-  "outlets": 66,
+  "updated": "2026-12-20 13:18 UTC",
+  "feed_time": "2026-12-20T13:18:22.511056",
+  "total": 868,
+  "coded": 247,
+  "outlets": 65,
   "quad_hist": {
     "material conflict": 134,
-    "verbal conflict": 57,
-    "verbal cooperation": 46,
-    "material cooperation": 15
+    "verbal conflict": 59,
+    "verbal cooperation": 41,
+    "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 30
     },
     {
       "label": "Demonstrate or rally",
-      "n": 28
+      "n": 25
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 14
     },
     {
       "label": "Investigate",
@@ -26,13 +30,31 @@
     {
       "label": "Attack cybernetically",
       "n": 13
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 13
     }
   ],
   "ticker": [
+    {
+      "title": "Israel's new PM vows no 'surrender' after violent anti-government protests",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "Israel",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "material conflict",
+      "goldstein": -6.5,
+      "outlets": 6
+    },
+    {
+      "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
     {
       "title": "Bangladesh deploys thousands of security personnel after 8 killed in clashe\u2026",
       "source": "Hindustan Times",
@@ -43,17 +65,6 @@
       "quad": "material conflict",
       "goldstein": -7.2,
       "outlets": 3
-    },
-    {
-      "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 2
     },
     {
       "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi\u2026",
@@ -89,6 +100,17 @@
       "outlets": 2
     },
     {
+      "title": "Drone attack in Sudan kills 13 civilians, rights group says",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Sudan",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
       "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
       "source": "Guardian World",
       "risk": 10,
@@ -97,28 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Guardian publishes US government records on RFK Jr\u2019s trip to Samoa",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
