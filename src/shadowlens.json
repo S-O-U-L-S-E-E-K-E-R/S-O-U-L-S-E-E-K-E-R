@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-20 14:19 UTC",
-  "feed_time": "2026-12-20T14:19:22.486330",
-  "total": 865,
+  "updated": "2026-12-20 15:20 UTC",
+  "feed_time": "2026-12-20T15:20:15.358833",
+  "total": 864,
   "coded": 249,
-  "outlets": 65,
+  "outlets": 64,
   "quad_hist": {
-    "material conflict": 136,
-    "verbal conflict": 55,
+    "material conflict": 138,
+    "verbal conflict": 54,
     "verbal cooperation": 42,
-    "material cooperation": 16
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 33
+      "n": 35
     },
     {
       "label": "Demonstrate or rally",
-      "n": 24
+      "n": 25
     },
     {
       "label": "Investigate",
       "n": 14
     },
     {
-      "label": "Attack cybernetically",
-      "n": 13
+      "label": "Arrest, detain or charge",
+      "n": 14
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 13
+      "label": "Attack cybernetically",
+      "n": 12
     }
   ],
   "ticker": [
@@ -45,17 +45,6 @@
       "outlets": 7
     },
     {
-      "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
       "title": "Bangladesh deploys thousands of security personnel after 8 killed in clashe\u2026",
       "source": "Hindustan Times",
       "risk": 10,
@@ -64,6 +53,17 @@
       "label": "Mobilize armed forces",
       "quad": "material conflict",
       "goldstein": -7.2,
+      "outlets": 3
+    },
+    {
+      "title": "Iranian media alleges assassination after 'senior expert' killed in car bla\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "Iran",
+      "code": "186",
+      "label": "Assassinate",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 3
     },
     {
@@ -89,17 +89,6 @@
       "outlets": 2
     },
     {
-      "title": "Iranian media alleges assassination after 'senior expert' killed in car bla\u2026",
-      "source": "Jerusalem Post",
-      "risk": 10,
-      "dyad": "Iran",
-      "code": "186",
-      "label": "Assassinate",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
       "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
       "source": "Intercept",
       "risk": 10,
@@ -119,6 +108,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
