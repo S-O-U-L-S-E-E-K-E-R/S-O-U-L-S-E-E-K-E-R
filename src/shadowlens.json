@@ -1,23 +1,27 @@
 {
-  "updated": "2026-12-20 11:16 UTC",
-  "feed_time": "2026-12-20T11:16:23.318301",
-  "total": 833,
-  "coded": 241,
-  "outlets": 64,
+  "updated": "2026-12-20 12:17 UTC",
+  "feed_time": "2026-12-20T12:17:22.623480",
+  "total": 864,
+  "coded": 252,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 121,
-    "verbal conflict": 60,
-    "verbal cooperation": 47,
-    "material cooperation": 13
+    "material conflict": 134,
+    "verbal conflict": 57,
+    "verbal cooperation": 46,
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 31
     },
     {
       "label": "Demonstrate or rally",
-      "n": 25
+      "n": 28
+    },
+    {
+      "label": "Investigate",
+      "n": 14
     },
     {
       "label": "Attack cybernetically",
@@ -26,10 +30,6 @@
     {
       "label": "Arrest, detain or charge",
       "n": 13
-    },
-    {
-      "label": "Accuse",
-      "n": 12
     }
   ],
   "ticker": [
@@ -47,6 +47,28 @@
     {
       "title": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
       "source": "France24",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Houthis launched drone attack on Khazeen gas company in Jeddah, says Saudi\u2026",
+      "source": "Hindustan Times",
+      "risk": 10,
+      "dyad": "Yemen \u2192 Saudi Arabia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrant\u2026",
+      "source": "Dawn",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -93,28 +115,6 @@
       "source": "CNN Top",
       "risk": 10,
       "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
-      "outlets": 1
-    },
-    {
-      "title": "Sudan war still world's largest humanitarian crisis",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "Bangladesh deploys thousands of security personnel after protest deaths",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "",
       "code": "154",
       "label": "Mobilize armed forces",
       "quad": "material conflict",
