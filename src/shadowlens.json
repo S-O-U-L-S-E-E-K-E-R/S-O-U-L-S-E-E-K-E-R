@@ -1,15 +1,125 @@
 {
-  "updated": "2026-12-20 03:08 UTC",
-  "feed_time": "2026-12-20T03:07:49.895742",
-  "total": 0,
-  "coded": 0,
-  "outlets": 0,
+  "updated": "2026-12-20 04:09 UTC",
+  "feed_time": "2026-12-20T04:08:24.918045",
+  "total": 861,
+  "coded": 256,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 0,
-    "verbal conflict": 0,
-    "verbal cooperation": 0,
-    "material cooperation": 0
+    "material conflict": 135,
+    "verbal conflict": 65,
+    "verbal cooperation": 45,
+    "material cooperation": 11
   },
-  "top_labels": [],
-  "ticker": []
+  "top_labels": [
+    {
+      "label": "Use unconventional violence",
+      "n": 36
+    },
+    {
+      "label": "Demonstrate or rally",
+      "n": 23
+    },
+    {
+      "label": "Investigate",
+      "n": 15
+    },
+    {
+      "label": "Threaten",
+      "n": 11
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 11
+    }
+  ],
+  "ticker": [
+    {
+      "title": "Israeli far-right protests turn violent as Netanyahu vows to bring down Eis\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Israel \u2192 Israel",
+      "code": "141",
+      "label": "Demonstrate or rally",
+      "quad": "verbal conflict",
+      "goldstein": -6.5,
+      "outlets": 5
+    },
+    {
+      "title": "Clashes between ex-PM Sheikh Hasina supporters, police kill 4 in Bangladesh",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian\u2026",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "EU \u2192 Russia",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 2
+    },
+    {
+      "title": "Cuban President warns of \u2018hell on Earth\u2019 for invaders amid reports of US pl\u2026",
+      "source": "Hindustan Times",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 2
+    },
+    {
+      "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
+      "source": "Intercept",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "Jordan executes October church attack perpetrators",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "Jordan",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Iran war live: Tehran warns US of \u2018greater\u2019 risks if fighting resumes",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 1
+    },
+    {
+      "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    }
+  ]
 }
