@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-21 07:36 UTC",
-  "feed_time": "2026-12-21T07:36:22.511408",
-  "total": 864,
-  "coded": 263,
-  "outlets": 67,
+  "updated": "2026-12-21 08:37 UTC",
+  "feed_time": "2026-12-21T08:37:22.579169",
+  "total": 863,
+  "coded": 254,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 129,
+    "material conflict": 125,
     "verbal conflict": 69,
-    "verbal cooperation": 45,
+    "verbal cooperation": 40,
     "material cooperation": 20
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 34
+      "n": 30
     },
     {
       "label": "Demonstrate or rally",
-      "n": 21
+      "n": 20
+    },
+    {
+      "label": "Reject",
+      "n": 13
     },
     {
       "label": "Investigate",
       "n": 13
     },
     {
-      "label": "Threaten",
+      "label": "Accuse",
       "n": 12
-    },
-    {
-      "label": "Reject",
-      "n": 11
     }
   ],
   "ticker": [
@@ -53,17 +53,6 @@
       "label": "Fight with artillery and tanks",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Air India files police complaint against staff over theft of safety-critica\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "",
       "quad": null,
       "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
       "outlets": 1
     }
   ]
