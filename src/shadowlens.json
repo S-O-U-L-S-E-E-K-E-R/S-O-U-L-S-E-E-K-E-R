@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-21 04:33 UTC",
-  "feed_time": "2026-12-21T04:32:15.405945",
-  "total": 864,
-  "coded": 271,
+  "updated": "2026-12-21 05:34 UTC",
+  "feed_time": "2026-12-21T05:34:22.552345",
+  "total": 859,
+  "coded": 270,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 139,
-    "verbal conflict": 66,
-    "verbal cooperation": 43,
-    "material cooperation": 23
+    "material conflict": 138,
+    "verbal conflict": 69,
+    "verbal cooperation": 41,
+    "material cooperation": 22
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 34
+      "n": 35
     },
     {
       "label": "Demonstrate or rally",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Reject",
-      "n": 13
+      "n": 12
     },
     {
-      "label": "Attack cybernetically",
-      "n": 13
+      "label": "Threaten",
+      "n": 12
     }
   ],
   "ticker": [
@@ -42,18 +42,7 @@
       "label": "Demonstrate or rally",
       "quad": "material conflict",
       "goldstein": -6.5,
-      "outlets": 7
-    },
-    {
-      "title": "Mystery blast kills Iranian technology expert near Tehran, state media call\u2026",
-      "source": "Hindustan Times",
-      "risk": 10,
-      "dyad": "Iran",
-      "code": "183",
-      "label": "Conduct bombing",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
+      "outlets": 5
     },
     {
       "title": "Israeli forces resume air strikes, tank shelling in Gaza",
@@ -67,8 +56,8 @@
       "outlets": 2
     },
     {
-      "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
-      "source": "Intercept",
+      "title": "Air India files police complaint against staff over theft of safety-critica\u2026",
+      "source": "Dawn",
       "risk": 10,
       "dyad": "",
       "code": null,
@@ -78,15 +67,15 @@
       "outlets": 2
     },
     {
-      "title": "Landslide kills 21 in Peru as El Ni\u00f1o causes havoc in Latin America",
-      "source": "Guardian World",
+      "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
+      "source": "Intercept",
       "risk": 10,
       "dyad": "",
       "code": null,
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
+      "outlets": 2
     },
     {
       "title": "Guardian publishes US government records on RFK Jr\u2019s trip to Samoa",
@@ -111,8 +100,19 @@
       "outlets": 1
     },
     {
-      "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dang\u2026",
-      "source": "Guardian Top",
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
+      "outlets": 1
+    },
+    {
+      "title": "Sudan war still world's largest humanitarian crisis",
+      "source": "DW",
       "risk": 10,
       "dyad": "",
       "code": null,
