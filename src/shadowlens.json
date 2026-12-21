@@ -1,23 +1,27 @@
 {
-  "updated": "2026-12-21 16:45 UTC",
-  "feed_time": "2026-12-21T16:44:15.240677",
-  "total": 872,
-  "coded": 235,
-  "outlets": 66,
+  "updated": "2026-12-21 17:46 UTC",
+  "feed_time": "2026-12-21T17:46:22.632055",
+  "total": 863,
+  "coded": 238,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 124,
-    "verbal conflict": 57,
-    "verbal cooperation": 37,
-    "material cooperation": 17
+    "material conflict": 125,
+    "verbal conflict": 58,
+    "verbal cooperation": 40,
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 35
+      "n": 34
     },
     {
       "label": "Demonstrate or rally",
-      "n": 17
+      "n": 19
+    },
+    {
+      "label": "Threaten",
+      "n": 15
     },
     {
       "label": "Reject",
@@ -25,11 +29,7 @@
     },
     {
       "label": "Investigate",
-      "n": 14
-    },
-    {
-      "label": "Threaten",
-      "n": 14
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
       "title": "At least three killed after Israel shells UNRWA building in Gaza",
@@ -64,17 +64,6 @@
       "label": "Use conventional military for\u2026",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Bombing of Minab, Iran, School Drove This Air Force Officer to Become a Con\u2026",
-      "source": "Intercept",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 1
+    },
+    {
+      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
+      "source": "CNN Top",
+      "risk": 10,
+      "dyad": "Russia",
+      "code": "154",
+      "label": "Mobilize armed forces",
+      "quad": "material conflict",
+      "goldstein": -7.2,
       "outlets": 1
     }
   ]
