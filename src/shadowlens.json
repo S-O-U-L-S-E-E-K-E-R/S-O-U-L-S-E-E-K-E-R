@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21 21:50 UTC",
-  "feed_time": "2026-12-21T21:50:15.270618",
-  "total": 857,
-  "coded": 243,
-  "outlets": 50,
+  "updated": "2026-12-21 22:51 UTC",
+  "feed_time": "2026-12-21T22:50:15.366459",
+  "total": 873,
+  "coded": 236,
+  "outlets": 69,
   "quad_hist": {
-    "material conflict": 123,
-    "verbal conflict": 65,
-    "verbal cooperation": 42,
-    "material cooperation": 13
+    "material conflict": 122,
+    "verbal conflict": 59,
+    "verbal cooperation": 40,
+    "material cooperation": 15
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Threaten",
-      "n": 21
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
-      "n": 17
+      "n": 18
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 15
     },
     {
       "label": "Demonstrate or rally",
       "n": 14
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 13
     }
   ],
   "ticker": [
@@ -114,11 +114,11 @@
       "title": "UN food agency scales up efforts to prevent famine in South Sudan",
       "source": "DW",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "South Sudan",
+      "code": "052",
+      "label": "Defend verbally",
+      "quad": "verbal cooperation",
+      "goldstein": 3.5,
       "outlets": 1
     }
   ]
