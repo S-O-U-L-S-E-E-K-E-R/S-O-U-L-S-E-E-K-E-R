@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-21 20:49 UTC",
-  "feed_time": "2026-12-21T20:48:22.538637",
-  "total": 863,
-  "coded": 239,
-  "outlets": 66,
+  "updated": "2026-12-21 21:50 UTC",
+  "feed_time": "2026-12-21T21:50:15.270618",
+  "total": 857,
+  "coded": 243,
+  "outlets": 50,
   "quad_hist": {
-    "material conflict": 118,
+    "material conflict": 123,
     "verbal conflict": 65,
-    "verbal cooperation": 40,
-    "material cooperation": 16
+    "verbal cooperation": 42,
+    "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 31
+      "n": 29
     },
     {
       "label": "Threaten",
@@ -21,15 +21,15 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 13
+      "n": 17
     },
     {
       "label": "Demonstrate or rally",
-      "n": 13
+      "n": 14
     },
     {
-      "label": "Investigate",
-      "n": 12
+      "label": "Arrest, detain or charge",
+      "n": 13
     }
   ],
   "ticker": [
@@ -37,12 +37,23 @@
       "title": "Russia suspends rail traffic on Kerch bridge after Ukraine\u2019s latest strike",
       "source": "Guardian World",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
+      "dyad": "Ukraine \u2192 Russia",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 7
+    },
+    {
+      "title": "Four people killed in drone attack on Iraq highway",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Iraq",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 1
     },
     {
       "title": "At least three killed after Israel shells UNRWA building in Gaza",
@@ -53,17 +64,6 @@
       "label": "Fight with artillery and tanks",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "North Korea\u2019s growing nuclear and missile arsenal, visualised",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "North Korea",
-      "code": "161",
-      "label": "Reduce or break diplomatic re\u2026",
-      "quad": "material conflict",
-      "goldstein": -4.0,
       "outlets": 1
     },
     {
