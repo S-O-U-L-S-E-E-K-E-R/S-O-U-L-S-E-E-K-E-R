@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-21 12:41 UTC",
-  "feed_time": "2026-12-21T12:41:22.550435",
-  "total": 860,
-  "coded": 247,
+  "updated": "2026-12-21 13:42 UTC",
+  "feed_time": "2026-12-21T13:42:22.623679",
+  "total": 869,
+  "coded": 243,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 125,
-    "verbal conflict": 61,
+    "material conflict": 120,
+    "verbal conflict": 63,
     "verbal cooperation": 45,
-    "material cooperation": 16
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 29
+      "n": 27
     },
     {
       "label": "Demonstrate or rally",
-      "n": 20
+      "n": 21
     },
     {
       "label": "Investigate",
-      "n": 16
-    },
-    {
-      "label": "Threaten",
-      "n": 13
+      "n": 17
     },
     {
       "label": "Arrest, detain or charge",
+      "n": 12
+    },
+    {
+      "label": "Threaten",
       "n": 12
     }
   ],
