@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-21 18:47 UTC",
-  "feed_time": "2026-12-21T18:47:22.569169",
-  "total": 870,
-  "coded": 236,
-  "outlets": 68,
+  "updated": "2026-12-21 19:48 UTC",
+  "feed_time": "2026-12-21T19:48:25.080430",
+  "total": 872,
+  "coded": 243,
+  "outlets": 67,
   "quad_hist": {
     "material conflict": 125,
-    "verbal conflict": 58,
-    "verbal cooperation": 38,
-    "material cooperation": 15
+    "verbal conflict": 61,
+    "verbal cooperation": 41,
+    "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 34
+      "n": 32
     },
     {
       "label": "Threaten",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Demonstrate or rally",
-      "n": 18
-    },
-    {
-      "label": "Reject",
-      "n": 13
+      "n": 16
     },
     {
       "label": "Employ aerial weapons",
-      "n": 12
+      "n": 13
+    },
+    {
+      "label": "Investigate",
+      "n": 13
     }
   ],
   "ticker": [
