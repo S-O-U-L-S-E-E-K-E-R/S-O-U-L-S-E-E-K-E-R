@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-21 03:32 UTC",
-  "feed_time": "2026-12-21T03:32:15.184736",
-  "total": 861,
-  "coded": 275,
-  "outlets": 65,
+  "updated": "2026-12-21 04:33 UTC",
+  "feed_time": "2026-12-21T04:32:15.405945",
+  "total": 864,
+  "coded": 271,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 142,
-    "verbal conflict": 68,
-    "verbal cooperation": 42,
+    "material conflict": 139,
+    "verbal conflict": 66,
+    "verbal cooperation": 43,
     "material cooperation": 23
   },
   "top_labels": [
@@ -21,20 +21,20 @@
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
-    },
-    {
-      "label": "Attack cybernetically",
       "n": 14
     },
     {
       "label": "Reject",
       "n": 13
+    },
+    {
+      "label": "Attack cybernetically",
+      "n": 13
     }
   ],
   "ticker": [
     {
-      "title": "Israel's new PM vows no 'surrender' after violent anti-government protests",
+      "title": "Eisenkot vows no \u2018surrender\u2019 after violent anti-govt protests",
       "source": "Dawn",
       "risk": 10,
       "dyad": "Israel",
@@ -64,17 +64,6 @@
       "label": "Fight with artillery and tanks",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Bangladesh deploys security personnel after 8 killed in clashes between Has\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 2
     },
     {
@@ -119,6 +108,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
+      "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dang\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
