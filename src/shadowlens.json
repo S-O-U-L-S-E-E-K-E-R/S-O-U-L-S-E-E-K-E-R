@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21 06:35 UTC",
-  "feed_time": "2026-12-21T06:35:22.562286",
-  "total": 861,
-  "coded": 267,
+  "updated": "2026-12-21 07:36 UTC",
+  "feed_time": "2026-12-21T07:36:22.511408",
+  "total": 864,
+  "coded": 263,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 133,
+    "material conflict": 129,
     "verbal conflict": 69,
-    "verbal cooperation": 44,
-    "material cooperation": 21
+    "verbal cooperation": 45,
+    "material cooperation": 20
   },
   "top_labels": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "label": "Demonstrate or rally",
-      "n": 20
+      "n": 21
     },
     {
       "label": "Investigate",
@@ -28,8 +28,8 @@
       "n": 12
     },
     {
-      "label": "Attack cybernetically",
-      "n": 12
+      "label": "Reject",
+      "n": 11
     }
   ],
   "ticker": [
