@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-22 08:57 UTC",
-  "feed_time": "2026-12-22T08:56:15.078959",
-  "total": 873,
-  "coded": 260,
-  "outlets": 67,
+  "updated": "2026-12-22 09:58 UTC",
+  "feed_time": "2026-12-22T09:58:23.160474",
+  "total": 871,
+  "coded": 249,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 143,
-    "verbal conflict": 64,
+    "material conflict": 131,
+    "verbal conflict": 66,
     "verbal cooperation": 43,
-    "material cooperation": 10
+    "material cooperation": 9
   },
   "top_labels": [
-    {
-      "label": "Use unconventional violence",
-      "n": 25
-    },
     {
       "label": "Threaten",
       "n": 24
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 22
+      "label": "Use unconventional violence",
+      "n": 23
     },
     {
-      "label": "Arrest, detain or charge",
+      "label": "Employ aerial weapons",
       "n": 18
     },
     {
-      "label": "Attack cybernetically",
+      "label": "Demonstrate or rally",
       "n": 17
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 14
     }
   ],
   "ticker": [
@@ -48,7 +48,7 @@
       "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agen\u2026",
       "source": "Dawn",
       "risk": 10,
-      "dyad": "Iran \u2192 United States",
+      "dyad": "United States \u2192 Israel",
       "code": "040",
       "label": "Consult",
       "quad": "verbal cooperation",
@@ -89,36 +89,36 @@
       "outlets": 2
     },
     {
-      "title": "Iran\u2019s IRGC says it hit US Patriot missile site at Kuwait military base",
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
       "source": "AlJazeera",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Yemen \u2192 UN",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 1
     },
     {
-      "title": "Sirens sound as Kuwait comes under Iranian attack",
+      "title": "Kuwait condemns Iran attacks after IRGC says it hit US Patriot missile site",
       "source": "AlJazeera",
       "risk": 10,
       "dyad": "Iran",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 1
+    },
+    {
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 1
-    },
-    {
-      "title": "Iran war live: Rezaei vows \u2018painful revenge\u2019 after deadly strike in Iraq",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 1
     }
   ]
