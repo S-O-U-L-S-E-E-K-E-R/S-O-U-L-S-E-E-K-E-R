@@ -1,49 +1,38 @@
 {
-  "updated": "2026-12-22 10:59 UTC",
-  "feed_time": "2026-12-22T10:59:22.622498",
-  "total": 876,
-  "coded": 243,
-  "outlets": 64,
+  "updated": "2026-12-22 12:00 UTC",
+  "feed_time": "2026-12-22T12:00:23.658488",
+  "total": 854,
+  "coded": 237,
+  "outlets": 50,
   "quad_hist": {
-    "material conflict": 126,
-    "verbal conflict": 70,
-    "verbal cooperation": 37,
+    "material conflict": 118,
+    "verbal conflict": 75,
+    "verbal cooperation": 34,
     "material cooperation": 10
   },
   "top_labels": [
     {
-      "label": "Threaten",
-      "n": 25
+      "label": "Use unconventional violence",
+      "n": 26
     },
     {
-      "label": "Use unconventional violence",
-      "n": 25
+      "label": "Threaten",
+      "n": 23
+    },
+    {
+      "label": "Reject",
+      "n": 18
     },
     {
       "label": "Use conventional military force",
       "n": 17
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Attack cybernetically",
       "n": 17
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 14
     }
   ],
   "ticker": [
-    {
-      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine\u2019s latest strike",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 7
-    },
     {
       "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agen\u2026",
       "source": "Dawn",
@@ -53,7 +42,18 @@
       "label": "Consult",
       "quad": "verbal cooperation",
       "goldstein": 1.0,
-      "outlets": 4
+      "outlets": 5
+    },
+    {
+      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 3
     },
     {
       "title": "Iran vows revenge over 'assassinations' in Iraq",
@@ -75,17 +75,17 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -4.4,
-      "outlets": 3
+      "outlets": 2
     },
     {
-      "title": "OpenAI offers select firms access to powerful internal AI models days after\u2026",
-      "source": "Dawn",
+      "title": "Iraq Orders Probe After Drone Strike Kills Four, Including Iranians",
+      "source": "Sahel Intel",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Iraq",
+      "code": "090",
+      "label": "Investigate",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 2
     },
     {
