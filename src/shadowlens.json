@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-22 15:03 UTC",
-  "feed_time": "2026-12-22T15:02:16.248874",
-  "total": 870,
-  "coded": 251,
-  "outlets": 66,
+  "updated": "2026-12-22 16:04 UTC",
+  "feed_time": "2026-12-22T16:03:30.148877",
+  "total": 858,
+  "coded": 256,
+  "outlets": 64,
   "quad_hist": {
-    "material conflict": 116,
-    "verbal conflict": 77,
-    "verbal cooperation": 46,
+    "material conflict": 117,
+    "verbal conflict": 73,
+    "verbal cooperation": 54,
     "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
-    },
-    {
-      "label": "Threaten",
-      "n": 21
-    },
-    {
-      "label": "Reject",
-      "n": 20
+      "n": 25
     },
     {
       "label": "Consult",
-      "n": 16
+      "n": 20
+    },
+    {
+      "label": "Threaten",
+      "n": 19
+    },
+    {
+      "label": "Reject",
+      "n": 18
     },
     {
       "label": "Use conventional military force",
-      "n": 16
+      "n": 14
     }
   ],
   "ticker": [
@@ -45,17 +45,6 @@
       "outlets": 4
     },
     {
-      "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle s\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "173",
-      "label": "Arrest, detain or charge",
-      "quad": "material conflict",
-      "goldstein": -7.0,
-      "outlets": 2
-    },
-    {
       "title": "US approves possible sale of ballistic missile warning and satellite commun\u2026",
       "source": "Dawn",
       "risk": 10,
@@ -64,17 +53,17 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -4.4,
-      "outlets": 2
+      "outlets": 3
     },
     {
-      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jazan port, Aramco energy\u2026",
-      "source": "Jerusalem Post",
+      "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle s\u2026",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "Saudi Arabia \u2192 Yemen",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "Israel \u2192 Palestine",
+      "code": "173",
+      "label": "Arrest, detain or charge",
       "quad": "material conflict",
-      "goldstein": -9.0,
+      "goldstein": -7.0,
       "outlets": 2
     },
     {
@@ -100,6 +89,17 @@
       "outlets": 2
     },
     {
+      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceas\u2026",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
       "title": "Israeli drone strike kills three in central Gaza",
       "source": "AlJazeera",
       "risk": 10,
@@ -111,14 +111,14 @@
       "outlets": 1
     },
     {
-      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
-      "source": "AlJazeera",
+      "title": "Escalating US threats against Cuba raise fears of surprise attack",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "Yemen \u2192 UN",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 1
     }
   ]
