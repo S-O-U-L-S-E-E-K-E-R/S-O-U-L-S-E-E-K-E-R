@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-22 05:54 UTC",
-  "feed_time": "2026-12-22T05:54:22.645406",
-  "total": 866,
-  "coded": 251,
-  "outlets": 68,
+  "updated": "2026-12-22 06:55 UTC",
+  "feed_time": "2026-12-22T06:55:23.928682",
+  "total": 833,
+  "coded": 250,
+  "outlets": 48,
   "quad_hist": {
-    "material conflict": 128,
-    "verbal conflict": 59,
-    "verbal cooperation": 50,
-    "material cooperation": 14
+    "material conflict": 130,
+    "verbal conflict": 55,
+    "verbal cooperation": 49,
+    "material cooperation": 16
   },
   "top_labels": [
     {
@@ -16,20 +16,20 @@
       "n": 26
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 16
+      "label": "Arrest, detain or charge",
+      "n": 18
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 17
     },
     {
-      "label": "Demonstrate or rally",
+      "label": "Employ aerial weapons",
       "n": 15
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 15
+      "label": "Consult",
+      "n": 14
     }
   ],
   "ticker": [
@@ -53,6 +53,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "US approves possible sale of ballistic missile warning and satellite commun\u2026",
+      "source": "Dawn",
+      "risk": 10,
+      "dyad": "United States \u2192 Military",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -4.4,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-      "source": "NPR World",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
