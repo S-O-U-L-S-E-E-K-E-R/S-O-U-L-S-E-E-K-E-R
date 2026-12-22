@@ -1,125 +1,15 @@
 {
-  "updated": "2026-12-22 19:07 UTC",
-  "feed_time": "2026-12-22T19:07:22.734730",
-  "total": 876,
-  "coded": 259,
-  "outlets": 68,
+  "updated": "2026-12-22 20:08 UTC",
+  "feed_time": "2026-12-22T20:07:27.885281",
+  "total": 0,
+  "coded": 0,
+  "outlets": 0,
   "quad_hist": {
-    "material conflict": 121,
-    "verbal conflict": 76,
-    "verbal cooperation": 50,
-    "material cooperation": 12
+    "material conflict": 0,
+    "verbal conflict": 0,
+    "verbal cooperation": 0,
+    "material cooperation": 0
   },
-  "top_labels": [
-    {
-      "label": "Use unconventional violence",
-      "n": 28
-    },
-    {
-      "label": "Threaten",
-      "n": 17
-    },
-    {
-      "label": "Consult",
-      "n": 16
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 16
-    },
-    {
-      "label": "Reject",
-      "n": 15
-    }
-  ],
-  "ticker": [
-    {
-      "title": "Trump announces sale of Red Cross HQ in Washington to his presidential libr\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
-      "outlets": 4
-    },
-    {
-      "title": "Democrats call Pete Hegseth to testify before Congress over handling of Ira\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Congress \u2192 Iran",
-      "code": "040",
-      "label": "Consult",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
-      "outlets": 3
-    },
-    {
-      "title": "Israeli attacks kill five Palestinians across Gaza",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Israeli drone strike kills three in central Gaza",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle s\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "173",
-      "label": "Arrest, detain or charge",
-      "quad": "material conflict",
-      "goldstein": -7.0,
-      "outlets": 2
-    },
-    {
-      "title": "US approves possible sale of ballistic missile warning and satellite commun\u2026",
-      "source": "Dawn",
-      "risk": 10,
-      "dyad": "United States \u2192 United States",
-      "code": "080",
-      "label": "Yield",
-      "quad": "material cooperation",
-      "goldstein": 5.0,
-      "outlets": 2
-    },
-    {
-      "title": "Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping age\u2026",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "040",
-      "label": "Consult",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
-      "outlets": 2
-    },
-    {
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceas\u2026",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 1
-    }
-  ]
+  "top_labels": [],
+  "ticker": []
 }
