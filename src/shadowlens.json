@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-22 00:51 UTC",
-  "feed_time": "2026-12-22T00:51:30.162214",
-  "total": 871,
-  "coded": 244,
+  "updated": "2026-12-22 02:52 UTC",
+  "feed_time": "2026-12-22T02:52:22.538624",
+  "total": 873,
+  "coded": 242,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 122,
-    "verbal conflict": 60,
-    "verbal cooperation": 46,
-    "material cooperation": 16
+    "material conflict": 128,
+    "verbal conflict": 54,
+    "verbal cooperation": 47,
+    "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 28
-    },
-    {
-      "label": "Threaten",
-      "n": 19
+      "n": 26
     },
     {
       "label": "Employ aerial weapons",
-      "n": 16
+      "n": 18
     },
     {
       "label": "Arrest, detain or charge",
       "n": 16
     },
     {
+      "label": "Threaten",
+      "n": 15
+    },
+    {
       "label": "Demonstrate or rally",
-      "n": 13
+      "n": 14
     }
   ],
   "ticker": [
@@ -45,10 +45,10 @@
       "outlets": 8
     },
     {
-      "title": "Iran\u2019s IRGC claims strike on US Patriot missile defence system at Kuwait mi\u2026",
+      "title": "Iran's IRGC claims strike on US Patriot missile defence system at Kuwait mi\u2026",
       "source": "Hindustan Times",
       "risk": 10,
-      "dyad": "Iran \u2192 United States",
+      "dyad": "United States \u2192 Iran",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
@@ -65,6 +65,17 @@
       "quad": null,
       "goldstein": null,
       "outlets": 2
+    },
+    {
+      "title": "Sirens sound as Kuwait comes under Iranian attack",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Iran",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
     },
     {
       "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
@@ -108,17 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "3 people survive U.S. strike on boat in Eastern Pacific",
-      "source": "NPR World",
-      "risk": 10,
-      "dyad": "United States",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 1
     }
   ]
