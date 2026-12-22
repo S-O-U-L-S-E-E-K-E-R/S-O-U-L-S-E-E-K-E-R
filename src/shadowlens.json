@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22 14:02 UTC",
-  "feed_time": "2026-12-22T14:02:16.813102",
-  "total": 862,
-  "coded": 245,
-  "outlets": 64,
+  "updated": "2026-12-22 15:03 UTC",
+  "feed_time": "2026-12-22T15:02:16.248874",
+  "total": 870,
+  "coded": 251,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 112,
-    "verbal conflict": 76,
-    "verbal cooperation": 45,
+    "material conflict": 116,
+    "verbal conflict": 77,
+    "verbal cooperation": 46,
     "material cooperation": 12
   },
   "top_labels": [
@@ -16,20 +16,20 @@
       "n": 23
     },
     {
-      "label": "Reject",
+      "label": "Threaten",
       "n": 21
     },
     {
-      "label": "Threaten",
+      "label": "Reject",
       "n": 20
     },
     {
-      "label": "Use conventional military force",
-      "n": 15
+      "label": "Consult",
+      "n": 16
     },
     {
-      "label": "Consult",
-      "n": 14
+      "label": "Use conventional military force",
+      "n": 16
     }
   ],
   "ticker": [
@@ -45,15 +45,15 @@
       "outlets": 4
     },
     {
-      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agen\u2026",
+      "title": "Israeli forces arrest dozens in raid at West Bank refugee camp, dismantle s\u2026",
       "source": "Dawn",
       "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "040",
-      "label": "Consult",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
-      "outlets": 4
+      "dyad": "Israel \u2192 Palestine",
+      "code": "173",
+      "label": "Arrest, detain or charge",
+      "quad": "material conflict",
+      "goldstein": -7.0,
+      "outlets": 2
     },
     {
       "title": "US approves possible sale of ballistic missile warning and satellite commun\u2026",
@@ -75,6 +75,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
+      "title": "Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping age\u2026",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "United States \u2192 Iran",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
       "outlets": 2
     },
     {
@@ -108,17 +119,6 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
-      "outlets": 1
-    },
-    {
-      "title": "Escalating US threats against Cuba raise fears of surprise attack",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
