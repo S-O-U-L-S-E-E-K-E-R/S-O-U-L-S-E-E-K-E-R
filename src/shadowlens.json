@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-21 23:51 UTC",
-  "feed_time": "2026-12-21T23:51:30.132678",
-  "total": 872,
-  "coded": 240,
+  "updated": "2026-12-22 00:51 UTC",
+  "feed_time": "2026-12-22T00:51:30.162214",
+  "total": 871,
+  "coded": 244,
   "outlets": 69,
   "quad_hist": {
-    "material conflict": 121,
-    "verbal conflict": 59,
-    "verbal cooperation": 45,
-    "material cooperation": 15
+    "material conflict": 122,
+    "verbal conflict": 60,
+    "verbal cooperation": 46,
+    "material cooperation": 16
   },
   "top_labels": [
     {
@@ -17,7 +17,7 @@
     },
     {
       "label": "Threaten",
-      "n": 20
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
@@ -25,7 +25,7 @@
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Demonstrate or rally",
@@ -42,7 +42,18 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 8
+    },
+    {
+      "title": "Iran\u2019s IRGC claims strike on US Patriot missile defence system at Kuwait mi\u2026",
+      "source": "Hindustan Times",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
     },
     {
       "title": "OpenAI offers select firms access to powerful internal AI models days after\u2026",
@@ -56,23 +67,23 @@
       "outlets": 2
     },
     {
+      "title": "Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Iran \u2192 Iraq",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 1
+    },
+    {
       "title": "Four people killed in drone attack on Iraq highway",
       "source": "AlJazeera",
       "risk": 10,
       "dyad": "Iraq",
       "code": "195",
       "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "At least three killed after Israel shells UNRWA building in Gaza",
-      "source": "AlJazeera",
-      "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "194",
-      "label": "Fight with artillery and tanks",
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 1
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Russia is 'going backwards' in equipment and deploying post WWII-era tanks,\u2026",
-      "source": "CNN Top",
-      "risk": 10,
-      "dyad": "Russia",
-      "code": "154",
-      "label": "Mobilize armed forces",
-      "quad": "material conflict",
-      "goldstein": -7.2,
       "outlets": 1
     }
   ]
