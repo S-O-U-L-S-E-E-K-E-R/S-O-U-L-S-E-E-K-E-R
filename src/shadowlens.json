@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22 16:04 UTC",
-  "feed_time": "2026-12-22T16:03:30.148877",
-  "total": 858,
-  "coded": 256,
-  "outlets": 64,
+  "updated": "2026-12-22 17:05 UTC",
+  "feed_time": "2026-12-22T17:05:22.541053",
+  "total": 870,
+  "coded": 249,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 117,
-    "verbal conflict": 73,
-    "verbal cooperation": 54,
+    "material conflict": 115,
+    "verbal conflict": 69,
+    "verbal cooperation": 53,
     "material cooperation": 12
   },
   "top_labels": [
@@ -20,39 +20,39 @@
       "n": 20
     },
     {
-      "label": "Threaten",
-      "n": 19
-    },
-    {
       "label": "Reject",
-      "n": 18
+      "n": 17
     },
     {
-      "label": "Use conventional military force",
+      "label": "Attack cybernetically",
       "n": 14
+    },
+    {
+      "label": "Threaten",
+      "n": 13
     }
   ],
   "ticker": [
     {
-      "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-      "source": "AlJazeera",
+      "title": "Tehran vows \u2018painful revenge\u2019 after US strike kills three Iranians inside I\u2026",
+      "source": "Guardian Top",
       "risk": 10,
       "dyad": "Iran \u2192 United States",
       "code": "112",
       "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
-      "title": "US approves possible sale of ballistic missile warning and satellite commun\u2026",
-      "source": "Dawn",
+      "title": "Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping age\u2026",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "United States \u2192 Military",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -4.4,
+      "dyad": "United States \u2192 Iran",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
       "outlets": 3
     },
     {
@@ -67,10 +67,21 @@
       "outlets": 2
     },
     {
-      "title": "Eisenkot to meet Trump for first time as PM, with Iran and Gaza topping age\u2026",
-      "source": "MEE",
+      "title": "US approves possible sale of ballistic missile warning and satellite commun\u2026",
+      "source": "Dawn",
       "risk": 10,
-      "dyad": "United States \u2192 Iran",
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "US Senate summons Pete Hegseth to testify on handling of Iran war, costs of\u2026",
+      "source": "Jerusalem Post",
+      "risk": 10,
+      "dyad": "Iran \u2192 Senate",
       "code": "040",
       "label": "Consult",
       "quad": "verbal cooperation",
@@ -108,17 +119,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 1
-    },
-    {
-      "title": "Escalating US threats against Cuba raise fears of surprise attack",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 1
     }
   ]
