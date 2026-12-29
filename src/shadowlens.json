@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-29 07:39 UTC",
-  "feed_time": "2026-12-29T07:39:15.182287",
-  "total": 751,
-  "coded": 227,
+  "updated": "2026-12-29 08:40 UTC",
+  "feed_time": "2026-12-29T08:39:15.175798",
+  "total": 746,
+  "coded": 216,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 119,
-    "verbal conflict": 56,
-    "verbal cooperation": 49,
+    "material conflict": 114,
+    "verbal conflict": 51,
+    "verbal cooperation": 48,
     "material cooperation": 3
   },
   "top_labels": [
     {
-      "label": "Employ aerial weapons",
-      "n": 21
+      "label": "Use unconventional violence",
+      "n": 22
     },
     {
-      "label": "Use unconventional violence",
+      "label": "Employ aerial weapons",
       "n": 20
     },
     {
@@ -24,12 +24,12 @@
       "n": 17
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 17
+      "label": "Threaten",
+      "n": 15
     },
     {
-      "label": "Attack cybernetically",
-      "n": 15
+      "label": "Arrest, detain or charge",
+      "n": 14
     }
   ],
   "ticker": [
@@ -75,18 +75,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
-    },
-    {
-      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-      "source": "NPR World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 9
     },
     {
       "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\"\u2026",
@@ -97,6 +86,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 5
+    },
+    {
+      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+      "source": "NPR World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 4
     },
     {
@@ -111,14 +111,14 @@
       "outlets": 3
     },
     {
-      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of plan\u2026",
-      "source": "France24",
+      "title": "Cuba says \u2018nobody here surrenders\u2019 as Trump threatens further attacks \u2013 live",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "Cuba \u2192 United States",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 3
     }
   ]
