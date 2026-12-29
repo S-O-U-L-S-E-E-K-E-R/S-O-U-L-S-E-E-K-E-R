@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-29 10:42 UTC",
-  "feed_time": "2026-12-29T10:42:22.528571",
-  "total": 768,
-  "coded": 220,
+  "updated": "2026-12-29 11:43 UTC",
+  "feed_time": "2026-12-29T11:43:22.562157",
+  "total": 767,
+  "coded": 224,
   "outlets": 64,
   "quad_hist": {
-    "material conflict": 111,
-    "verbal conflict": 52,
-    "verbal cooperation": 50,
-    "material cooperation": 7
+    "material conflict": 115,
+    "verbal conflict": 54,
+    "verbal cooperation": 47,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 27
     },
     {
       "label": "Employ aerial weapons",
-      "n": 18
+      "n": 17
     },
     {
       "label": "Criticize or denounce",
@@ -25,11 +25,11 @@
     },
     {
       "label": "Threaten",
-      "n": 14
+      "n": 16
     },
     {
-      "label": "Use conventional military force",
-      "n": 13
+      "label": "Arrest, detain or charge",
+      "n": 15
     }
   ],
   "ticker": [
@@ -45,15 +45,15 @@
       "outlets": 15
     },
     {
-      "title": "Cuba Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Leaders\u2026",
+      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
       "source": "NYT World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 10
+      "goldstein": -9.0,
+      "outlets": 12
     },
     {
       "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after\u2026",
@@ -75,40 +75,40 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 5
     },
     {
-      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-      "source": "NYT World",
+      "title": "What next for Cuba\u2019s government and could Trump\u2019s attack backfire? What you\u2026",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "United States \u2192 Cuba",
+      "dyad": "Cuba \u2192 United States",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 5
+      "outlets": 3
     },
     {
-      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-      "source": "NPR World",
+      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of plan\u2026",
+      "source": "France24",
       "risk": 10,
-      "dyad": "United States \u2192 Cuba",
+      "dyad": "Russia \u2192 Ukraine",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
-      "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
-      "source": "BBC Top",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source": "BBC World",
       "risk": 10,
-      "dyad": "United States \u2192 Cuba",
+      "dyad": "Lebanon \u2192 Israel",
       "code": "111",
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 3
+      "outlets": 2
     },
     {
       "title": "Iran officials denounce US attack on Cuba, warn of \u2018urgent threat\u2019 to peace",
@@ -119,7 +119,7 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 3
+      "outlets": 2
     }
   ]
 }
