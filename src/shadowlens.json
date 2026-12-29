@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-29 13:45 UTC",
-  "feed_time": "2026-12-29T13:45:15.381173",
-  "total": 766,
-  "coded": 206,
-  "outlets": 65,
+  "updated": "2026-12-29 14:46 UTC",
+  "feed_time": "2026-12-29T14:45:15.090175",
+  "total": 767,
+  "coded": 199,
+  "outlets": 64,
   "quad_hist": {
-    "material conflict": 108,
-    "verbal conflict": 55,
-    "verbal cooperation": 37,
-    "material cooperation": 6
+    "material conflict": 99,
+    "verbal conflict": 57,
+    "verbal cooperation": 35,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 28
+      "n": 27
     },
     {
       "label": "Criticize or denounce",
-      "n": 16
+      "n": 17
     },
     {
       "label": "Employ aerial weapons",
@@ -25,47 +25,14 @@
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 13
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
+      "n": 12
     }
   ],
   "ticker": [
-    {
-      "title": "US allies\u2019 response to Cuba attack is divided, and wary of causing diplomat\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 12
-    },
-    {
-      "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "Cuba \u2192 United States",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 12
-    },
-    {
-      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 8
-    },
     {
       "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
       "source": "ABC News",
@@ -75,18 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 8
-    },
-    {
-      "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 6
+      "outlets": 15
     },
     {
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
@@ -97,6 +53,61 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
+      "outlets": 12
+    },
+    {
+      "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 7
+    },
+    {
+      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 7
+    },
+    {
+      "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 6
+    },
+    {
+      "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 5
+    },
+    {
+      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 4
     },
     {
@@ -108,17 +119,6 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 2
-    },
-    {
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
       "outlets": 2
     }
   ]
