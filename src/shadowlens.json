@@ -1,59 +1,59 @@
 {
-  "updated": "2026-12-29 18:50 UTC",
-  "feed_time": "2026-12-29T18:50:22.507347",
-  "total": 766,
-  "coded": 191,
+  "updated": "2026-12-29 19:50 UTC",
+  "feed_time": "2026-12-29T19:50:22.634746",
+  "total": 767,
+  "coded": 205,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 90,
-    "verbal conflict": 53,
-    "verbal cooperation": 42,
-    "material cooperation": 6
+    "material conflict": 97,
+    "verbal conflict": 57,
+    "verbal cooperation": 44,
+    "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 23
     },
     {
       "label": "Threaten",
-      "n": 17
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
+      "n": 19
     },
     {
       "label": "Criticize or denounce",
-      "n": 12
+      "n": 15
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 14
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 12
+      "n": 13
     }
   ],
   "ticker": [
     {
-      "title": "Burnham stops short of saying US breached international law with strikes on\u2026",
-      "source": "Guardian World",
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 16
+    },
+    {
+      "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
+      "source": "France24",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 19
-    },
-    {
-      "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
-      "source": "Intercept",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "113",
-      "label": "Rally opposition",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 9
+      "outlets": 10
     },
     {
       "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
@@ -64,7 +64,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 7
+      "outlets": 9
     },
     {
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
@@ -75,13 +75,13 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
+      "outlets": 5
     },
     {
-      "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile\u2026",
-      "source": "ABC News",
+      "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge d\u2026",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
+      "dyad": "United Kingdom \u2192 Cuba",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
@@ -89,14 +89,25 @@
       "outlets": 4
     },
     {
-      "title": "UK says it cannot support US strikes on Cuba",
-      "source": "MEE",
+      "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
+      "source": "Intercept",
       "risk": 10,
-      "dyad": "United Kingdom \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "United States \u2192 Cuba",
+      "code": "112",
+      "label": "Accuse",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 4
+    },
+    {
+      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 3
     },
     {
@@ -108,17 +119,6 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 2
-    },
-    {
-      "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "UN \u2192 Cuba",
-      "code": "020",
-      "label": "Appeal",
-      "quad": "verbal cooperation",
-      "goldstein": 3.0,
       "outlets": 2
     }
   ]
