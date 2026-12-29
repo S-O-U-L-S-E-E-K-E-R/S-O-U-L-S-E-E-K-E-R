@@ -1,22 +1,26 @@
 {
-  "updated": "2026-12-29 17:49 UTC",
-  "feed_time": "2026-12-29T17:49:22.557227",
-  "total": 756,
-  "coded": 180,
-  "outlets": 67,
+  "updated": "2026-12-29 18:50 UTC",
+  "feed_time": "2026-12-29T18:50:22.507347",
+  "total": 766,
+  "coded": 191,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 84,
-    "verbal conflict": 52,
-    "verbal cooperation": 36,
-    "material cooperation": 8
+    "material conflict": 90,
+    "verbal conflict": 53,
+    "verbal cooperation": 42,
+    "material cooperation": 6
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 22
     },
     {
       "label": "Threaten",
+      "n": 17
+    },
+    {
+      "label": "Employ aerial weapons",
       "n": 13
     },
     {
@@ -26,10 +30,6 @@
     {
       "label": "Arrest, detain or charge",
       "n": 12
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 11
     }
   ],
   "ticker": [
@@ -45,17 +45,6 @@
       "outlets": 19
     },
     {
-      "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 9
-    },
-    {
       "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
       "source": "Intercept",
       "risk": 10,
@@ -65,6 +54,17 @@
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 9
+    },
+    {
+      "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 7
     },
     {
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
@@ -78,25 +78,25 @@
       "outlets": 6
     },
     {
-      "title": "Death toll keeps rising in Gaza despite Israel\u2019s change of leadership",
-      "source": "Guardian Top",
+      "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile\u2026",
+      "source": "ABC News",
       "risk": 10,
-      "dyad": "Israel \u2192 Palestine",
-      "code": "202",
-      "label": "Engage in mass killings",
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "source": "DW",
+      "title": "UK says it cannot support US strikes on Cuba",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
+      "dyad": "United Kingdom \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 3
     },
     {
