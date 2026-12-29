@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-29 03:35 UTC",
-  "feed_time": "2026-12-29T03:35:23.854550",
-  "total": 679,
-  "coded": 212,
-  "outlets": 47,
+  "updated": "2026-12-29 04:36 UTC",
+  "feed_time": "2026-12-29T04:36:22.464817",
+  "total": 728,
+  "coded": 222,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 114,
-    "verbal conflict": 55,
-    "verbal cooperation": 40,
-    "material cooperation": 3
+    "material conflict": 118,
+    "verbal conflict": 54,
+    "verbal cooperation": 46,
+    "material cooperation": 4
   },
   "top_labels": [
     {
       "label": "Employ aerial weapons",
-      "n": 24
+      "n": 23
     },
     {
       "label": "Use unconventional violence",
@@ -21,15 +21,15 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 17
+      "n": 18
     },
     {
       "label": "Criticize or denounce",
-      "n": 16
+      "n": 17
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 14
+      "n": 17
     }
   ],
   "ticker": [
@@ -42,7 +42,18 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 21
+      "outlets": 22
+    },
+    {
+      "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
+      "source": "BBC Top",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 9
     },
     {
       "title": "Cuba Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Leaders\u2026",
@@ -53,17 +64,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 11
+      "outlets": 8
     },
     {
-      "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\"\u2026",
-      "source": "CBS News",
+      "title": "Gaza war death toll hits 75,000, health ministry says",
+      "source": "SCMP",
       "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 4
     },
     {
@@ -75,6 +86,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\"\u2026",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 3
     },
     {
@@ -98,28 +120,6 @@
       "quad": "verbal cooperation",
       "goldstein": -0.3,
       "outlets": 3
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Lebanon \u2192 Israel",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
-    },
-    {
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 2
     }
   ]
 }
