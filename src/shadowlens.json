@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-29 16:48 UTC",
-  "feed_time": "2026-12-29T16:48:22.510964",
-  "total": 767,
-  "coded": 186,
-  "outlets": 66,
+  "updated": "2026-12-29 17:49 UTC",
+  "feed_time": "2026-12-29T17:49:22.557227",
+  "total": 756,
+  "coded": 180,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 51,
-    "verbal cooperation": 35,
-    "material cooperation": 6
+    "material conflict": 84,
+    "verbal conflict": 52,
+    "verbal cooperation": 36,
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 28
+      "n": 24
     },
     {
       "label": "Threaten",
-      "n": 14
-    },
-    {
-      "label": "Arrest, detain or charge",
-      "n": 14
-    },
-    {
-      "label": "Criticize or denounce",
       "n": 13
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Criticize or denounce",
       "n": 12
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 12
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 11
     }
   ],
   "ticker": [
@@ -53,7 +53,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 8
+      "outlets": 9
     },
     {
       "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
@@ -64,7 +64,7 @@
       "label": "Rally opposition",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 8
+      "outlets": 9
     },
     {
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
@@ -78,15 +78,26 @@
       "outlets": 6
     },
     {
-      "title": "UK says it cannot support US strikes on Cuba",
-      "source": "MEE",
+      "title": "Death toll keeps rising in Gaza despite Israel\u2019s change of leadership",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "United Kingdom \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "dyad": "Israel \u2192 Palestine",
+      "code": "202",
+      "label": "Engage in mass killings",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 3
+    },
+    {
+      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 3
     },
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
@@ -100,25 +111,14 @@
       "outlets": 2
     },
     {
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 2
-    },
-    {
-      "title": "Russian strikes on\u00a0Ukraine's Zaporizhzhia kill at least 3 ahead of second h\u2026",
+      "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
       "source": "France24",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
+      "dyad": "UN \u2192 Cuba",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
       "outlets": 2
     }
   ]
