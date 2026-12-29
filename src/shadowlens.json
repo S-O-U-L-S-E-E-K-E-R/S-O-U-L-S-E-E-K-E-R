@@ -1,48 +1,70 @@
 {
-  "updated": "2026-12-29 19:50 UTC",
-  "feed_time": "2026-12-29T19:50:22.634746",
-  "total": 767,
-  "coded": 205,
+  "updated": "2026-12-29 20:51 UTC",
+  "feed_time": "2026-12-29T20:51:15.326333",
+  "total": 770,
+  "coded": 209,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 57,
+    "material conflict": 99,
+    "verbal conflict": 58,
     "verbal cooperation": 44,
-    "material cooperation": 7
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 23
+      "n": 24
     },
     {
       "label": "Threaten",
       "n": 19
     },
     {
-      "label": "Criticize or denounce",
-      "n": 15
+      "label": "Employ aerial weapons",
+      "n": 16
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Criticize or denounce",
       "n": 14
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 13
+      "n": 14
     }
   ],
   "ticker": [
     {
+      "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge d\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 12
+    },
+    {
       "title": "UN Security Council members spar over US strike on Cuba, international law",
       "source": "AlJazeera",
       "risk": 10,
-      "dyad": "Cuba \u2192 United States",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 16
+      "dyad": "UN \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 11
+    },
+    {
+      "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 10
     },
     {
       "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
@@ -56,15 +78,15 @@
       "outlets": 10
     },
     {
-      "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
-      "source": "Guardian World",
+      "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
+      "source": "Intercept",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 9
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 5
     },
     {
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
@@ -75,28 +97,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 5
-    },
-    {
-      "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge d\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
-    },
-    {
-      "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
-      "source": "Intercept",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "112",
-      "label": "Accuse",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
       "outlets": 4
     },
     {
