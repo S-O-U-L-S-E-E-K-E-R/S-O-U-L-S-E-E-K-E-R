@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-29 04:36 UTC",
-  "feed_time": "2026-12-29T04:36:22.464817",
-  "total": 728,
-  "coded": 222,
+  "updated": "2026-12-29 05:37 UTC",
+  "feed_time": "2026-12-29T05:37:22.703091",
+  "total": 735,
+  "coded": 226,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 118,
-    "verbal conflict": 54,
-    "verbal cooperation": 46,
+    "material conflict": 121,
+    "verbal conflict": 51,
+    "verbal cooperation": 50,
     "material cooperation": 4
   },
   "top_labels": [
     {
-      "label": "Employ aerial weapons",
-      "n": 23
+      "label": "Use unconventional violence",
+      "n": 22
     },
     {
-      "label": "Use unconventional violence",
+      "label": "Employ aerial weapons",
       "n": 20
     },
     {
       "label": "Use conventional military force",
-      "n": 18
-    },
-    {
-      "label": "Criticize or denounce",
       "n": 17
     },
     {
       "label": "Arrest, detain or charge",
       "n": 17
+    },
+    {
+      "label": "Criticize or denounce",
+      "n": 15
     }
   ],
   "ticker": [
@@ -38,11 +38,11 @@
       "source": "Guardian World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 22
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 18
     },
     {
       "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
@@ -53,6 +53,17 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
+      "outlets": 9
+    },
+    {
+      "title": "Trump claims Cuba posed \u2018direct threat\u2019 to US as he defends airstrikes",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 9
     },
     {
@@ -67,17 +78,6 @@
       "outlets": 8
     },
     {
-      "title": "Gaza war death toll hits 75,000, health ministry says",
-      "source": "SCMP",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 4
-    },
-    {
       "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
       "source": "NPR World",
       "risk": 10,
@@ -86,7 +86,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
       "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\"\u2026",
@@ -111,14 +111,14 @@
       "outlets": 3
     },
     {
-      "title": "US used mix of aircraft, ships, overhead intelligence assets to strike Cuba\u2026",
-      "source": "Jerusalem Post",
+      "title": "Gaza war death toll hits 75,000, health ministry says",
+      "source": "SCMP",
       "risk": 10,
-      "dyad": "President \u2192 Cuba",
-      "code": "025",
-      "label": "Appeal to yield",
-      "quad": "verbal cooperation",
-      "goldstein": -0.3,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 3
     }
   ]
