@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-29 11:43 UTC",
-  "feed_time": "2026-12-29T11:43:22.562157",
-  "total": 767,
-  "coded": 224,
-  "outlets": 64,
+  "updated": "2026-12-29 12:44 UTC",
+  "feed_time": "2026-12-29T12:44:22.527760",
+  "total": 766,
+  "coded": 212,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 54,
-    "verbal cooperation": 47,
-    "material cooperation": 8
+    "material conflict": 111,
+    "verbal conflict": 55,
+    "verbal cooperation": 39,
+    "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 30
     },
     {
       "label": "Employ aerial weapons",
@@ -25,16 +25,16 @@
     },
     {
       "label": "Threaten",
-      "n": 16
+      "n": 14
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
+      "n": 14
     }
   ],
   "ticker": [
     {
-      "title": "UK \u2018can\u2019t support\u2019 US strikes against Cuba, Ed Miliband says",
+      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "United Kingdom \u2192 Cuba",
@@ -53,11 +53,22 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 12
+      "outlets": 9
     },
     {
-      "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after\u2026",
-      "source": "Guardian World",
+      "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 9
+    },
+    {
+      "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
+      "source": "France24",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
@@ -67,8 +78,8 @@
       "outlets": 7
     },
     {
-      "title": "Cuba: Trump issues stark warning after US airstrikes",
-      "source": "France24",
+      "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after\u2026",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
@@ -86,18 +97,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
-      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of plan\u2026",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
       "title": "Funeral held for Hezbollah commander killed in Israeli strike",
