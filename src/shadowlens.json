@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-29 05:37 UTC",
-  "feed_time": "2026-12-29T05:37:22.703091",
-  "total": 735,
+  "updated": "2026-12-29 06:38 UTC",
+  "feed_time": "2026-12-29T06:38:22.554265",
+  "total": 739,
   "coded": 226,
-  "outlets": 66,
+  "outlets": 65,
   "quad_hist": {
     "material conflict": 121,
-    "verbal conflict": 51,
-    "verbal cooperation": 50,
+    "verbal conflict": 52,
+    "verbal cooperation": 49,
     "material cooperation": 4
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 21
     },
     {
       "label": "Employ aerial weapons",
@@ -34,7 +34,7 @@
   ],
   "ticker": [
     {
-      "title": "US \u2018may go all the way\u2019, says Trump as world leaders condemn strikes on Cuba",
+      "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after\u2026",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
@@ -42,7 +42,7 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
-      "outlets": 18
+      "outlets": 16
     },
     {
       "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
@@ -78,6 +78,17 @@
       "outlets": 8
     },
     {
+      "title": "US \u2018may go all the way\u2019, says Trump as world leaders condemn strikes on Cuba",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 4
+    },
+    {
       "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
       "source": "NPR World",
       "risk": 10,
@@ -97,18 +108,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
-      "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Sudan \u2192 Ethiopia",
-      "code": "190",
-      "label": "Use conventional military for\u2026",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
       "title": "Gaza war death toll hits 75,000, health ministry says",
