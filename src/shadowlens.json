@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-29 21:52 UTC",
-  "feed_time": "2026-12-29T21:51:15.255534",
-  "total": 770,
-  "coded": 212,
-  "outlets": 65,
+  "updated": "2026-12-29 22:53 UTC",
+  "feed_time": "2026-12-29T22:53:22.620837",
+  "total": 769,
+  "coded": 215,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 102,
-    "verbal conflict": 57,
-    "verbal cooperation": 45,
+    "material conflict": 97,
+    "verbal conflict": 59,
+    "verbal cooperation": 51,
     "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
-    },
-    {
-      "label": "Threaten",
-      "n": 19
+      "n": 22
     },
     {
       "label": "Employ aerial weapons",
-      "n": 18
+      "n": 19
     },
     {
       "label": "Criticize or denounce",
-      "n": 16
+      "n": 17
+    },
+    {
+      "label": "Threaten",
+      "n": 17
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
+      "n": 13
     }
   ],
   "ticker": [
@@ -53,7 +53,18 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 10
+      "outlets": 11
+    },
+    {
+      "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 9
     },
     {
       "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
@@ -64,28 +75,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 6
-    },
-    {
-      "title": "Is the US attack on Cuba legal? Trump faces mounting questions",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 6
-    },
-    {
-      "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
-      "source": "ABC News",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 5
     },
     {
@@ -120,6 +109,17 @@
       "quad": "verbal conflict",
       "goldstein": -6.0,
       "outlets": 3
+    },
+    {
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source": "BBC World",
+      "risk": 10,
+      "dyad": "Lebanon \u2192 Israel",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 2
     }
   ]
 }
