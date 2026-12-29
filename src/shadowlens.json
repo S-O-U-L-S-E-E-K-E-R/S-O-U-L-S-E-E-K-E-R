@@ -1,27 +1,27 @@
 {
-  "updated": "2026-12-29 09:41 UTC",
-  "feed_time": "2026-12-29T09:41:24.258105",
-  "total": 734,
-  "coded": 219,
-  "outlets": 48,
+  "updated": "2026-12-29 10:42 UTC",
+  "feed_time": "2026-12-29T10:42:22.528571",
+  "total": 768,
+  "coded": 220,
+  "outlets": 64,
   "quad_hist": {
-    "material conflict": 116,
+    "material conflict": 111,
     "verbal conflict": 52,
-    "verbal cooperation": 47,
-    "material cooperation": 4
+    "verbal cooperation": 50,
+    "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 26
     },
     {
       "label": "Employ aerial weapons",
-      "n": 20
+      "n": 18
     },
     {
       "label": "Criticize or denounce",
-      "n": 17
+      "n": 16
     },
     {
       "label": "Threaten",
@@ -29,7 +29,7 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 14
+      "n": 13
     }
   ],
   "ticker": [
@@ -37,12 +37,12 @@
       "title": "UK \u2018can\u2019t support\u2019 US strikes against Cuba, Ed Miliband says",
       "source": "Guardian World",
       "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 17
+      "dyad": "United Kingdom \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 15
     },
     {
       "title": "Cuba Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Leaders\u2026",
@@ -53,29 +53,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 9
-    },
-    {
-      "title": "Cuba: Trump issues stark warning after US airstrikes",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 9
-    },
-    {
-      "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
-      "source": "BBC Top",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 8
+      "outlets": 10
     },
     {
       "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after\u2026",
@@ -89,8 +67,19 @@
       "outlets": 7
     },
     {
-      "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\"\u2026",
-      "source": "CBS News",
+      "title": "Cuba: Trump issues stark warning after US airstrikes",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 7
+    },
+    {
+      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+      "source": "NYT World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "180",
@@ -111,10 +100,21 @@
       "outlets": 4
     },
     {
-      "title": "US \u2018may go all the way\u2019, says Trump as world leaders condemn strikes on Cuba",
-      "source": "Guardian World",
+      "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
+      "source": "BBC Top",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 3
+    },
+    {
+      "title": "Iran officials denounce US attack on Cuba, warn of \u2018urgent threat\u2019 to peace",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
       "code": "111",
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
