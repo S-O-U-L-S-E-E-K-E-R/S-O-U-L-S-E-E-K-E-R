@@ -1,49 +1,38 @@
 {
-  "updated": "2026-12-29 22:53 UTC",
-  "feed_time": "2026-12-29T22:53:22.620837",
-  "total": 769,
-  "coded": 215,
+  "updated": "2026-12-29 23:54 UTC",
+  "feed_time": "2026-12-29T23:54:22.517993",
+  "total": 767,
+  "coded": 210,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 59,
-    "verbal cooperation": 51,
+    "material conflict": 93,
+    "verbal conflict": 60,
+    "verbal cooperation": 49,
     "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 19
+    },
+    {
+      "label": "Threaten",
+      "n": 18
     },
     {
       "label": "Employ aerial weapons",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Criticize or denounce",
       "n": 17
     },
     {
-      "label": "Threaten",
-      "n": 17
-    },
-    {
       "label": "Arrest, detain or charge",
-      "n": 13
+      "n": 14
     }
   ],
   "ticker": [
-    {
-      "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge d\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 12
-    },
     {
       "title": "UN Security Council members spar over US strike on Cuba, international law",
       "source": "AlJazeera",
@@ -64,7 +53,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 9
+      "outlets": 11
     },
     {
       "title": "US strikes on Cuba: An 'unprecedented' escalation 'in the modern era'",
@@ -75,7 +64,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 7
     },
     {
       "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
@@ -89,6 +78,17 @@
       "outlets": 5
     },
     {
+      "title": "Zelenskyy warns Russia planning significant New Year\u2019s Eve missile attack",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 4
+    },
+    {
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
       "source": "NYT World",
       "risk": 10,
@@ -100,26 +100,26 @@
       "outlets": 4
     },
     {
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "source": "DW",
+      "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge d\u2026",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 3
+      "dyad": "United Kingdom \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
     },
     {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "source": "BBC World",
+      "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
+      "source": "CBS News",
       "risk": 10,
-      "dyad": "Lebanon \u2192 Israel",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
+      "dyad": "United States \u2192 Cuba",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
+      "outlets": 3
     }
   ]
 }
