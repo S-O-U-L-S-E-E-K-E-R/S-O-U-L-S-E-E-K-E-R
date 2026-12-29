@@ -1,59 +1,48 @@
 {
-  "updated": "2026-12-29 12:44 UTC",
-  "feed_time": "2026-12-29T12:44:22.527760",
+  "updated": "2026-12-29 13:45 UTC",
+  "feed_time": "2026-12-29T13:45:15.381173",
   "total": 766,
-  "coded": 212,
+  "coded": 206,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 111,
+    "material conflict": 108,
     "verbal conflict": 55,
-    "verbal cooperation": 39,
-    "material cooperation": 7
+    "verbal cooperation": 37,
+    "material cooperation": 6
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 30
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 17
+      "n": 28
     },
     {
       "label": "Criticize or denounce",
       "n": 16
     },
     {
+      "label": "Employ aerial weapons",
+      "n": 16
+    },
+    {
       "label": "Threaten",
-      "n": 14
+      "n": 15
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 14
+      "n": 15
     }
   ],
   "ticker": [
     {
-      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+      "title": "US allies\u2019 response to Cuba attack is divided, and wary of causing diplomat\u2026",
       "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 15
-    },
-    {
-      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-      "source": "NYT World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 9
+      "outlets": 12
     },
     {
       "title": "Photos show scenes in Havana after U.S. strikes on Cuba",
@@ -64,7 +53,29 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 9
+      "outlets": 12
+    },
+    {
+      "title": "Andy Burnham says UK cannot support US strikes against Cuba",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United Kingdom \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 8
+    },
+    {
+      "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
+      "source": "ABC News",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 8
     },
     {
       "title": "Cuban diaspora in Miami celebrates US strikes on Havana",
@@ -75,24 +86,13 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
-      "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after\u2026",
-      "source": "Guardian World",
+      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
+      "source": "NYT World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 5
-    },
-    {
-      "title": "What next for Cuba\u2019s government and could Trump\u2019s attack backfire? What you\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Cuba \u2192 United States",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
@@ -111,14 +111,14 @@
       "outlets": 2
     },
     {
-      "title": "Iran officials denounce US attack on Cuba, warn of \u2018urgent threat\u2019 to peace",
-      "source": "AlJazeera",
+      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "source": "DW",
       "risk": 10,
-      "dyad": "Iran \u2192 United States",
-      "code": "111",
-      "label": "Criticize or denounce",
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
       "quad": "verbal conflict",
-      "goldstein": -2.0,
+      "goldstein": -6.0,
       "outlets": 2
     }
   ]
