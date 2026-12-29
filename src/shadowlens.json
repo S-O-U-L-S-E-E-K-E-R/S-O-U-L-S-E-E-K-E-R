@@ -1,22 +1,22 @@
 {
-  "updated": "2026-12-29 15:47 UTC",
-  "feed_time": "2026-12-29T15:47:22.675612",
-  "total": 769,
-  "coded": 196,
+  "updated": "2026-12-29 16:48 UTC",
+  "feed_time": "2026-12-29T16:48:22.510964",
+  "total": 767,
+  "coded": 186,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 55,
-    "verbal cooperation": 37,
-    "material cooperation": 7
+    "material conflict": 94,
+    "verbal conflict": 51,
+    "verbal cooperation": 35,
+    "material cooperation": 6
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 27
+      "n": 28
     },
     {
-      "label": "Criticize or denounce",
+      "label": "Threaten",
       "n": 14
     },
     {
@@ -24,11 +24,11 @@
       "n": 14
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 12
+      "label": "Criticize or denounce",
+      "n": 13
     },
     {
-      "label": "Threaten",
+      "label": "Employ aerial weapons",
       "n": 12
     }
   ],
@@ -42,18 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 18
-    },
-    {
-      "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
-      "source": "Intercept",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "113",
-      "label": "Rally opposition",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 11
+      "outlets": 19
     },
     {
       "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
@@ -64,18 +53,18 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 7
+      "outlets": 8
     },
     {
-      "title": "UK says it cannot support US strikes on Cuba",
-      "source": "MEE",
+      "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
+      "source": "Intercept",
       "risk": 10,
-      "dyad": "United Kingdom \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 7
+      "dyad": "United States \u2192 Cuba",
+      "code": "113",
+      "label": "Rally opposition",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 8
     },
     {
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
@@ -86,17 +75,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 5
+      "outlets": 6
     },
     {
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "source": "DW",
+      "title": "UK says it cannot support US strikes on Cuba",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
+      "dyad": "United Kingdom \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 4
     },
     {
@@ -111,14 +100,25 @@
       "outlets": 2
     },
     {
-      "title": "K-pop star Rain faces calls to cancel Myanmar show, avoid being \u2018propaganda\u2026",
-      "source": "SCMP",
+      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "source": "DW",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 2
+    },
+    {
+      "title": "Russian strikes on\u00a0Ukraine's Zaporizhzhia kill at least 3 ahead of second h\u2026",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 2
     }
   ]
