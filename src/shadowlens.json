@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-29 00:32 UTC",
-  "feed_time": "2026-12-29T00:32:22.639942",
-  "total": 721,
-  "coded": 225,
-  "outlets": 65,
+  "updated": "2026-12-29 03:35 UTC",
+  "feed_time": "2026-12-29T03:35:23.854550",
+  "total": 679,
+  "coded": 212,
+  "outlets": 47,
   "quad_hist": {
-    "material conflict": 120,
-    "verbal conflict": 51,
-    "verbal cooperation": 47,
-    "material cooperation": 7
+    "material conflict": 114,
+    "verbal conflict": 55,
+    "verbal cooperation": 40,
+    "material cooperation": 3
   },
   "top_labels": [
     {
       "label": "Employ aerial weapons",
-      "n": 27
+      "n": 24
     },
     {
       "label": "Use unconventional violence",
@@ -21,15 +21,15 @@
     },
     {
       "label": "Use conventional military force",
-      "n": 18
+      "n": 17
+    },
+    {
+      "label": "Criticize or denounce",
+      "n": 16
     },
     {
       "label": "Arrest, detain or charge",
       "n": 14
-    },
-    {
-      "label": "Attack cybernetically",
-      "n": 13
     }
   ],
   "ticker": [
@@ -42,10 +42,10 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 22
+      "outlets": 21
     },
     {
-      "title": "Live Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Cuba\u2019s\u2026",
+      "title": "Cuba Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Leaders\u2026",
       "source": "NYT World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
@@ -53,7 +53,18 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 10
+      "outlets": 11
+    },
+    {
+      "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\"\u2026",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 4
     },
     {
       "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
@@ -64,26 +75,15 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 3
     },
     {
-      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 4
-    },
-    {
-      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of plan\u2026",
+      "title": "Sudan clashes with Ethiopia over RSF cross border attacks",
       "source": "France24",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "dyad": "Sudan \u2192 Ethiopia",
+      "code": "190",
+      "label": "Use conventional military for\u2026",
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
@@ -111,10 +111,10 @@
       "outlets": 2
     },
     {
-      "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-      "source": "CBS News",
+      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+      "source": "DW",
       "risk": 10,
-      "dyad": "Cuba \u2192 United States",
+      "dyad": "Ukraine \u2192 Russia",
       "code": "130",
       "label": "Threaten",
       "quad": "verbal conflict",
