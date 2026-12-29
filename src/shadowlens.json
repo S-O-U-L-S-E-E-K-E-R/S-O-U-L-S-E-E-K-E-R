@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-29 08:40 UTC",
-  "feed_time": "2026-12-29T08:39:15.175798",
-  "total": 746,
-  "coded": 216,
-  "outlets": 65,
+  "updated": "2026-12-29 09:41 UTC",
+  "feed_time": "2026-12-29T09:41:24.258105",
+  "total": 734,
+  "coded": 219,
+  "outlets": 48,
   "quad_hist": {
-    "material conflict": 114,
-    "verbal conflict": 51,
-    "verbal cooperation": 48,
-    "material cooperation": 3
+    "material conflict": 116,
+    "verbal conflict": 52,
+    "verbal cooperation": 47,
+    "material cooperation": 4
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 25
     },
     {
       "label": "Employ aerial weapons",
@@ -25,16 +25,16 @@
     },
     {
       "label": "Threaten",
-      "n": 15
+      "n": 14
     },
     {
-      "label": "Arrest, detain or charge",
+      "label": "Use conventional military force",
       "n": 14
     }
   ],
   "ticker": [
     {
-      "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after\u2026",
+      "title": "UK \u2018can\u2019t support\u2019 US strikes against Cuba, Ed Miliband says",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
@@ -43,17 +43,6 @@
       "quad": "verbal conflict",
       "goldstein": -6.0,
       "outlets": 17
-    },
-    {
-      "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
-      "source": "BBC Top",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 9
     },
     {
       "title": "Cuba Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Leaders\u2026",
@@ -76,6 +65,28 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 9
+    },
+    {
+      "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
+      "source": "BBC Top",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 8
+    },
+    {
+      "title": "Cuba\u2019s leader says country will not surrender as Trump issues threats after\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 7
     },
     {
       "title": "Latest on U.S. strikes against Cuba as Trump claims \"new and deadly threat\"\u2026",
@@ -108,17 +119,6 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 3
-    },
-    {
-      "title": "Cuba says \u2018nobody here surrenders\u2019 as Trump threatens further attacks \u2013 live",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Cuba \u2192 United States",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
       "outlets": 3
     }
   ]
