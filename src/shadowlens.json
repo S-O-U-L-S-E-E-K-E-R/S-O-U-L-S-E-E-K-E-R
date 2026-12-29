@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-29 06:38 UTC",
-  "feed_time": "2026-12-29T06:38:22.554265",
-  "total": 739,
-  "coded": 226,
+  "updated": "2026-12-29 07:39 UTC",
+  "feed_time": "2026-12-29T07:39:15.182287",
+  "total": 751,
+  "coded": 227,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 121,
-    "verbal conflict": 52,
+    "material conflict": 119,
+    "verbal conflict": 56,
     "verbal cooperation": 49,
-    "material cooperation": 4
+    "material cooperation": 3
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
+      "label": "Employ aerial weapons",
       "n": 21
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Use unconventional violence",
       "n": 20
     },
     {
-      "label": "Use conventional military force",
+      "label": "Criticize or denounce",
       "n": 17
     },
     {
@@ -28,7 +28,7 @@
       "n": 17
     },
     {
-      "label": "Criticize or denounce",
+      "label": "Attack cybernetically",
       "n": 15
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
-      "outlets": 16
+      "outlets": 17
     },
     {
       "title": "The Papers:  Trump's 'Cuban missile crisis' condemned",
@@ -56,8 +56,8 @@
       "outlets": 9
     },
     {
-      "title": "Trump claims Cuba posed \u2018direct threat\u2019 to US as he defends airstrikes",
-      "source": "Guardian World",
+      "title": "Cuba Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Leaders\u2026",
+      "source": "NYT World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
@@ -67,26 +67,15 @@
       "outlets": 9
     },
     {
-      "title": "Cuba Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Leaders\u2026",
-      "source": "NYT World",
+      "title": "Cuba: Trump issues stark warning after US airstrikes",
+      "source": "France24",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 8
-    },
-    {
-      "title": "US \u2018may go all the way\u2019, says Trump as world leaders condemn strikes on Cuba",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 4
+      "outlets": 7
     },
     {
       "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
@@ -111,14 +100,25 @@
       "outlets": 4
     },
     {
-      "title": "Gaza war death toll hits 75,000, health ministry says",
-      "source": "SCMP",
+      "title": "US \u2018may go all the way\u2019, says Trump as world leaders condemn strikes on Cuba",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 3
+    },
+    {
+      "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of plan\u2026",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 3
     }
   ]
