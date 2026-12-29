@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-28 23:32 UTC",
-  "feed_time": "2026-12-28T23:31:24.108515",
-  "total": 715,
-  "coded": 221,
-  "outlets": 64,
+  "updated": "2026-12-29 00:32 UTC",
+  "feed_time": "2026-12-29T00:32:22.639942",
+  "total": 721,
+  "coded": 225,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 116,
-    "verbal conflict": 50,
+    "material conflict": 120,
+    "verbal conflict": 51,
     "verbal cooperation": 47,
-    "material cooperation": 8
+    "material cooperation": 7
   },
   "top_labels": [
     {
       "label": "Employ aerial weapons",
-      "n": 26
+      "n": 27
     },
     {
       "label": "Use unconventional violence",
-      "n": 18
+      "n": 20
     },
     {
       "label": "Use conventional military force",
-      "n": 17
+      "n": 18
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Attack cybernetically",
@@ -34,15 +34,15 @@
   ],
   "ticker": [
     {
-      "title": "US Congress reacts to Trump\u2019s military attack on Cuba",
-      "source": "AlJazeera",
+      "title": "US \u2018may go all the way\u2019, says Trump as world leaders condemn strikes on Cuba",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 20
+      "outlets": 22
     },
     {
       "title": "Live Updates: Trump Claims U.S. Faced \u2018Direct\u2019 Threat While Warning Cuba\u2019s\u2026",
@@ -56,6 +56,17 @@
       "outlets": 10
     },
     {
+      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
+      "source": "NPR World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 5
+    },
+    {
       "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
       "source": "DW",
       "risk": 10,
@@ -65,17 +76,6 @@
       "quad": "verbal conflict",
       "goldstein": -6.0,
       "outlets": 4
-    },
-    {
-      "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-      "source": "NPR World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
     },
     {
       "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of plan\u2026",
@@ -89,14 +89,14 @@
       "outlets": 3
     },
     {
-      "title": "Top Democrats Respond to Trump\u2019s Cuba Attack by Arguing About Procedure",
-      "source": "Intercept",
+      "title": "US used mix of aircraft, ships, overhead intelligence assets to strike Cuba\u2026",
+      "source": "Jerusalem Post",
       "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "dyad": "President \u2192 Cuba",
+      "code": "025",
+      "label": "Appeal to yield",
+      "quad": "verbal cooperation",
+      "goldstein": -0.3,
       "outlets": 3
     },
     {
