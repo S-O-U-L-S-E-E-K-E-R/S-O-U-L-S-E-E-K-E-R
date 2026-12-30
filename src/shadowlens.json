@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-30 17:11 UTC",
-  "feed_time": "2026-12-30T17:11:23.820080",
-  "total": 788,
-  "coded": 198,
-  "outlets": 67,
+  "updated": "2026-12-30 18:12 UTC",
+  "feed_time": "2026-12-30T18:12:22.655735",
+  "total": 800,
+  "coded": 199,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 94,
-    "verbal conflict": 48,
-    "verbal cooperation": 44,
+    "material conflict": 98,
+    "verbal conflict": 47,
+    "verbal cooperation": 42,
     "material cooperation": 12
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 19
+      "n": 21
     },
     {
       "label": "Attack cybernetically",
-      "n": 17
+      "n": 20
     },
     {
       "label": "Employ aerial weapons",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Criticize or denounce",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Threaten",
@@ -33,17 +33,6 @@
     }
   ],
   "ticker": [
-    {
-      "title": "Russian barrage hits Ukraine hours before New Year truce",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 10
-    },
     {
       "title": "WATCH:  Was the US military strike on Cuba constitutional?",
       "source": "ABC News",
@@ -56,6 +45,17 @@
       "outlets": 8
     },
     {
+      "title": "Russian barrage hits Ukraine hours before New Year truce",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 8
+    },
+    {
       "title": "Fallout grows from U.S. strikes on Cuba",
       "source": "CBS News",
       "risk": 10,
@@ -64,11 +64,11 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
-      "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
-      "source": "Guardian World",
+      "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
+      "source": "Breaking Defense",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "180",
@@ -97,7 +97,18 @@
       "label": "Consult",
       "quad": "verbal cooperation",
       "goldstein": 1.0,
-      "outlets": 4
+      "outlets": 3
+    },
+    {
+      "title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
+      "source": "Mercopress",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 3
     },
     {
       "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
@@ -108,17 +119,6 @@
       "label": "",
       "quad": null,
       "goldstein": null,
-      "outlets": 2
-    },
-    {
-      "title": "Trump overturns Obama's openings to Iran and Cuba",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 2
     }
   ]
