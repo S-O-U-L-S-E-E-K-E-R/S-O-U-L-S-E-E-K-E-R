@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-30 06:00 UTC",
-  "feed_time": "2026-12-30T06:00:23.860403",
-  "total": 756,
-  "coded": 201,
-  "outlets": 49,
+  "updated": "2026-12-30 07:01 UTC",
+  "feed_time": "2026-12-30T07:01:22.748962",
+  "total": 773,
+  "coded": 197,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 89,
-    "verbal conflict": 51,
+    "material conflict": 84,
+    "verbal conflict": 53,
     "verbal cooperation": 52,
-    "material cooperation": 9
+    "material cooperation": 8
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 18
+      "n": 17
     },
     {
       "label": "Threaten",
+      "n": 17
+    },
+    {
+      "label": "Employ aerial weapons",
       "n": 17
     },
     {
@@ -29,10 +29,21 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 12
+      "n": 11
     }
   ],
   "ticker": [
+    {
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 10
+    },
     {
       "title": "WATCH:  Was the US military strike on Cuba constitutional?",
       "source": "ABC News",
@@ -42,7 +53,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 11
+      "outlets": 10
     },
     {
       "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
@@ -53,18 +64,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 10
-    },
-    {
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 8
+      "outlets": 9
     },
     {
       "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
@@ -86,17 +86,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 4
-    },
-    {
-      "title": "Burnham says UK \u2018can\u2019t support\u2019 Trump\u2019s strikes on Cuba as ministers urge d\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United Kingdom \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 3
     },
     {
@@ -115,6 +104,17 @@
       "source": "Intercept",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 3
+    },
+    {
+      "title": "US envoy to UN says Cuba\u2019s weapons \u2018mirror\u2019 Iran's",
+      "source": "MEE",
+      "risk": 10,
+      "dyad": "United States \u2192 UN",
       "code": "111",
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
