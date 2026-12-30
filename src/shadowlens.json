@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-30 20:14 UTC",
-  "feed_time": "2026-12-30T20:14:22.522332",
-  "total": 794,
-  "coded": 205,
-  "outlets": 66,
+  "updated": "2026-12-30 21:15 UTC",
+  "feed_time": "2026-12-30T21:15:15.105962",
+  "total": 793,
+  "coded": 206,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 93,
-    "verbal conflict": 52,
-    "verbal cooperation": 43,
-    "material cooperation": 17
+    "material conflict": 101,
+    "verbal conflict": 48,
+    "verbal cooperation": 41,
+    "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 26
     },
     {
       "label": "Attack cybernetically",
-      "n": 18
-    },
-    {
-      "label": "Criticize or denounce",
-      "n": 14
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
+      "n": 16
+    },
+    {
+      "label": "Criticize or denounce",
       "n": 13
     },
     {
       "label": "Threaten",
-      "n": 13
+      "n": 11
     }
   ],
   "ticker": [
@@ -45,17 +45,6 @@
       "outlets": 8
     },
     {
-      "title": "Russian barrage hits Ukraine hours before New Year truce",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 8
-    },
-    {
       "title": "Fallout grows from U.S. strikes on Cuba",
       "source": "CBS News",
       "risk": 10,
@@ -64,6 +53,28 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 5
+    },
+    {
+      "title": "Russian barrage hits Ukraine hours before New Year truce",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
+      "outlets": 5
+    },
+    {
+      "title": "Trump says 'strong feeling' Putin wants to end Ukraine war",
+      "source": "Hindustan Times",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "046",
+      "label": "Engage in negotiation",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
       "outlets": 5
     },
     {
@@ -89,6 +100,17 @@
       "outlets": 4
     },
     {
+      "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
+      "source": "DW",
+      "risk": 10,
+      "dyad": "Israel \u2192 Militant",
+      "code": "030",
+      "label": "Express intent to cooperate",
+      "quad": "verbal cooperation",
+      "goldstein": 4.0,
+      "outlets": 3
+    },
+    {
       "title": "Cuba: Trump defends strikes and hails \"extremely good\" talks",
       "source": "France24",
       "risk": 10,
@@ -98,28 +120,6 @@
       "quad": "verbal cooperation",
       "goldstein": 1.0,
       "outlets": 3
-    },
-    {
-      "title": "Yemen's Houthis say they struck tanker at Saudi port",
-      "source": "MEE",
-      "risk": 10,
-      "dyad": "Yemen \u2192 Saudi Arabia",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
-    },
-    {
-      "title": "Cuban president vows never to surrender as world leaders condemn Trump\u2019s ai\u2026",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "Cuba \u2192 United States",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
     }
   ]
 }
