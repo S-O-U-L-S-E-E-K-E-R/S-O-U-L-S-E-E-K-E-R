@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-30 18:12 UTC",
-  "feed_time": "2026-12-30T18:12:22.655735",
-  "total": 800,
+  "updated": "2026-12-30 19:13 UTC",
+  "feed_time": "2026-12-30T19:13:23.663269",
+  "total": 780,
   "coded": 199,
-  "outlets": 68,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 98,
-    "verbal conflict": 47,
-    "verbal cooperation": 42,
-    "material cooperation": 12
+    "material conflict": 97,
+    "verbal conflict": 49,
+    "verbal cooperation": 40,
+    "material cooperation": 13
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 20
+      "n": 19
     },
     {
       "label": "Employ aerial weapons",
       "n": 14
     },
     {
-      "label": "Criticize or denounce",
+      "label": "Threaten",
       "n": 13
     },
     {
-      "label": "Threaten",
-      "n": 11
+      "label": "Criticize or denounce",
+      "n": 13
     }
   ],
   "ticker": [
@@ -56,17 +56,6 @@
       "outlets": 8
     },
     {
-      "title": "Fallout grows from U.S. strikes on Cuba",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 6
-    },
-    {
       "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
       "source": "Breaking Defense",
       "risk": 10,
@@ -76,6 +65,17 @@
       "quad": "material conflict",
       "goldstein": -9.0,
       "outlets": 6
+    },
+    {
+      "title": "Fallout grows from U.S. strikes on Cuba",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 5
     },
     {
       "title": "Ukraine hit by huge missile and drone attack as Trump says Putin wants peace",
