@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-30 21:15 UTC",
-  "feed_time": "2026-12-30T21:15:15.105962",
-  "total": 793,
-  "coded": 206,
+  "updated": "2026-12-30 22:16 UTC",
+  "feed_time": "2026-12-30T22:15:15.239249",
+  "total": 790,
+  "coded": 204,
   "outlets": 68,
   "quad_hist": {
-    "material conflict": 101,
-    "verbal conflict": 48,
+    "material conflict": 99,
+    "verbal conflict": 49,
     "verbal cooperation": 41,
-    "material cooperation": 16
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 27
     },
     {
       "label": "Attack cybernetically",
@@ -21,11 +21,11 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 16
+      "n": 15
     },
     {
       "label": "Criticize or denounce",
-      "n": 13
+      "n": 12
     },
     {
       "label": "Threaten",
@@ -34,26 +34,15 @@
   ],
   "ticker": [
     {
-      "title": "WATCH:  Was the US military strike on Cuba constitutional?",
-      "source": "ABC News",
+      "title": "Watch: On the ground in Cuba after US strikes",
+      "source": "BBC World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 8
-    },
-    {
-      "title": "Fallout grows from U.S. strikes on Cuba",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 11
     },
     {
       "title": "Russian barrage hits Ukraine hours before New Year truce",
@@ -64,7 +53,7 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
-      "outlets": 5
+      "outlets": 6
     },
     {
       "title": "Trump says 'strong feeling' Putin wants to end Ukraine war",
@@ -75,6 +64,17 @@
       "label": "Engage in negotiation",
       "quad": "verbal cooperation",
       "goldstein": 1.0,
+      "outlets": 6
+    },
+    {
+      "title": "Fallout grows from U.S. strikes on Cuba",
+      "source": "CBS News",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 5
     },
     {
@@ -97,7 +97,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
       "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
