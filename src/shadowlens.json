@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-30 19:13 UTC",
-  "feed_time": "2026-12-30T19:13:23.663269",
-  "total": 780,
-  "coded": 199,
-  "outlets": 49,
+  "updated": "2026-12-30 20:14 UTC",
+  "feed_time": "2026-12-30T20:14:22.522332",
+  "total": 794,
+  "coded": 205,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 97,
-    "verbal conflict": 49,
-    "verbal cooperation": 40,
-    "material cooperation": 13
+    "material conflict": 93,
+    "verbal conflict": 52,
+    "verbal cooperation": 43,
+    "material cooperation": 17
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 25
     },
     {
       "label": "Attack cybernetically",
-      "n": 19
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 14
-    },
-    {
-      "label": "Threaten",
-      "n": 13
+      "n": 18
     },
     {
       "label": "Criticize or denounce",
+      "n": 14
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 13
+    },
+    {
+      "label": "Threaten",
       "n": 13
     }
   ],
@@ -56,17 +56,6 @@
       "outlets": 8
     },
     {
-      "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
-      "source": "Breaking Defense",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 6
-    },
-    {
       "title": "Fallout grows from U.S. strikes on Cuba",
       "source": "CBS News",
       "risk": 10,
@@ -75,6 +64,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 5
+    },
+    {
+      "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
+      "source": "Breaking Defense",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 5
     },
     {
@@ -100,25 +100,25 @@
       "outlets": 3
     },
     {
-      "title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
-      "source": "Mercopress",
+      "title": "Yemen's Houthis say they struck tanker at Saudi port",
+      "source": "MEE",
       "risk": 10,
-      "dyad": "United States \u2192 Cuba",
+      "dyad": "Yemen \u2192 Saudi Arabia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump\u2019s ai\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
       "code": "111",
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 3
-    },
-    {
-      "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
-      "source": "ABC News",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
       "outlets": 2
     }
   ]
