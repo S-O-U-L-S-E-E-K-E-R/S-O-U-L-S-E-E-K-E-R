@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30 03:58 UTC",
-  "feed_time": "2026-12-30T03:57:15.134051",
+  "updated": "2026-12-30 04:59 UTC",
+  "feed_time": "2026-12-30T04:59:22.674990",
   "total": 776,
-  "coded": 214,
-  "outlets": 66,
+  "coded": 209,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 92,
-    "verbal conflict": 56,
-    "verbal cooperation": 57,
+    "material conflict": 88,
+    "verbal conflict": 54,
+    "verbal cooperation": 58,
     "material cooperation": 9
   },
   "top_labels": [
@@ -17,15 +17,15 @@
     },
     {
       "label": "Threaten",
-      "n": 19
+      "n": 18
+    },
+    {
+      "label": "Criticize or denounce",
+      "n": 16
     },
     {
       "label": "Employ aerial weapons",
       "n": 16
-    },
-    {
-      "label": "Criticize or denounce",
-      "n": 15
     },
     {
       "label": "Attack cybernetically",
@@ -42,7 +42,7 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 12
+      "outlets": 11
     },
     {
       "title": "WATCH:  Was the US military strike on Cuba constitutional?",
@@ -53,18 +53,18 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 10
+      "outlets": 11
     },
     {
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "source": "AlJazeera",
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "source": "Guardian World",
       "risk": 10,
-      "dyad": "UN \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 8
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 7
     },
     {
       "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
@@ -75,17 +75,6 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 4
-    },
-    {
-      "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
-      "source": "ABC News",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "046",
-      "label": "Engage in negotiation",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
       "outlets": 4
     },
     {
@@ -100,6 +89,28 @@
       "outlets": 3
     },
     {
+      "title": "Ukraine war briefing: Russian air strikes hit Kyiv ahead of New Year ceasef\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
+      "source": "ABC News",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "046",
+      "label": "Engage in negotiation",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
+      "outlets": 3
+    },
+    {
       "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
       "source": "Intercept",
       "risk": 10,
@@ -109,17 +120,6 @@
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 3
-    },
-    {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Lebanon \u2192 Israel",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
     }
   ]
 }
