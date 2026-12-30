@@ -1,49 +1,38 @@
 {
-  "updated": "2026-12-30 13:07 UTC",
-  "feed_time": "2026-12-30T13:07:22.715211",
-  "total": 792,
-  "coded": 207,
+  "updated": "2026-12-30 14:08 UTC",
+  "feed_time": "2026-12-30T14:08:23.211834",
+  "total": 790,
+  "coded": 209,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 96,
-    "verbal conflict": 54,
-    "verbal cooperation": 49,
-    "material cooperation": 8
+    "material conflict": 98,
+    "verbal conflict": 53,
+    "verbal cooperation": 48,
+    "material cooperation": 10
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 17
+      "n": 21
     },
     {
       "label": "Attack cybernetically",
+      "n": 17
+    },
+    {
+      "label": "Threaten",
       "n": 16
     },
     {
       "label": "Criticize or denounce",
-      "n": 15
+      "n": 13
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
-    },
-    {
-      "label": "Threaten",
-      "n": 14
+      "n": 13
     }
   ],
   "ticker": [
-    {
-      "title": "Cuban Americans in Miami optimistic after US attack: \u2018A free Cuba will star\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Cuba \u2192 United States",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 8
-    },
     {
       "title": "Russian barrage hits Ukraine hours before New Year truce",
       "source": "France24",
@@ -53,29 +42,7 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
-      "outlets": 8
-    },
-    {
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "source": "Guardian World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 7
-    },
-    {
-      "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
-      "source": "ABC News",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "040",
-      "label": "Consult",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
-      "outlets": 6
+      "outlets": 10
     },
     {
       "title": "WATCH:  Was the US military strike on Cuba constitutional?",
@@ -86,11 +53,44 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
+      "outlets": 9
+    },
+    {
+      "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
+      "source": "ABC News",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
+      "outlets": 7
+    },
+    {
+      "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
+      "source": "Breaking Defense",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 6
+    },
+    {
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 4
     },
     {
       "title": "Ukraine hit by huge missile and drone attack on eve of new year ceasefire",
-      "source": "Guardian Top",
+      "source": "Guardian World",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
       "code": "195",
@@ -100,23 +100,23 @@
       "outlets": 3
     },
     {
-      "title": "Houthis Claim Strikes on Saudi Energy Sites, Call for Red Sea Port Evacuati\u2026",
-      "source": "Sahel Intel",
+      "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
+      "source": "CBS News",
       "risk": 10,
-      "dyad": "Saudi Arabia \u2192 Yemen",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 3
+      "dyad": "United States \u2192 Cuba",
+      "code": "040",
+      "label": "Consult",
+      "quad": "verbal cooperation",
+      "goldstein": 1.0,
+      "outlets": 2
     },
     {
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "source": "BBC World",
+      "title": "Iran accuses Israel of assassinating scientist killed in truck explosion ne\u2026",
+      "source": "Jerusalem Post",
       "risk": 10,
-      "dyad": "Lebanon \u2192 Israel",
-      "code": "111",
-      "label": "Criticize or denounce",
+      "dyad": "Iran \u2192 Israel",
+      "code": "112",
+      "label": "Accuse",
       "quad": "verbal conflict",
       "goldstein": -2.0,
       "outlets": 2
