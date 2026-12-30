@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-30 07:01 UTC",
-  "feed_time": "2026-12-30T07:01:22.748962",
-  "total": 773,
-  "coded": 197,
+  "updated": "2026-12-30 08:02 UTC",
+  "feed_time": "2026-12-30T08:02:23.710412",
+  "total": 783,
+  "coded": 199,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 84,
-    "verbal conflict": 53,
+    "material conflict": 89,
+    "verbal conflict": 50,
     "verbal cooperation": 52,
     "material cooperation": 8
   },
   "top_labels": [
     {
-      "label": "Use unconventional violence",
-      "n": 17
-    },
-    {
-      "label": "Threaten",
-      "n": 17
-    },
-    {
       "label": "Employ aerial weapons",
       "n": 17
     },
     {
-      "label": "Criticize or denounce",
+      "label": "Use unconventional violence",
+      "n": 16
+    },
+    {
+      "label": "Threaten",
       "n": 16
     },
     {
       "label": "Attack cybernetically",
-      "n": 11
+      "n": 13
+    },
+    {
+      "label": "Arrest, detain or charge",
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,18 +42,7 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 10
-    },
-    {
-      "title": "WATCH:  Was the US military strike on Cuba constitutional?",
-      "source": "ABC News",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 10
+      "outlets": 13
     },
     {
       "title": "Divided and evasive: US allies\u2019 response to Cuba attack fails credibility t\u2026",
@@ -64,7 +53,18 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 9
+      "outlets": 8
+    },
+    {
+      "title": "WATCH:  Was the US military strike on Cuba constitutional?",
+      "source": "ABC News",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 8
     },
     {
       "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
@@ -78,17 +78,6 @@
       "outlets": 5
     },
     {
-      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
       "title": "US strikes Cuba and Trump suggests 'we may go all the way'",
       "source": "ABC News",
       "risk": 10,
@@ -97,7 +86,7 @@
       "label": "Engage in negotiation",
       "quad": "verbal cooperation",
       "goldstein": 1.0,
-      "outlets": 3
+      "outlets": 4
     },
     {
       "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
@@ -111,15 +100,26 @@
       "outlets": 3
     },
     {
-      "title": "US envoy to UN says Cuba\u2019s weapons \u2018mirror\u2019 Iran's",
-      "source": "MEE",
+      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+      "source": "BBC World",
       "risk": 10,
-      "dyad": "United States \u2192 UN",
+      "dyad": "Lebanon \u2192 Israel",
       "code": "111",
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 3
+      "outlets": 2
+    },
+    {
+      "title": "Yemen\u2019s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "Yemen \u2192 Saudi Arabia",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
     }
   ]
 }
