@@ -1,34 +1,34 @@
 {
-  "updated": "2026-12-30 10:04 UTC",
-  "feed_time": "2026-12-30T10:03:15.076602",
+  "updated": "2026-12-30 11:05 UTC",
+  "feed_time": "2026-12-30T11:05:22.531790",
   "total": 786,
-  "coded": 203,
+  "coded": 200,
   "outlets": 67,
   "quad_hist": {
     "material conflict": 92,
-    "verbal conflict": 54,
-    "verbal cooperation": 50,
-    "material cooperation": 7
+    "verbal conflict": 51,
+    "verbal cooperation": 49,
+    "material cooperation": 8
   },
   "top_labels": [
     {
-      "label": "Threaten",
-      "n": 18
-    },
-    {
       "label": "Use unconventional violence",
-      "n": 18
+      "n": 17
     },
     {
       "label": "Criticize or denounce",
       "n": 15
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Threaten",
       "n": 15
     },
     {
       "label": "Attack cybernetically",
+      "n": 15
+    },
+    {
+      "label": "Arrest, detain or charge",
       "n": 15
     }
   ],
@@ -42,7 +42,7 @@
       "label": "Criticize or denounce",
       "quad": "verbal conflict",
       "goldstein": -2.0,
-      "outlets": 9
+      "outlets": 8
     },
     {
       "title": "WATCH:  Was the US military strike on Cuba constitutional?",
@@ -67,17 +67,6 @@
       "outlets": 6
     },
     {
-      "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
-      "source": "Breaking Defense",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 3
-    },
-    {
       "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
       "source": "Intercept",
       "risk": 10,
@@ -100,18 +89,7 @@
       "outlets": 2
     },
     {
-      "title": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
-    },
-    {
-      "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+      "title": "Russian missile attack pummels Ukraine hours before New Year ceasefire",
       "source": "France24",
       "risk": 10,
       "dyad": "Russia \u2192 Ukraine",
@@ -119,6 +97,28 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 2
+    },
+    {
+      "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "UN \u2192 Cuba",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
+      "outlets": 2
+    },
+    {
+      "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
+      "source": "RFI",
+      "risk": 10,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 2
     }
   ]
