@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-31 16:34 UTC",
-  "feed_time": "2026-12-31T16:33:15.080447",
-  "total": 779,
-  "coded": 217,
-  "outlets": 66,
+  "updated": "2026-12-31 17:35 UTC",
+  "feed_time": "2026-12-31T17:35:23.679711",
+  "total": 784,
+  "coded": 209,
+  "outlets": 67,
   "quad_hist": {
-    "material conflict": 116,
-    "verbal conflict": 45,
-    "verbal cooperation": 39,
-    "material cooperation": 17
+    "material conflict": 110,
+    "verbal conflict": 40,
+    "verbal cooperation": 43,
+    "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 25
     },
     {
       "label": "Attack cybernetically",
-      "n": 19
+      "n": 18
     },
     {
       "label": "Use conventional military force",
-      "n": 16
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
+      "n": 14
     },
     {
       "label": "Investigate",
       "n": 12
+    },
+    {
+      "label": "Employ aerial weapons",
+      "n": 11
     }
   ],
   "ticker": [
@@ -45,17 +45,6 @@
       "outlets": 7
     },
     {
-      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US\u2026",
-      "source": "DefenseNews",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 6
-    },
-    {
       "title": "Obama\u2019s Cuba negotiator Ricardo Z\u00fa\u00f1iga on Trump\u2019s airstrikes: \u2018It\u2019s a recip\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -64,17 +53,6 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 5
-    },
-    {
-      "title": "Cuba strikes: Trump's military action faces backlash at home",
-      "source": "France24",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
       "outlets": 5
     },
     {
@@ -100,25 +78,47 @@
       "outlets": 4
     },
     {
-      "title": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-      "source": "NYT World",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
-      "outlets": 1
-    },
-    {
-      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Lo\u2026",
-      "source": "NYT World",
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US\u2026",
+      "source": "DefenseNews",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "Cuban president vows never to surrender as US urges Americans to consider l\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
+      "outlets": 2
+    },
+    {
+      "title": "Russia-Ukraine New Year's truce appears to hold",
+      "source": "France24",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 2
+    },
+    {
+      "title": "2026 in review: Wars, elections and the year\u2019s biggest stories",
+      "source": "AlJazeera",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
       "outlets": 1
     }
   ]
