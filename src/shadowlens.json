@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-31 13:31 UTC",
-  "feed_time": "2026-12-31T13:31:22.648884",
-  "total": 781,
+  "updated": "2026-12-31 14:32 UTC",
+  "feed_time": "2026-12-31T14:32:22.516537",
+  "total": 780,
   "coded": 217,
   "outlets": 65,
   "quad_hist": {
-    "material conflict": 118,
-    "verbal conflict": 40,
-    "verbal cooperation": 42,
-    "material cooperation": 17
+    "material conflict": 123,
+    "verbal conflict": 43,
+    "verbal cooperation": 38,
+    "material cooperation": 13
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 24
+      "n": 25
     },
     {
       "label": "Use conventional military force",
@@ -24,26 +24,15 @@
       "n": 19
     },
     {
-      "label": "Investigate",
-      "n": 13
+      "label": "Employ aerial weapons",
+      "n": 14
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 12
+      "label": "Investigate",
+      "n": 13
     }
   ],
   "ticker": [
-    {
-      "title": "Obama\u2019s Cuba negotiator Ricardo Z\u00fa\u00f1iga on Trump\u2019s airstrikes: \u2018It\u2019s a recip\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Cuba \u2192 United States",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 6
-    },
     {
       "title": "Iran says it is \u2018locked and loaded\u2019 after reports Trump is planning large-s\u2026",
       "source": "Guardian Top",
@@ -59,11 +48,22 @@
       "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
       "source": "CBS News",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
-      "code": "084",
-      "label": "Return or release",
-      "quad": "material cooperation",
-      "goldstein": 5.0,
+      "dyad": "Ukraine \u2192 Russia",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 6
+    },
+    {
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US\u2026",
+      "source": "DefenseNews",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
       "outlets": 6
     },
     {
@@ -71,6 +71,17 @@
       "source": "BBC World",
       "risk": 10,
       "dyad": "Sudan",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 5
+    },
+    {
+      "title": "Obama\u2019s Cuba negotiator Ricardo Z\u00fa\u00f1iga on Trump\u2019s airstrikes: \u2018It\u2019s a recip\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
@@ -86,17 +97,6 @@
       "label": "Threaten",
       "quad": "verbal conflict",
       "goldstein": -6.0,
-      "outlets": 5
-    },
-    {
-      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US\u2026",
-      "source": "DefenseNews",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
       "outlets": 5
     },
     {
