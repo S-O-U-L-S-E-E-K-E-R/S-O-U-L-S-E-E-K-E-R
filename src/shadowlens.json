@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-31 04:22 UTC",
-  "feed_time": "2026-12-31T04:21:15.244802",
-  "total": 798,
-  "coded": 214,
-  "outlets": 68,
+  "updated": "2026-12-31 05:23 UTC",
+  "feed_time": "2026-12-31T05:23:23.687275",
+  "total": 776,
+  "coded": 212,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 109,
-    "verbal conflict": 49,
-    "verbal cooperation": 41,
-    "material cooperation": 15
+    "material conflict": 108,
+    "verbal conflict": 45,
+    "verbal cooperation": 43,
+    "material cooperation": 16
   },
   "top_labels": [
     {
@@ -17,19 +17,19 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 20
+      "n": 21
     },
     {
       "label": "Employ aerial weapons",
-      "n": 19
-    },
-    {
-      "label": "Criticize or denounce",
-      "n": 17
+      "n": 16
     },
     {
       "label": "Use conventional military force",
-      "n": 13
+      "n": 14
+    },
+    {
+      "label": "Criticize or denounce",
+      "n": 14
     }
   ],
   "ticker": [
@@ -45,17 +45,6 @@
       "outlets": 9
     },
     {
-      "title": "Russia launches 'massive' attack on Ukraine ahead of New Year ceasefire",
-      "source": "ABC News",
-      "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "046",
-      "label": "Engage in negotiation",
-      "quad": "verbal cooperation",
-      "goldstein": 1.0,
-      "outlets": 7
-    },
-    {
       "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
       "source": "Breaking Defense",
       "risk": 10,
@@ -64,7 +53,18 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
+      "outlets": 7
+    },
+    {
+      "title": "Russia launches 'massive' attack on Ukraine ahead of New Year ceasefire",
+      "source": "ABC News",
+      "risk": 10,
+      "dyad": "Russia \u2192 Ukraine",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 5
     },
     {
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -78,14 +78,25 @@
       "outlets": 3
     },
     {
-      "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
-      "source": "DW",
+      "title": "Trump reportedly mulling new attacks on Iran",
+      "source": "Guardian Top",
       "risk": 10,
-      "dyad": "Israel \u2192 Militant",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
+      "dyad": "United States \u2192 Iran",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 3
+    },
+    {
+      "title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
+      "source": "Mercopress",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
       "outlets": 3
     },
     {
@@ -100,25 +111,14 @@
       "outlets": 3
     },
     {
-      "title": "Cuban president vows never to surrender as world leaders condemn Trump\u2019s ai\u2026",
+      "title": "Cuban president vows never to surrender as US urges Americans to consider l\u2026",
       "source": "Guardian World",
       "risk": 10,
       "dyad": "Cuba \u2192 United States",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
-    },
-    {
-      "title": "Trump reportedly mulling new attacks on Iran",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "code": "020",
+      "label": "Appeal",
+      "quad": "verbal cooperation",
+      "goldstein": 3.0,
       "outlets": 2
     }
   ]
