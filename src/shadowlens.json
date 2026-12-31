@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-30 23:17 UTC",
-  "feed_time": "2026-12-30T23:17:22.523313",
-  "total": 794,
-  "coded": 200,
-  "outlets": 69,
+  "updated": "2026-12-31 00:18 UTC",
+  "feed_time": "2026-12-31T00:18:22.519153",
+  "total": 803,
+  "coded": 216,
+  "outlets": 68,
   "quad_hist": {
-    "material conflict": 99,
-    "verbal conflict": 46,
-    "verbal cooperation": 40,
+    "material conflict": 109,
+    "verbal conflict": 49,
+    "verbal cooperation": 43,
     "material cooperation": 15
   },
   "top_labels": [
@@ -16,20 +16,20 @@
       "n": 29
     },
     {
-      "label": "Attack cybernetically",
-      "n": 18
+      "label": "Employ aerial weapons",
+      "n": 19
     },
     {
-      "label": "Employ aerial weapons",
-      "n": 16
+      "label": "Attack cybernetically",
+      "n": 19
     },
     {
       "label": "Criticize or denounce",
-      "n": 11
+      "n": 14
     },
     {
       "label": "Threaten",
-      "n": 11
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,7 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 12
+      "outlets": 9
     },
     {
       "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
@@ -56,21 +56,10 @@
       "outlets": 6
     },
     {
-      "title": "Fallout grows from U.S. strikes on Cuba",
-      "source": "CBS News",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 5
-    },
-    {
       "title": "Trump says 'strong feeling' Putin wants to end Ukraine war",
       "source": "Hindustan Times",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
+      "dyad": "Ukraine \u2192 Russia",
       "code": "046",
       "label": "Engage in negotiation",
       "quad": "verbal cooperation",
@@ -120,6 +109,17 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
+    },
+    {
+      "title": "Cuban president vows never to surrender as world leaders condemn Trump\u2019s ai\u2026",
+      "source": "Guardian World",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
+      "code": "111",
+      "label": "Criticize or denounce",
+      "quad": "verbal conflict",
+      "goldstein": -2.0,
+      "outlets": 2
     }
   ]
 }
