@@ -1,35 +1,35 @@
 {
-  "updated": "2026-12-31 11:29 UTC",
-  "feed_time": "2026-12-31T11:29:23.250350",
-  "total": 798,
-  "coded": 216,
-  "outlets": 67,
+  "updated": "2026-12-31 12:30 UTC",
+  "feed_time": "2026-12-31T12:30:24.706468",
+  "total": 776,
+  "coded": 218,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 115,
-    "verbal conflict": 41,
+    "material conflict": 117,
+    "verbal conflict": 39,
     "verbal cooperation": 46,
-    "material cooperation": 14
+    "material cooperation": 16
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 22
+      "n": 21
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 20
     },
     {
       "label": "Attack cybernetically",
       "n": 20
     },
     {
-      "label": "Use conventional military force",
-      "n": 17
+      "label": "Employ aerial weapons",
+      "n": 13
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 14
-    },
-    {
-      "label": "Employ aerial weapons",
-      "n": 13
+      "n": 11
     }
   ],
   "ticker": [
@@ -42,11 +42,33 @@
       "label": "Return or release",
       "quad": "material cooperation",
       "goldstein": 5.0,
-      "outlets": 7
+      "outlets": 6
     },
     {
-      "title": "Watch: On the ground in Cuba after US strikes",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "source": "BBC World",
+      "risk": 10,
+      "dyad": "Sudan",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 5
+    },
+    {
+      "title": "Iran says it is \u2018locked and loaded\u2019 after reports Trump is planning large-s\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 5
+    },
+    {
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US\u2026",
+      "source": "DefenseNews",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
@@ -67,26 +89,15 @@
       "outlets": 5
     },
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "title": "Watch: On the ground in Cuba after US strikes",
       "source": "BBC World",
-      "risk": 10,
-      "dyad": "Sudan",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 4
-    },
-    {
-      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US\u2026",
-      "source": "DefenseNews",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
       "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
@@ -98,17 +109,6 @@
       "quad": "verbal cooperation",
       "goldstein": 4.0,
       "outlets": 3
-    },
-    {
-      "title": "Trump reportedly mulling new attacks on Iran",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "United States \u2192 Iran",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
     },
     {
       "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
