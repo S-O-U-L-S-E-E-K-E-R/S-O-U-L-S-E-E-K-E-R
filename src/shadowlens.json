@@ -1,31 +1,31 @@
 {
-  "updated": "2026-12-31 14:32 UTC",
-  "feed_time": "2026-12-31T14:32:22.516537",
-  "total": 780,
+  "updated": "2026-12-31 15:33 UTC",
+  "feed_time": "2026-12-31T15:33:15.329431",
+  "total": 783,
   "coded": 217,
-  "outlets": 65,
+  "outlets": 66,
   "quad_hist": {
-    "material conflict": 123,
-    "verbal conflict": 43,
-    "verbal cooperation": 38,
-    "material cooperation": 13
+    "material conflict": 118,
+    "verbal conflict": 45,
+    "verbal cooperation": 39,
+    "material cooperation": 15
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
-    },
-    {
-      "label": "Use conventional military force",
-      "n": 19
+      "n": 26
     },
     {
       "label": "Attack cybernetically",
-      "n": 19
+      "n": 20
+    },
+    {
+      "label": "Use conventional military force",
+      "n": 18
     },
     {
       "label": "Employ aerial weapons",
-      "n": 14
+      "n": 13
     },
     {
       "label": "Investigate",
@@ -42,17 +42,17 @@
       "label": "Use unconventional violence",
       "quad": "material conflict",
       "goldstein": -9.0,
-      "outlets": 6
+      "outlets": 7
     },
     {
-      "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-      "source": "CBS News",
+      "title": "Cuba strikes: Trump's military action faces backlash at home",
+      "source": "France24",
       "risk": 10,
-      "dyad": "Ukraine \u2192 Russia",
-      "code": "195",
-      "label": "Employ aerial weapons",
+      "dyad": "United States \u2192 Cuba",
+      "code": "180",
+      "label": "Use unconventional violence",
       "quad": "material conflict",
-      "goldstein": -10.0,
+      "goldstein": -9.0,
       "outlets": 6
     },
     {
@@ -67,17 +67,6 @@
       "outlets": 6
     },
     {
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "source": "BBC World",
-      "risk": 10,
-      "dyad": "Sudan",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 5
-    },
-    {
       "title": "Obama\u2019s Cuba negotiator Ricardo Z\u00fa\u00f1iga on Trump\u2019s airstrikes: \u2018It\u2019s a recip\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -89,37 +78,48 @@
       "outlets": 5
     },
     {
-      "title": "Iran warns it is ready for return to war as Trump said to mull resuming str\u2026",
-      "source": "Hindustan Times",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "source": "BBC World",
       "risk": 10,
-      "dyad": "Iran \u2192 United States",
-      "code": "130",
-      "label": "Threaten",
-      "quad": "verbal conflict",
-      "goldstein": -6.0,
-      "outlets": 5
-    },
-    {
-      "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
-      "source": "Breaking Defense",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "180",
-      "label": "Use unconventional violence",
+      "dyad": "Sudan",
+      "code": "195",
+      "label": "Employ aerial weapons",
       "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 5
+      "goldstein": -10.0,
+      "outlets": 4
     },
     {
       "title": "Watch: On the ground in Cuba after US strikes",
       "source": "BBC World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 4
+    },
+    {
+      "title": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+      "source": "NYT World",
+      "risk": 10,
+      "dyad": "",
+      "code": null,
+      "label": "",
+      "quad": null,
+      "goldstein": null,
+      "outlets": 1
+    },
+    {
+      "title": "After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Lo\u2026",
+      "source": "NYT World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 3
+      "outlets": 1
     }
   ]
 }
