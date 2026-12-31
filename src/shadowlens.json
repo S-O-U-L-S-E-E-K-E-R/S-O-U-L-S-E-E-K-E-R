@@ -1,38 +1,60 @@
 {
-  "updated": "2026-12-31 12:30 UTC",
-  "feed_time": "2026-12-31T12:30:24.706468",
-  "total": 776,
-  "coded": 218,
-  "outlets": 49,
+  "updated": "2026-12-31 13:31 UTC",
+  "feed_time": "2026-12-31T13:31:22.648884",
+  "total": 781,
+  "coded": 217,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 117,
-    "verbal conflict": 39,
-    "verbal cooperation": 46,
-    "material cooperation": 16
+    "material conflict": 118,
+    "verbal conflict": 40,
+    "verbal cooperation": 42,
+    "material cooperation": 17
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 21
+      "n": 24
     },
     {
       "label": "Use conventional military force",
-      "n": 20
+      "n": 19
     },
     {
       "label": "Attack cybernetically",
-      "n": 20
+      "n": 19
     },
     {
-      "label": "Employ aerial weapons",
+      "label": "Investigate",
       "n": 13
     },
     {
-      "label": "Arrest, detain or charge",
-      "n": 11
+      "label": "Employ aerial weapons",
+      "n": 12
     }
   ],
   "ticker": [
+    {
+      "title": "Obama\u2019s Cuba negotiator Ricardo Z\u00fa\u00f1iga on Trump\u2019s airstrikes: \u2018It\u2019s a recip\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Cuba \u2192 United States",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 6
+    },
+    {
+      "title": "Iran says it is \u2018locked and loaded\u2019 after reports Trump is planning large-s\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 6
+    },
     {
       "title": "Ukraine, Russia begin New Year ceasefire after deadly strikes",
       "source": "CBS News",
@@ -56,14 +78,14 @@
       "outlets": 5
     },
     {
-      "title": "Iran says it is \u2018locked and loaded\u2019 after reports Trump is planning large-s\u2026",
-      "source": "Guardian Top",
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming str\u2026",
+      "source": "Hindustan Times",
       "risk": 10,
       "dyad": "Iran \u2192 United States",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
+      "code": "130",
+      "label": "Threaten",
+      "quad": "verbal conflict",
+      "goldstein": -6.0,
       "outlets": 5
     },
     {
@@ -98,28 +120,6 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
-    },
-    {
-      "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
-      "source": "DW",
-      "risk": 10,
-      "dyad": "Israel \u2192 Militant",
-      "code": "030",
-      "label": "Express intent to cooperate",
-      "quad": "verbal cooperation",
-      "goldstein": 4.0,
-      "outlets": 3
-    },
-    {
-      "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
-      "source": "Intercept",
-      "risk": 10,
-      "dyad": "United States \u2192 Cuba",
-      "code": "111",
-      "label": "Criticize or denounce",
-      "quad": "verbal conflict",
-      "goldstein": -2.0,
-      "outlets": 2
     }
   ]
 }
