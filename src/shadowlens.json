@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-31 06:24 UTC",
-  "feed_time": "2026-12-31T06:24:22.518183",
-  "total": 798,
-  "coded": 211,
-  "outlets": 69,
+  "updated": "2026-12-31 07:25 UTC",
+  "feed_time": "2026-12-31T07:25:23.970874",
+  "total": 781,
+  "coded": 212,
+  "outlets": 49,
   "quad_hist": {
-    "material conflict": 105,
-    "verbal conflict": 44,
-    "verbal cooperation": 46,
+    "material conflict": 110,
+    "verbal conflict": 42,
+    "verbal cooperation": 44,
     "material cooperation": 16
   },
   "top_labels": [
@@ -21,15 +21,15 @@
     },
     {
       "label": "Employ aerial weapons",
-      "n": 15
+      "n": 16
     },
     {
       "label": "Use conventional military force",
-      "n": 14
+      "n": 16
     },
     {
       "label": "Criticize or denounce",
-      "n": 14
+      "n": 13
     }
   ],
   "ticker": [
@@ -45,10 +45,10 @@
       "outlets": 9
     },
     {
-      "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
-      "source": "Breaking Defense",
+      "title": "Russia launches 'massive' attack on Ukraine ahead of New Year ceasefire",
+      "source": "ABC News",
       "risk": 10,
-      "dyad": "United States \u2192 Cuba",
+      "dyad": "Russia \u2192 Ukraine",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
@@ -56,10 +56,10 @@
       "outlets": 6
     },
     {
-      "title": "Russia launches 'massive' attack on Ukraine ahead of New Year ceasefire",
-      "source": "ABC News",
+      "title": "US launches military attack on Cuba, in what Trump calls \u2018precision strikes\u2019",
+      "source": "Breaking Defense",
       "risk": 10,
-      "dyad": "Russia \u2192 Ukraine",
+      "dyad": "United States \u2192 Cuba",
       "code": "180",
       "label": "Use unconventional violence",
       "quad": "material conflict",
@@ -75,7 +75,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 4
+      "outlets": 3
     },
     {
       "title": "Trump reportedly mulling new attacks on Iran",
