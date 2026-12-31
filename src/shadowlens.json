@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-31 10:28 UTC",
-  "feed_time": "2026-12-31T10:27:15.145498",
-  "total": 797,
-  "coded": 223,
+  "updated": "2026-12-31 11:29 UTC",
+  "feed_time": "2026-12-31T11:29:23.250350",
+  "total": 798,
+  "coded": 216,
   "outlets": 67,
   "quad_hist": {
-    "material conflict": 119,
-    "verbal conflict": 45,
-    "verbal cooperation": 44,
-    "material cooperation": 15
+    "material conflict": 115,
+    "verbal conflict": 41,
+    "verbal cooperation": 46,
+    "material cooperation": 14
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 22
     },
     {
       "label": "Attack cybernetically",
@@ -25,11 +25,11 @@
     },
     {
       "label": "Arrest, detain or charge",
-      "n": 15
+      "n": 14
     },
     {
       "label": "Employ aerial weapons",
-      "n": 14
+      "n": 13
     }
   ],
   "ticker": [
@@ -42,24 +42,13 @@
       "label": "Return or release",
       "quad": "material cooperation",
       "goldstein": 5.0,
-      "outlets": 6
+      "outlets": 7
     },
     {
       "title": "Watch: On the ground in Cuba after US strikes",
       "source": "BBC World",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 5
-    },
-    {
-      "title": "Obama\u2019s Cuba negotiator Ricardo Z\u00fa\u00f1iga on Trump\u2019s airstrikes: \u2018It\u2019s a recip\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Cuba \u2192 United States",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
@@ -89,6 +78,17 @@
       "outlets": 4
     },
     {
+      "title": "US strike on Cuba gives Russia justification for war in Ukraine, former US\u2026",
+      "source": "DefenseNews",
+      "risk": 10,
+      "dyad": "United States \u2192 Cuba",
+      "code": "195",
+      "label": "Employ aerial weapons",
+      "quad": "material conflict",
+      "goldstein": -10.0,
+      "outlets": 4
+    },
+    {
       "title": "Israel strikes northern Lebanon over alleged Hezbollah weapons",
       "source": "DW",
       "risk": 10,
@@ -111,8 +111,8 @@
       "outlets": 2
     },
     {
-      "title": "US defends Cuba strike at UN as Russia and China condemn 'unlawful' attack",
-      "source": "Mercopress",
+      "title": "U.S. Official Condemns Trump Attack: \u201cIn No Universe Is Cuba a Threat\u201d",
+      "source": "Intercept",
       "risk": 10,
       "dyad": "United States \u2192 Cuba",
       "code": "111",
