@@ -1,35 +1,35 @@
 {
-  "updated": "2027-01-02 09:14 UTC",
-  "feed_time": "2027-01-02T09:14:15.046274",
-  "total": 745,
-  "coded": 187,
+  "updated": "2027-01-02 10:15 UTC",
+  "feed_time": "2027-01-02T10:14:15.072051",
+  "total": 746,
+  "coded": 196,
   "outlets": 66,
   "quad_hist": {
-    "material conflict": 99,
-    "verbal conflict": 44,
-    "verbal cooperation": 40,
-    "material cooperation": 4
+    "material conflict": 105,
+    "verbal conflict": 45,
+    "verbal cooperation": 41,
+    "material cooperation": 5
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 27
     },
     {
       "label": "Employ aerial weapons",
-      "n": 22
-    },
-    {
-      "label": "Threaten",
-      "n": 14
+      "n": 21
     },
     {
       "label": "Attack cybernetically",
       "n": 14
     },
     {
-      "label": "Use conventional military force",
-      "n": 11
+      "label": "Threaten",
+      "n": 13
+    },
+    {
+      "label": "Express intent to cooperate",
+      "n": 12
     }
   ],
   "ticker": [
@@ -42,18 +42,18 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 14
+      "outlets": 15
     },
     {
-      "title": "What we know as the U.S. and Israel conduct new joint strikes on Iran",
-      "source": "CBS News",
+      "title": "What sites have been targeted by the U.S., Israel and Iran?",
+      "source": "NYT World",
       "risk": 10,
       "dyad": "United States \u2192 Iran",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 10
+      "outlets": 11
     },
     {
       "title": "Massive Strikes in Iran and Trump\u2019s Unclear End Game",
