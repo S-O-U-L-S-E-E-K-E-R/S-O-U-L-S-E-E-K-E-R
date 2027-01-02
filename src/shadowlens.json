@@ -1,19 +1,19 @@
 {
-  "updated": "2027-01-02 08:13 UTC",
-  "feed_time": "2027-01-02T08:13:22.983177",
-  "total": 734,
-  "coded": 185,
-  "outlets": 65,
+  "updated": "2027-01-02 09:14 UTC",
+  "feed_time": "2027-01-02T09:14:15.046274",
+  "total": 745,
+  "coded": 187,
+  "outlets": 66,
   "quad_hist": {
     "material conflict": 99,
-    "verbal conflict": 42,
+    "verbal conflict": 44,
     "verbal cooperation": 40,
     "material cooperation": 4
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 25
+      "n": 26
     },
     {
       "label": "Employ aerial weapons",
@@ -25,11 +25,11 @@
     },
     {
       "label": "Attack cybernetically",
-      "n": 13
+      "n": 14
     },
     {
-      "label": "Express intent to cooperate",
-      "n": 10
+      "label": "Use conventional military force",
+      "n": 11
     }
   ],
   "ticker": [
@@ -45,15 +45,15 @@
       "outlets": 14
     },
     {
-      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-      "source": "AlJazeera",
+      "title": "What we know as the U.S. and Israel conduct new joint strikes on Iran",
+      "source": "CBS News",
       "risk": 10,
       "dyad": "United States \u2192 Iran",
       "code": "195",
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 9
+      "outlets": 10
     },
     {
       "title": "Massive Strikes in Iran and Trump\u2019s Unclear End Game",
@@ -64,6 +64,17 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
+      "outlets": 3
+    },
+    {
+      "title": "Trump says \u201850-50\u2019 chance Iran\u2019s supreme leader killed as US and Israel lau\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
       "outlets": 3
     },
     {
@@ -87,17 +98,6 @@
       "quad": "material conflict",
       "goldstein": -10.0,
       "outlets": 3
-    },
-    {
-      "title": "Trump says \u201850-50\u2019 chance Iran\u2019s supreme leader killed as US and Israel lau\u2026",
-      "source": "Guardian Top",
-      "risk": 10,
-      "dyad": "Iran \u2192 United States",
-      "code": "180",
-      "label": "Use unconventional violence",
-      "quad": "material conflict",
-      "goldstein": -9.0,
-      "outlets": 2
     },
     {
       "title": "A tour of the Cuban military base attacked by Trump suggests US had little\u2026",
