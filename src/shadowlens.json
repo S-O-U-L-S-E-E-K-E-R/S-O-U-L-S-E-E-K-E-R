@@ -1,19 +1,19 @@
 {
-  "updated": "2027-01-02 07:12 UTC",
-  "feed_time": "2027-01-02T07:12:22.458375",
-  "total": 739,
-  "coded": 188,
-  "outlets": 66,
+  "updated": "2027-01-02 08:13 UTC",
+  "feed_time": "2027-01-02T08:13:22.983177",
+  "total": 734,
+  "coded": 185,
+  "outlets": 65,
   "quad_hist": {
-    "material conflict": 98,
-    "verbal conflict": 43,
-    "verbal cooperation": 43,
+    "material conflict": 99,
+    "verbal conflict": 42,
+    "verbal cooperation": 40,
     "material cooperation": 4
   },
   "top_labels": [
     {
       "label": "Use unconventional violence",
-      "n": 26
+      "n": 25
     },
     {
       "label": "Employ aerial weapons",
@@ -42,7 +42,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 15
+      "outlets": 14
     },
     {
       "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
@@ -53,7 +53,7 @@
       "label": "Employ aerial weapons",
       "quad": "material conflict",
       "goldstein": -10.0,
-      "outlets": 10
+      "outlets": 9
     },
     {
       "title": "Massive Strikes in Iran and Trump\u2019s Unclear End Game",
@@ -89,6 +89,17 @@
       "outlets": 3
     },
     {
+      "title": "Trump says \u201850-50\u2019 chance Iran\u2019s supreme leader killed as US and Israel lau\u2026",
+      "source": "Guardian Top",
+      "risk": 10,
+      "dyad": "Iran \u2192 United States",
+      "code": "180",
+      "label": "Use unconventional violence",
+      "quad": "material conflict",
+      "goldstein": -9.0,
+      "outlets": 2
+    },
+    {
       "title": "A tour of the Cuban military base attacked by Trump suggests US had little\u2026",
       "source": "Guardian Top",
       "risk": 10,
@@ -100,25 +111,14 @@
       "outlets": 2
     },
     {
-      "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran resp\u2026",
-      "source": "France24",
+      "title": "Why Trump returned to war with Iran after six months of diplomacy - analysis",
+      "source": "Jerusalem Post",
       "risk": 10,
-      "dyad": "Iran \u2192 Israel",
-      "code": "195",
-      "label": "Employ aerial weapons",
-      "quad": "material conflict",
-      "goldstein": -10.0,
-      "outlets": 2
-    },
-    {
-      "title": "US strikes Iran with \u2018Mother of All Bombs\u2019 for the first time in ongoing co\u2026",
-      "source": "Hindustan Times",
-      "risk": 10,
-      "dyad": "",
-      "code": null,
-      "label": "",
-      "quad": null,
-      "goldstein": null,
+      "dyad": "Military \u2192 United States",
+      "code": "043",
+      "label": "Host a visit",
+      "quad": "verbal cooperation",
+      "goldstein": 2.8,
       "outlets": 2
     }
   ]
